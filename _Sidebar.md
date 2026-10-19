@@ -3,41 +3,31 @@
 * **[Home](Home)**
 
 #### Getting Started & Deploy
-* [Environments](environments)
 * [Local development](local-development)
-* [Production development](production-development)
+* [Environment configuration](environments)
+* [Production deployment](production-development)
 
-#### Networks & Chains
-* [Supported networks](supported-networks)
-* [Blockchain manifest file](manifest-file)
+#### Networks & Blockchains
+* [Supported networks & Chain management](supported-networks)
+* [Blockchain manifest files](manifest-file)
 * [Manager initialization](manager-initialization)
 
-#### Card & Security
-* [PIN Code](pin-code)
-* [Interaction with card](card-interection)
-* [Work with card public keys](check-guards)
-* [Working with card by NFC and FIDO](work-nfc-fido)
-* [Encrypt & Decrypt](encrypt-decrypt)
+#### Hardware Card & Security
+* [Card interaction (NFC & FIDO)](card-interection)
+* [NFC and FIDO modal flow](work-nfc-fido)
+* [PIN code authentication](pin-code)
+* [Card public keys](check-guards)
+* [Local storage encryption](encrypt-decrypt)
 
-#### Seed Phrases
-* [Seed phrases generation](seed-phrase-generation)
-* [Restore by seed phrases](restore-phrase-generation)
+#### Wallet Operations
+* [Authorization page](authorization-page)
+* [URL-based authorization](authorization-page-url)
+* [Seed phrase generation](seed-phrase-generation)
+* [Card seed recovery](restore-phrase-generation)
 
-#### Authorization
-* [Authorization](authorization-page)
-* [Authorization with URL](authorization-page-url)
-
-#### Tokens & Transactions
-* [Tokens list](tokens-list)
-* [Tokens search and add](tokens-search)
-* [Send Token](send-tokens)
-* [Transactions history](send-tokens-history)
-* [Swap overview](swap-overview)
-
-#### Applications & Architecture
-* [Mobile Application](mobile-application)
-* [Sub utils](sub-utils)
-* [Updates chain responsibility](updates-chain-responsability)
-
-#### API Reference
-* [API Overview](api)
+#### Tokens & Swaps
+* [Tokens list & Balances](tokens-list)
+* [Tokens search & Custom tokens](tokens-search)
+* [Sending tokens](send-tokens)
+* [Transaction history](send-tokens-history)
+* [Cross-chain swaps](swap-overview)
