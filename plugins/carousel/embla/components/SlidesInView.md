@@ -12,7 +12,7 @@
 
 > **SlidesInViewOptionsType** = `IntersectionObserverInit`\[`"threshold"`\]
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L8)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:8](https://gi
 
 > **SlidesInViewType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L10)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:10](https://g
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L12)
 
 ###### Returns
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:12](https://g
 
 > **get**: (`inView?`) => `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L13)
 
 ###### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:13](https://g
 
 > **init**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L11)
 
 ###### Returns
 
@@ -66,7 +66,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:11](https://g
 
 > **SlidesInView**(`container`, `slides`, `eventHandler`, `threshold`): [`SlidesInViewType`](#slidesinviewtype)
 
-Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesInView.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/SlidesInView.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesInView.ts#L16)
 
 #### Parameters
 

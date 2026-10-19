@@ -12,7 +12,7 @@
 
 > **areOptionsEqual**(`optionsA`, `optionsB`): `boolean`
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L21)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L21)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/carousel/utils/components/utils.ts:21](https://gitlab.c
 
 > **arePluginsEqual**(`pluginsA`, `pluginsB`): `boolean`
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:53](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L53)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:53](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L53)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/carousel/utils/components/utils.ts:53](https://gitlab.c
 
 > **canUseDOM**(): `boolean`
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L13)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L13)
 
 #### Returns
 
@@ -68,7 +68,7 @@ Defined in: [src/plugins/carousel/utils/components/utils.ts:13](https://gitlab.c
 
 > **isObject**(`subject`): `subject is Record<string, unknown>`
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L3)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L3)
 
 #### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/plugins/carousel/utils/components/utils.ts:3](https://gitlab.co
 
 > **isRecord**(`subject`): subject is Record\<string \| number, unknown\>
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L7)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L7)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ subject is Record\<string \| number, unknown\>
 
 > **sortAndMapPluginToOptions**(`plugins`): `Partial`\<\{ `active`: `boolean`; `breakpoints`: \{\[`key`: `string`\]: `Omit`\<Partial\<\{ active: boolean; breakpoints: \{ \[key: string\]: Omit\<Partial\<...\>, "breakpoints"\>; \}; \}\>, `"breakpoints"`\>; \}; \}\>[]
 
-Defined in: [src/plugins/carousel/utils/components/utils.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/utils/components/utils.ts#L44)
+Defined in: [src/plugins/carousel/utils/components/utils.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/utils/components/utils.ts#L44)
 
 #### Parameters
 

@@ -10,7 +10,7 @@
 
 ### SupportedToken
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L32)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L32)
 
 #### Enumeration Members
 
@@ -18,31 +18,31 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/sim
 
 > **ERC1155**: `"erc1155"`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L35)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L35)
 
 ##### ERC20
 
 > **ERC20**: `"erc20"`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L33)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L33)
 
 ##### ERC20\_WRAPPED
 
 > **ERC20\_WRAPPED**: `"erc20Wrapped"`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L38)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L38)
 
 ##### ERC721
 
 > **ERC721**: `"erc721"`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L34)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L34)
 
 ##### ERC721\_LEGACY
 
 > **ERC721\_LEGACY**: `"erc721Legacy"`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L41)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L41)
 
 ## Type Aliases
 
@@ -50,7 +50,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/sim
 
 > **GetSimulationDataRequest** = `object`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L46)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L46)
 
 #### Properties
 
@@ -58,31 +58,31 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/sim
 
 > **chainId**: `Hex`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:47](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L47)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:47](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L47)
 
 ##### data?
 
 > `optional` **data**: `Hex`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:48](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L48)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:48](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L48)
 
 ##### from
 
 > **from**: `Hex`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L49)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L49)
 
 ##### to?
 
 > `optional` **to**: `Hex`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:50](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L50)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:50](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L50)
 
 ##### value?
 
 > `optional` **value**: `Hex`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L51)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L51)
 
 ## Functions
 
@@ -90,7 +90,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/sim
 
 > **getEvents**(`response`): `ParsedEvent`[]
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:223](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L223)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:223](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L223)
 
 Extract events from a simulation response.
 
@@ -114,7 +114,7 @@ The parsed events.
 
 > **getSimulationData**(`request`, `options`): `Promise`\<[`SimulationData`](../types.md#simulationdata)\>
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:113](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L113)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts:113](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/utils/simulation.ts#L113)
 
 Generate simulation data for a transaction.
 

@@ -12,7 +12,7 @@
 
 > **createRejectResponse**(`requestEvent`): `JsonRpcError`
 
-Defined in: [src/api/walletConnect/wcJsonRpcUtils.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcJsonRpcUtils.ts#L12)
+Defined in: [src/api/walletConnect/wcJsonRpcUtils.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcJsonRpcUtils.ts#L12)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/api/walletConnect/wcJsonRpcUtils.ts:12](https://gitlab.com/unit
 
 > **createUnsupportedMethodResponse**(`requestEvent`): `JsonRpcError`
 
-Defined in: [src/api/walletConnect/wcJsonRpcUtils.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcJsonRpcUtils.ts#L16)
+Defined in: [src/api/walletConnect/wcJsonRpcUtils.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcJsonRpcUtils.ts#L16)
 
 #### Parameters
 

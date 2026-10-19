@@ -10,7 +10,7 @@
 
 ### ConfigurableWindow
 
-Defined in: [src/plugins/utils/useNetwork.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L9)
+Defined in: [src/plugins/utils/useNetwork.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L9)
 
 #### Properties
 
@@ -18,13 +18,13 @@ Defined in: [src/plugins/utils/useNetwork.ts:9](https://gitlab.com/united-networ
 
 > `optional` **window**: `Window`
 
-Defined in: [src/plugins/utils/useNetwork.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L13)
+Defined in: [src/plugins/utils/useNetwork.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L13)
 
 ***
 
 ### NetworkState
 
-Defined in: [src/plugins/utils/useNetwork.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L31)
+Defined in: [src/plugins/utils/useNetwork.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L31)
 
 #### Properties
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/utils/useNetwork.ts:31](https://gitlab.com/united-netwo
 
 > **downlink**: `Readonly`\<`ShallowRef`\<`number` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:48](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L48)
+Defined in: [src/plugins/utils/useNetwork.ts:48](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L48)
 
 The download speed in Mbps.
 
@@ -40,7 +40,7 @@ The download speed in Mbps.
 
 > **downlinkMax**: `Readonly`\<`ShallowRef`\<`number` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L52)
+Defined in: [src/plugins/utils/useNetwork.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L52)
 
 The max reachable download speed in Mbps.
 
@@ -48,7 +48,7 @@ The max reachable download speed in Mbps.
 
 > **effectiveType**: `Readonly`\<`ShallowRef`\<[`NetworkEffectiveType`](#networkeffectivetype) \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L56)
+Defined in: [src/plugins/utils/useNetwork.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L56)
 
 The detected effective speed type.
 
@@ -56,7 +56,7 @@ The detected effective speed type.
 
 > **isOnline**: `Readonly`\<`ShallowRef`\<`boolean`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L36)
+Defined in: [src/plugins/utils/useNetwork.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L36)
 
 If the user is currently connected.
 
@@ -64,13 +64,13 @@ If the user is currently connected.
 
 > **isSupported**: `ComputedRef`\<`boolean`\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L32)
+Defined in: [src/plugins/utils/useNetwork.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L32)
 
 ##### offlineAt
 
 > **offlineAt**: `Readonly`\<`ShallowRef`\<`number` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L40)
+Defined in: [src/plugins/utils/useNetwork.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L40)
 
 The time since the user was last connected.
 
@@ -78,7 +78,7 @@ The time since the user was last connected.
 
 > **onlineAt**: `Readonly`\<`ShallowRef`\<`number` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L44)
+Defined in: [src/plugins/utils/useNetwork.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L44)
 
 At this time, if the user is offline and reconnects
 
@@ -86,7 +86,7 @@ At this time, if the user is offline and reconnects
 
 > **rtt**: `Readonly`\<`ShallowRef`\<`number` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:60](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L60)
+Defined in: [src/plugins/utils/useNetwork.ts:60](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L60)
 
 The estimated effective round-trip time of the current connection.
 
@@ -94,7 +94,7 @@ The estimated effective round-trip time of the current connection.
 
 > **saveData**: `Readonly`\<`ShallowRef`\<`boolean` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:64](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L64)
+Defined in: [src/plugins/utils/useNetwork.ts:64](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L64)
 
 If the user activated data saver mode.
 
@@ -102,7 +102,7 @@ If the user activated data saver mode.
 
 > **type**: `Readonly`\<`ShallowRef`\<[`NetworkType`](#networktype)\>\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L68)
+Defined in: [src/plugins/utils/useNetwork.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L68)
 
 The detected connection/network type.
 
@@ -112,7 +112,7 @@ The detected connection/network type.
 
 > **NetworkEffectiveType** = `"slow-2g"` \| `"2g"` \| `"3g"` \| `"4g"` \| `undefined`
 
-Defined in: [src/plugins/utils/useNetwork.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L29)
+Defined in: [src/plugins/utils/useNetwork.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L29)
 
 ***
 
@@ -120,7 +120,7 @@ Defined in: [src/plugins/utils/useNetwork.ts:29](https://gitlab.com/united-netwo
 
 > **NetworkType** = `"bluetooth"` \| `"cellular"` \| `"ethernet"` \| `"none"` \| `"wifi"` \| `"wimax"` \| `"other"` \| `"unknown"`
 
-Defined in: [src/plugins/utils/useNetwork.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L27)
+Defined in: [src/plugins/utils/useNetwork.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L27)
 
 ***
 
@@ -128,7 +128,7 @@ Defined in: [src/plugins/utils/useNetwork.ts:27](https://gitlab.com/united-netwo
 
 > **UseNetworkReturn** = `ReturnType`\<*typeof* [`useNetwork`](#usenetwork)\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:145](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L145)
+Defined in: [src/plugins/utils/useNetwork.ts:145](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L145)
 
 ## Functions
 
@@ -136,7 +136,7 @@ Defined in: [src/plugins/utils/useNetwork.ts:145](https://gitlab.com/united-netw
 
 > **useNetwork**(`options`): `Readonly`\<[`NetworkState`](#networkstate)\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:77](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L77)
+Defined in: [src/plugins/utils/useNetwork.ts:77](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L77)
 
 Reactive Network status.
 
@@ -160,7 +160,7 @@ https://vueuse.org/useNetwork
 
 > **useSupported**(`callback`): `ComputedRef`\<`boolean`\>
 
-Defined in: [src/plugins/utils/useNetwork.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useNetwork.ts#L16)
+Defined in: [src/plugins/utils/useNetwork.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useNetwork.ts#L16)
 
 #### Parameters
 

@@ -12,7 +12,7 @@
 
 > **checkCardKeys**(`cardKeys?`): `boolean`
 
-Defined in: [src/api/walletConnect/wcCardKeys.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcCardKeys.ts#L15)
+Defined in: [src/api/walletConnect/wcCardKeys.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcCardKeys.ts#L15)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/api/walletConnect/wcCardKeys.ts:15](https://gitlab.com/united-n
 
 > **checkIsCurrentAccountAddress**(`address`, `manager`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/walletConnect/wcCardKeys.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcCardKeys.ts#L23)
+Defined in: [src/api/walletConnect/wcCardKeys.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcCardKeys.ts#L23)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [src/api/walletConnect/wcCardKeys.ts:23](https://gitlab.com/united-n
 
 > **getCardKeys**(): [`CardKeys`](../common.md#cardkeys)
 
-Defined in: [src/api/walletConnect/wcCardKeys.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcCardKeys.ts#L5)
+Defined in: [src/api/walletConnect/wcCardKeys.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcCardKeys.ts#L5)
 
 #### Returns
 

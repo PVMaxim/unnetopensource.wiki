@@ -10,7 +10,7 @@
 
 ### EvmChainId
 
-Defined in: [src/api/walletConnect/evm/evmChainId.ts:1](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmChainId.ts#L1)
+Defined in: [src/api/walletConnect/evm/evmChainId.ts:1](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmChainId.ts#L1)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/walletConnect/evm/evmChainId.ts:1](https://gitlab.com/unite
 
 > **new EvmChainId**(`id`): [`EvmChainId`](#evmchainid)
 
-Defined in: [src/api/walletConnect/evm/evmChainId.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmChainId.ts#L3)
+Defined in: [src/api/walletConnect/evm/evmChainId.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmChainId.ts#L3)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/walletConnect/evm/evmChainId.ts:3](https://gitlab.com/unite
 
 > **asDecimalString**(): `string`
 
-Defined in: [src/api/walletConnect/evm/evmChainId.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmChainId.ts#L7)
+Defined in: [src/api/walletConnect/evm/evmChainId.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmChainId.ts#L7)
 
 ###### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/api/walletConnect/evm/evmChainId.ts:7](https://gitlab.com/unite
 
 > **asHexString**(): `string`
 
-Defined in: [src/api/walletConnect/evm/evmChainId.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmChainId.ts#L11)
+Defined in: [src/api/walletConnect/evm/evmChainId.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmChainId.ts#L11)
 
 ###### Returns
 

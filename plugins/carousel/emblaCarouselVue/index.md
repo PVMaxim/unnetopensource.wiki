@@ -16,7 +16,7 @@
 
 > **EmblaCarouselVueType** = \[`Ref`\<`HTMLElement` \| `undefined`\>, `Ref`\<[`EmblaCarouselType`](../embla/components/EmblaCarousel/index.md#emblacarouseltype) \| `undefined`\>\]
 
-Defined in: [src/plugins/carousel/emblaCarouselVue.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/emblaCarouselVue.ts#L21)
+Defined in: [src/plugins/carousel/emblaCarouselVue.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/emblaCarouselVue.ts#L21)
 
 ## Functions
 
@@ -24,7 +24,7 @@ Defined in: [src/plugins/carousel/emblaCarouselVue.ts:21](https://gitlab.com/uni
 
 > **default**(`options`, `plugins`): [`EmblaCarouselVueType`](#emblacarouselvuetype)
 
-Defined in: [src/plugins/carousel/emblaCarouselVue.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/emblaCarouselVue.ts#L26)
+Defined in: [src/plugins/carousel/emblaCarouselVue.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/emblaCarouselVue.ts#L26)
 
 #### Parameters
 

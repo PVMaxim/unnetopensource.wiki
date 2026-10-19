@@ -12,7 +12,7 @@
 
 > **checkBalance**(`value`, `token`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:107](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L107)
+Defined in: [src/api/swap/utils/tokenBalances.ts:107](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L107)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/api/swap/utils/tokenBalances.ts:107](https://gitlab.com/united-
 
 > **checkIsAmountIsApproved**(`__namedParameters`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L90)
+Defined in: [src/api/swap/utils/tokenBalances.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L90)
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [src/api/swap/utils/tokenBalances.ts:90](https://gitlab.com/united-n
 
 > **createProviderManagerAndToken**(`provider`, `swapToken`): `Promise`\<\{ `providerManager`: [`BlockchainManager`](../../common.md#blockchainmanager); `token`: [`Token`](../../common.md#token); \}\>
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L37)
+Defined in: [src/api/swap/utils/tokenBalances.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L37)
 
 #### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [src/api/swap/utils/tokenBalances.ts:37](https://gitlab.com/united-n
 
 > **getToken**(`swapToken`): [`Token`](../../common.md#token)
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L13)
+Defined in: [src/api/swap/utils/tokenBalances.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L13)
 
 #### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [src/api/swap/utils/tokenBalances.ts:13](https://gitlab.com/united-n
 
 > **getTokenBalance**(`token`): `Promise`\<`any`\>
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L65)
+Defined in: [src/api/swap/utils/tokenBalances.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L65)
 
 #### Parameters
 
@@ -110,7 +110,7 @@ Defined in: [src/api/swap/utils/tokenBalances.ts:65](https://gitlab.com/united-n
 
 > **updateAndGetTokenBalance**(`ownerAddress`, `token`): `Promise`\<`void`\>
 
-Defined in: [src/api/swap/utils/tokenBalances.ts:60](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/tokenBalances.ts#L60)
+Defined in: [src/api/swap/utils/tokenBalances.ts:60](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/tokenBalances.ts#L60)
 
 #### Parameters
 

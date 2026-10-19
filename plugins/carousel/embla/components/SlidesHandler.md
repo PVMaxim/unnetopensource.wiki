@@ -12,7 +12,7 @@
 
 > **SlidesHandlerOptionType** = `boolean` \| `SlidesHandlerCallbackType`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesHandler.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesHandler.ts#L10)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:10](https://
 
 > **SlidesHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesHandler.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesHandler.ts#L12)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:12](https://
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesHandler.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesHandler.ts#L14)
 
 ###### Returns
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:14](https://
 
 > **init**: (`emblaApi`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesHandler.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesHandler.ts#L13)
 
 ###### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:13](https://
 
 > **SlidesHandler**(`container`, `eventHandler`, `watchSlides`): [`SlidesHandlerType`](#slideshandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesHandler.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/SlidesHandler.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesHandler.ts#L17)
 
 #### Parameters
 

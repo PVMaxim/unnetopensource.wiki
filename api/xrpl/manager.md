@@ -10,7 +10,7 @@
 
 ### XrplManager
 
-Defined in: [src/api/xrpl/manager.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L10)
+Defined in: [src/api/xrpl/manager.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L10)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/xrpl/manager.ts:10](https://gitlab.com/united-network-bank-
 
 > **new XrplManager**(`args`): [`XrplManager`](#xrplmanager)
 
-Defined in: [src/api/xrpl/manager.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L16)
+Defined in: [src/api/xrpl/manager.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L16)
 
 ###### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/api/xrpl/manager.ts:16](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` `optional` **\_lazyTokenManifest**: [`LazyValue`](../utils.md#lazyvalue)\<`ParsedTokenManifest`\>
 
-Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L20)
+Defined in: [src/api/manager-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L20)
 
 ###### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L19)
+Defined in: [src/api/manager-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L19)
 
 ###### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_tokens**: `Map`\<`string`, [`Token`](../common.md#token)\>
 
-Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L18)
+Defined in: [src/api/manager-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L18)
 
 ###### Inherited from
 
@@ -108,13 +108,13 @@ Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-
 
 > `readonly` **core**: [`XrplCore`](core.md#xrplcore)
 
-Defined in: [src/api/xrpl/manager.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L14)
+Defined in: [src/api/xrpl/manager.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L14)
 
 ##### nativeCoin
 
 > `readonly` **nativeCoin**: [`Token`](../common.md#token)
 
-Defined in: [src/api/xrpl/manager.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L13)
+Defined in: [src/api/xrpl/manager.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L13)
 
 ###### Implementation of
 
@@ -124,7 +124,7 @@ Defined in: [src/api/xrpl/manager.ts:13](https://gitlab.com/united-network-bank-
 
 > `readonly` **type**: `"xrpl"` = `"xrpl"`
 
-Defined in: [src/api/xrpl/manager.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L12)
+Defined in: [src/api/xrpl/manager.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L12)
 
 ###### Implementation of
 
@@ -136,7 +136,7 @@ Defined in: [src/api/xrpl/manager.ts:12](https://gitlab.com/united-network-bank-
 
 > `protected` **\_checkTokenOnChain**(`address`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/xrpl/manager.ts:64](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L64)
+Defined in: [src/api/xrpl/manager.ts:64](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L64)
 
 ###### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/api/xrpl/manager.ts:64](https://gitlab.com/united-network-bank-
 
 > `protected` **\_createToken**(`metadata`): [`Token`](../common.md#token)
 
-Defined in: [src/api/xrpl/manager.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L55)
+Defined in: [src/api/xrpl/manager.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L55)
 
 ###### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [src/api/xrpl/manager.ts:55](https://gitlab.com/united-network-bank-
 
 > `protected` **\_getLazyTicker**(`metadata`): [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L143)
+Defined in: [src/api/manager-base.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L143)
 
 ###### Parameters
 
@@ -196,7 +196,7 @@ Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank
 
 > `protected` **\_normalizeAddress**(`address`): `string`
 
-Defined in: [src/api/xrpl/manager.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L51)
+Defined in: [src/api/xrpl/manager.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L51)
 
 ###### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [src/api/xrpl/manager.ts:51](https://gitlab.com/united-network-bank-
 
 > **addToken**(`token`): `void`
 
-Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L41)
+Defined in: [src/api/manager-base.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L41)
 
 ###### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-
 
 > **addTokenByMetadata**(`metadata`): `void`
 
-Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L49)
+Defined in: [src/api/manager-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L49)
 
 ###### Parameters
 
@@ -264,7 +264,7 @@ Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-
 
 > **findTokens**(`text`): `Promise`\<[`Token`](../common.md#token)[]\>
 
-Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L67)
+Defined in: [src/api/manager-base.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L67)
 
 ###### Parameters
 
@@ -288,7 +288,7 @@ Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-
 
 > **getToken**(`id`): `undefined` \| [`Token`](../common.md#token)
 
-Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L59)
+Defined in: [src/api/manager-base.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L59)
 
 ###### Parameters
 
@@ -312,7 +312,7 @@ Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-
 
 > **getTokens**(): [`Token`](../common.md#token)[]
 
-Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L63)
+Defined in: [src/api/manager-base.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L63)
 
 ###### Returns
 
@@ -330,7 +330,7 @@ Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/xrpl/manager.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L43)
+Defined in: [src/api/xrpl/manager.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L43)
 
 ###### Parameters
 
@@ -350,7 +350,7 @@ Defined in: [src/api/xrpl/manager.ts:43](https://gitlab.com/united-network-bank-
 
 > **isValidAddress**(`_address`): `boolean`
 
-Defined in: [src/api/xrpl/manager.ts:47](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/manager.ts#L47)
+Defined in: [src/api/xrpl/manager.ts:47](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/manager.ts#L47)
 
 ###### Parameters
 

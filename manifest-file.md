@@ -1,55 +1,77 @@
-# Blockchain Manifest File
+# Blockchain Manifest Files
 
-The manifest is a JSON file that defines all the essential configuration and metadata required to integrate a new blockchain network into the system.
-
-## Core Purpose
-
-The manifest file serves as a centralized "blueprint" for a specific blockchain. Its primary purpose is to provide the `createManager` factory with all the necessary parameters to instantiate the correct `BlockchainManager`. This declarative approach makes the system highly modular and simplifies the process of adding, updating, or maintaining support for various networks.
+Manifest files are declarative JSON configurations located in `src/api/manifests/` that define RPC endpoints, chain IDs, native token specifications, and token lists for each supported network.
 
 ---
 
-## File Structure and Fields
+## Manifest Directory Structure
 
-Each manifest file is a JSON object. The fields can be grouped into several logical categories: core identification, network endpoints, token configuration, and explorer details.
+```text
+src/api/manifests/
+├── arbitrum.json
+├── avalanche.json
+├── base.json
+├── binance.json
+├── bitcoin.json
+├── coti.json
+├── ethereum.json
+├── katana.json
+├── polygon.json
+├── solana.json
+├── ton.json
+├── tron.json
+├── venom.json
+└── xrpl.json
+```
 
-### Core Identification
+---
 
-These fields are essential for identifying the network and selecting the correct manager.
+## Schema and Key Fields
 
-| Field | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `name` | `string` | ✅ Yes | The human-readable name of the blockchain (e.g., "Ethereum", "BNB Chain"). |
-| `chain` | `string` | ✅ Yes | A unique, machine-readable identifier for the chain (e.g., "eth_mainnet", "solana_mainnet"). |
-| `type` | `string` | ✅ Yes | The type of manager to instantiate. This is the most critical field for the factory. Valid values include `evm`, `bitcoin`, `solana`, `tron`, `ton`, `xrpl`, `venom`. |
-| `version` | `number` | ✅ Yes | The version of the manifest schema. Currently should be `1`. |
-
-### Network Endpoints
-
-These fields define the API and RPC endpoints for interacting with the blockchain.
-
-| Field | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `rpcUrl` | `string` | ✅ Yes | The primary JSON-RPC endpoint for sending transactions and reading chain data. (Used by EVM, Solana, Tron, XRPL, Venom). |
-| `apiBaseUrl` | `string` | ✅ Yes | The base URL for a RESTful API service that provides blockchain data. (Used by Bitcoin, TON). |
-| `scannerApiUrl` | `string` | Conditional | The API endpoint for a block explorer's backend service, used for fetching transaction history. (e.g., Etherscan API for EVM chains). |
-| `scannerApiHost`| `string` | Conditional | The host for the block explorer API. (Used by Tron). |
-| `multicallAddress`| `string` | Conditional | The contract address for a Multicall contract, used for batching read calls on EVM-compatible chains. |
-| `chainId` | `number` | Conditional | The unique chain ID for an EVM-compatible network (e.g., `1` for Ethereum). |
-| `network` | `string` | Conditional | The network identifier for Bitcoin (e.g., `bitcoin`). |
-
-### Native Token and Price Provider
-
-This section defines the native currency of the blockchain and how to fetch its price.
-
-| Field | Type | Required | Description |
-| :--- | :--- | :--- | :--- |
-| `nativeToken` | `object` | ✅ Yes | An object containing details about the native coin (e.g., ETH, BTC). See structure below. |
-| `priceProvider` | `object` | ✅ Yes | An object defining the service used to get token prices. See structure below. |
-
-#### `nativeToken` Object Structure
 ```json
 {
   "name": "Ethereum",
-  "symbol": "ETH",
-  "decimals": 18
+  "chain": "eth_mainnet",
+  "type": "evm",
+  "version": 1,
+  "chainId": 1,
+  "rpcUrl": "https://your-eth-rpc.com",
+  "scannerApiUrl": "https://api.etherscan.io",
+  "multicallAddress": "0x5BA1e12693Dc8F9c48aAD8770482f4739bEeD696",
+  "nativeToken": {
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "decimals": 18
+  },
+  "tokens": [
+    {
+      "name": "Tether USD",
+      "symbol": "USDT",
+      "decimals": 6,
+      "address": "0xdac17f958d2ee523a2206206994597c13d831ec7"
+    }
+  ]
 }
+```
+
+### Field Descriptions
+
+| Field | Description |
+| :--- | :--- |
+| `name` | Human-readable network name shown in the wallet. |
+| `type` | Determines which `BlockchainManager` handles this chain: `evm`, `bitcoin`, `solana`, `ton`, `tron`, `xrpl`, `venom`. |
+| `chainId` | Network ID for EVM chains (e.g., 1 for Ethereum, 56 for BSC, 137 for Polygon). |
+| `rpcUrl` | Primary JSON-RPC endpoint for sending transactions and reading state. |
+| `scannerApiUrl` | Block explorer API for transaction history. |
+| `multicallAddress` | Address of Multicall contract on EVM chains to batch balance requests. |
+| `nativeToken` | Defines symbol, name, and decimal places of the native coin. |
+| `tokens` | Pre-configured list of popular tokens to show in the balance list. |
+
+---
+
+## Changing RPC Endpoints
+
+To point any blockchain to your own RPC provider (such as Alchemy, Infura, or a self-hosted node):
+1. Open the corresponding file in `src/api/manifests/` (e.g. `solana.json` or `ethereum.json`).
+2. Update the `rpcUrl` field to your node URL.
+3. If using an explorer API key (Etherscan, Solscan), update `scannerApiUrl`.

@@ -10,7 +10,7 @@
 
 ### HttpClient
 
-Defined in: [src/api/http-client.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L11)
+Defined in: [src/api/http-client.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L11)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/http-client.ts:11](https://gitlab.com/united-network-bank-c
 
 > **new HttpClient**(`args`): [`HttpClient`](#httpclient)
 
-Defined in: [src/api/http-client.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L16)
+Defined in: [src/api/http-client.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L16)
 
 ###### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/api/http-client.ts:16](https://gitlab.com/united-network-bank-c
 
 > `readonly` **baseUrl**: `URL`
 
-Defined in: [src/api/http-client.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L13)
+Defined in: [src/api/http-client.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L13)
 
 #### Methods
 
@@ -50,7 +50,7 @@ Defined in: [src/api/http-client.ts:13](https://gitlab.com/united-network-bank-c
 
 > **fetch**(`args`): `Promise`\<`Response`\>
 
-Defined in: [src/api/http-client.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L68)
+Defined in: [src/api/http-client.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L68)
 
 ###### Parameters
 
@@ -84,7 +84,7 @@ Defined in: [src/api/http-client.ts:68](https://gitlab.com/united-network-bank-c
 
 > **getTyped**\<`SchemaType`\>(`args`): `Promise`\<`TypeOf`\<`SchemaType`\>\>
 
-Defined in: [src/api/http-client.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L24)
+Defined in: [src/api/http-client.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L24)
 
 ###### Type Parameters
 
@@ -120,7 +120,7 @@ Defined in: [src/api/http-client.ts:24](https://gitlab.com/united-network-bank-c
 
 > **postTyped**\<`SchemaType`\>(`args`): `Promise`\<`TypeOf`\<`SchemaType`\>\>
 
-Defined in: [src/api/http-client.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L44)
+Defined in: [src/api/http-client.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L44)
 
 ###### Type Parameters
 
@@ -160,7 +160,7 @@ Defined in: [src/api/http-client.ts:44](https://gitlab.com/united-network-bank-c
 
 > `static` **parseTypedResponse**\<`SchemaType`\>(`args`): `Promise`\<`TypeOf`\<`SchemaType`\>\>
 
-Defined in: [src/api/http-client.ts:117](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/http-client.ts#L117)
+Defined in: [src/api/http-client.ts:117](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/http-client.ts#L117)
 
 ###### Type Parameters
 

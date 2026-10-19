@@ -10,7 +10,7 @@
 
 ### ConfigurableNavigator
 
-Defined in: [src/plugins/utils/datas.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L34)
+Defined in: [src/plugins/utils/datas.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L34)
 
 #### Extended by
 
@@ -23,13 +23,13 @@ Defined in: [src/plugins/utils/datas.ts:34](https://gitlab.com/united-network-ba
 
 > `optional` **navigator**: `Navigator`
 
-Defined in: [src/plugins/utils/datas.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L38)
+Defined in: [src/plugins/utils/datas.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L38)
 
 ***
 
 ### DebounceFilterOptions
 
-Defined in: [src/plugins/utils/datas.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L41)
+Defined in: [src/plugins/utils/datas.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L41)
 
 #### Properties
 
@@ -37,7 +37,7 @@ Defined in: [src/plugins/utils/datas.ts:41](https://gitlab.com/united-network-ba
 
 > `optional` **maxWait**: `MaybeRefOrGetter`\<`number`\>
 
-Defined in: [src/plugins/utils/datas.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L46)
+Defined in: [src/plugins/utils/datas.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L46)
 
 The maximum time allowed to be delayed before it's invoked.
 In milliseconds.
@@ -46,7 +46,7 @@ In milliseconds.
 
 > `optional` **rejectOnCancel**: `boolean`
 
-Defined in: [src/plugins/utils/datas.ts:53](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L53)
+Defined in: [src/plugins/utils/datas.ts:53](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L53)
 
 Whether to reject the last call if it's been cancel.
 
@@ -60,7 +60,7 @@ false
 
 ### FunctionWrapperOptions
 
-Defined in: [src/plugins/utils/datas.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L56)
+Defined in: [src/plugins/utils/datas.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L56)
 
 #### Type Parameters
 
@@ -78,25 +78,25 @@ Defined in: [src/plugins/utils/datas.ts:56](https://gitlab.com/united-network-ba
 
 > **args**: `Args`
 
-Defined in: [src/plugins/utils/datas.ts:58](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L58)
+Defined in: [src/plugins/utils/datas.ts:58](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L58)
 
 ##### fn
 
 > **fn**: [`FunctionArgs`](#functionargs)\<`Args`, `This`\>
 
-Defined in: [src/plugins/utils/datas.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L57)
+Defined in: [src/plugins/utils/datas.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L57)
 
 ##### thisArg
 
 > **thisArg**: `This`
 
-Defined in: [src/plugins/utils/datas.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L59)
+Defined in: [src/plugins/utils/datas.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L59)
 
 ***
 
 ### Pausable
 
-Defined in: [src/plugins/utils/datas.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L17)
+Defined in: [src/plugins/utils/datas.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L17)
 
 #### Properties
 
@@ -104,7 +104,7 @@ Defined in: [src/plugins/utils/datas.ts:17](https://gitlab.com/united-network-ba
 
 > `readonly` **isActive**: `Readonly`\<`ShallowRef`\<`boolean`\>\>
 
-Defined in: [src/plugins/utils/datas.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L21)
+Defined in: [src/plugins/utils/datas.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L21)
 
 A ref indicate whether a pausable instance is active
 
@@ -112,7 +112,7 @@ A ref indicate whether a pausable instance is active
 
 > **pause**: [`Fn`](#fn-1)
 
-Defined in: [src/plugins/utils/datas.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L26)
+Defined in: [src/plugins/utils/datas.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L26)
 
 Temporary pause the effect from executing
 
@@ -120,7 +120,7 @@ Temporary pause the effect from executing
 
 > **resume**: [`Fn`](#fn-1)
 
-Defined in: [src/plugins/utils/datas.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L31)
+Defined in: [src/plugins/utils/datas.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L31)
 
 Resume the effects
 
@@ -128,7 +128,7 @@ Resume the effects
 
 ### UntilArrayInstance
 
-Defined in: [src/plugins/utils/datas.ts:130](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L130)
+Defined in: [src/plugins/utils/datas.ts:130](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L130)
 
 #### Extends
 
@@ -146,7 +146,7 @@ Defined in: [src/plugins/utils/datas.ts:130](https://gitlab.com/united-network-b
 
 > **changed**: (`options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L126)
+Defined in: [src/plugins/utils/datas.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L126)
 
 ###### Parameters
 
@@ -166,7 +166,7 @@ Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-b
 
 > **changedTimes**: (`n?`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L127)
+Defined in: [src/plugins/utils/datas.ts:127](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L127)
 
 ###### Parameters
 
@@ -190,13 +190,13 @@ Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-b
 
 > `readonly` **not**: [`UntilArrayInstance`](#untilarrayinstance)\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:131](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L131)
+Defined in: [src/plugins/utils/datas.ts:131](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L131)
 
 ##### toContains()
 
 > **toContains**: (`value`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:133](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L133)
+Defined in: [src/plugins/utils/datas.ts:133](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L133)
 
 ###### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [src/plugins/utils/datas.ts:133](https://gitlab.com/united-network-b
 
 > **toMatch**: \<`U`\>(`condition`, `options?`) => `Promise`\<`U`\> & (`condition`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:119](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L119)
+Defined in: [src/plugins/utils/datas.ts:119](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L119)
 
 ###### Inherited from
 
@@ -226,7 +226,7 @@ Defined in: [src/plugins/utils/datas.ts:119](https://gitlab.com/united-network-b
 
 ### UntilBaseInstance
 
-Defined in: [src/plugins/utils/datas.ts:118](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L118)
+Defined in: [src/plugins/utils/datas.ts:118](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L118)
 
 #### Extended by
 
@@ -249,7 +249,7 @@ Defined in: [src/plugins/utils/datas.ts:118](https://gitlab.com/united-network-b
 
 > **changed**: (`options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L126)
+Defined in: [src/plugins/utils/datas.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L126)
 
 ###### Parameters
 
@@ -265,7 +265,7 @@ Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-b
 
 > **changedTimes**: (`n?`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L127)
+Defined in: [src/plugins/utils/datas.ts:127](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L127)
 
 ###### Parameters
 
@@ -285,13 +285,13 @@ Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-b
 
 > **toMatch**: \<`U`\>(`condition`, `options?`) => `Not` *extends* `true` ? `Promise`\<`Exclude`\<`T`, `U`\>\> : `Promise`\<`U`\> & (`condition`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:119](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L119)
+Defined in: [src/plugins/utils/datas.ts:119](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L119)
 
 ***
 
 ### UntilToMatchOptions
 
-Defined in: [src/plugins/utils/datas.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L87)
+Defined in: [src/plugins/utils/datas.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L87)
 
 Promised one-time watch for changes
 
@@ -315,7 +315,7 @@ alert('Counter is now larger than 7!')
 
 > `optional` **deep**: `number` \| `boolean`
 
-Defined in: [src/plugins/utils/datas.ts:115](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L115)
+Defined in: [src/plugins/utils/datas.ts:115](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L115)
 
 `deep` option for internal watch
 
@@ -329,7 +329,7 @@ Defined in: [src/plugins/utils/datas.ts:115](https://gitlab.com/united-network-b
 
 > `optional` **flush**: `"post"` \| `"pre"` \| `"sync"`
 
-Defined in: [src/plugins/utils/datas.ts:108](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L108)
+Defined in: [src/plugins/utils/datas.ts:108](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L108)
 
 `flush` option for internal watch
 
@@ -343,7 +343,7 @@ Defined in: [src/plugins/utils/datas.ts:108](https://gitlab.com/united-network-b
 
 > `optional` **throwOnTimeout**: `boolean`
 
-Defined in: [src/plugins/utils/datas.ts:101](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L101)
+Defined in: [src/plugins/utils/datas.ts:101](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L101)
 
 Reject the promise when timeout
 
@@ -357,7 +357,7 @@ false
 
 > `optional` **timeout**: `number`
 
-Defined in: [src/plugins/utils/datas.ts:94](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L94)
+Defined in: [src/plugins/utils/datas.ts:94](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L94)
 
 Milliseconds timeout for promise to resolve/reject if the when condition does not meet.
 0 for never timed out
@@ -372,7 +372,7 @@ Milliseconds timeout for promise to resolve/reject if the when condition does no
 
 ### UntilValueInstance
 
-Defined in: [src/plugins/utils/datas.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L65)
+Defined in: [src/plugins/utils/datas.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L65)
 
 #### Extends
 
@@ -394,7 +394,7 @@ Defined in: [src/plugins/utils/datas.ts:65](https://gitlab.com/united-network-ba
 
 > **changed**: (`options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L126)
+Defined in: [src/plugins/utils/datas.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L126)
 
 ###### Parameters
 
@@ -414,7 +414,7 @@ Defined in: [src/plugins/utils/datas.ts:126](https://gitlab.com/united-network-b
 
 > **changedTimes**: (`n?`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L127)
+Defined in: [src/plugins/utils/datas.ts:127](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L127)
 
 ###### Parameters
 
@@ -438,13 +438,13 @@ Defined in: [src/plugins/utils/datas.ts:127](https://gitlab.com/united-network-b
 
 > `readonly` **not**: [`UntilValueInstance`](#untilvalueinstance)\<`T`, `Not` *extends* `true` ? `false` : `true`\>
 
-Defined in: [src/plugins/utils/datas.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L66)
+Defined in: [src/plugins/utils/datas.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L66)
 
 ##### toBe()
 
 > **toBe**: \<`P`\>(`value`, `options?`) => `Not` *extends* `true` ? `Promise`\<`T`\> : `Promise`\<`P`\>
 
-Defined in: [src/plugins/utils/datas.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L68)
+Defined in: [src/plugins/utils/datas.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L68)
 
 ###### Type Parameters
 
@@ -470,7 +470,7 @@ Defined in: [src/plugins/utils/datas.ts:68](https://gitlab.com/united-network-ba
 
 > **toBeNaN**: (`options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:72](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L72)
+Defined in: [src/plugins/utils/datas.ts:72](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L72)
 
 ###### Parameters
 
@@ -486,7 +486,7 @@ Defined in: [src/plugins/utils/datas.ts:72](https://gitlab.com/united-network-ba
 
 > **toBeNull**: (`options?`) => `Not` *extends* `true` ? `Promise`\<`Exclude`\<`T`, `null`\>\> : `Promise`\<`null`\>
 
-Defined in: [src/plugins/utils/datas.ts:70](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L70)
+Defined in: [src/plugins/utils/datas.ts:70](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L70)
 
 ###### Parameters
 
@@ -502,7 +502,7 @@ Defined in: [src/plugins/utils/datas.ts:70](https://gitlab.com/united-network-ba
 
 > **toBeTruthy**: (`options?`) => `Not` *extends* `true` ? `Promise`\<`T` & `Falsy`\> : `Promise`\<`Exclude`\<`T`, `Falsy`\>\>
 
-Defined in: [src/plugins/utils/datas.ts:69](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L69)
+Defined in: [src/plugins/utils/datas.ts:69](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L69)
 
 ###### Parameters
 
@@ -518,7 +518,7 @@ Defined in: [src/plugins/utils/datas.ts:69](https://gitlab.com/united-network-ba
 
 > **toBeUndefined**: (`options?`) => `Not` *extends* `true` ? `Promise`\<`Exclude`\<`T`, `undefined`\>\> : `Promise`\<`undefined`\>
 
-Defined in: [src/plugins/utils/datas.ts:71](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L71)
+Defined in: [src/plugins/utils/datas.ts:71](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L71)
 
 ###### Parameters
 
@@ -534,7 +534,7 @@ Defined in: [src/plugins/utils/datas.ts:71](https://gitlab.com/united-network-ba
 
 > **toMatch**: \<`U`\>(`condition`, `options?`) => `Not` *extends* `true` ? `Promise`\<`Exclude`\<`T`, `U`\>\> : `Promise`\<`U`\> & (`condition`, `options?`) => `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:119](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L119)
+Defined in: [src/plugins/utils/datas.ts:119](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L119)
 
 ###### Inherited from
 
@@ -546,7 +546,7 @@ Defined in: [src/plugins/utils/datas.ts:119](https://gitlab.com/united-network-b
 
 > **AnyFn** = (...`args`) => `any`
 
-Defined in: [src/plugins/utils/datas.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L11)
+Defined in: [src/plugins/utils/datas.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L11)
 
 #### Parameters
 
@@ -564,7 +564,7 @@ Defined in: [src/plugins/utils/datas.ts:11](https://gitlab.com/united-network-ba
 
 > **ArgumentsType**\<`T`\> = `T` *extends* (...`args`) => `any` ? `U` : `never`
 
-Defined in: [src/plugins/utils/datas.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L12)
+Defined in: [src/plugins/utils/datas.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L12)
 
 #### Type Parameters
 
@@ -578,7 +578,7 @@ Defined in: [src/plugins/utils/datas.ts:12](https://gitlab.com/united-network-ba
 
 > **Arrayable**\<`T`\> = `T`[] \| `T`
 
-Defined in: [src/plugins/utils/datas.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L10)
+Defined in: [src/plugins/utils/datas.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L10)
 
 #### Type Parameters
 
@@ -592,7 +592,7 @@ Defined in: [src/plugins/utils/datas.ts:10](https://gitlab.com/united-network-ba
 
 > **ElementOf**\<`T`\> = `T` *extends* infer E[] ? `E` : `never`
 
-Defined in: [src/plugins/utils/datas.ts:62](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L62)
+Defined in: [src/plugins/utils/datas.ts:62](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L62)
 
 #### Type Parameters
 
@@ -606,7 +606,7 @@ Defined in: [src/plugins/utils/datas.ts:62](https://gitlab.com/united-network-ba
 
 > **EventFilter**\<`Args`, `This`, `Invoke`\> = (`invoke`, `options`) => `ReturnType`\<`Invoke`\> \| [`Promisify`](#promisify)\<`ReturnType`\<`Invoke`\>\>
 
-Defined in: [src/plugins/utils/datas.ts:290](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L290)
+Defined in: [src/plugins/utils/datas.ts:290](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L290)
 
 #### Type Parameters
 
@@ -642,7 +642,7 @@ Defined in: [src/plugins/utils/datas.ts:290](https://gitlab.com/united-network-b
 
 > **Fn** = () => `void`
 
-Defined in: [src/plugins/utils/datas.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L9)
+Defined in: [src/plugins/utils/datas.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L9)
 
 #### Returns
 
@@ -654,7 +654,7 @@ Defined in: [src/plugins/utils/datas.ts:9](https://gitlab.com/united-network-ban
 
 > **FunctionArgs**\<`Args`, `Return`\> = (...`args`) => `Return`
 
-Defined in: [src/plugins/utils/datas.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L14)
+Defined in: [src/plugins/utils/datas.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L14)
 
 #### Type Parameters
 
@@ -682,7 +682,7 @@ Defined in: [src/plugins/utils/datas.ts:14](https://gitlab.com/united-network-ba
 
 > **Promisify**\<`T`\> = `Promise`\<`Awaited`\<`T`\>\>
 
-Defined in: [src/plugins/utils/datas.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L13)
+Defined in: [src/plugins/utils/datas.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L13)
 
 #### Type Parameters
 
@@ -696,7 +696,7 @@ Defined in: [src/plugins/utils/datas.ts:13](https://gitlab.com/united-network-ba
 
 > **PromisifyFn**\<`T`\> = (...`args`) => [`Promisify`](#promisify)\<`ReturnType`\<`T`\>\>
 
-Defined in: [src/plugins/utils/datas.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L15)
+Defined in: [src/plugins/utils/datas.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L15)
 
 #### Type Parameters
 
@@ -720,7 +720,7 @@ Defined in: [src/plugins/utils/datas.ts:15](https://gitlab.com/united-network-ba
 
 > **ShallowUnwrapRef**\<`T`\> = `T` *extends* `Ref`\<infer P\> ? `P` : `T`
 
-Defined in: [src/plugins/utils/datas.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L63)
+Defined in: [src/plugins/utils/datas.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L63)
 
 #### Type Parameters
 
@@ -734,7 +734,7 @@ Defined in: [src/plugins/utils/datas.ts:63](https://gitlab.com/united-network-ba
 
 > `const` **defaultDocument**: `undefined` \| `Document`
 
-Defined in: [src/plugins/utils/datas.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L5)
+Defined in: [src/plugins/utils/datas.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L5)
 
 ***
 
@@ -742,7 +742,7 @@ Defined in: [src/plugins/utils/datas.ts:5](https://gitlab.com/united-network-ban
 
 > `const` **defaultLocation**: `undefined` \| `Location`
 
-Defined in: [src/plugins/utils/datas.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L7)
+Defined in: [src/plugins/utils/datas.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L7)
 
 ***
 
@@ -750,7 +750,7 @@ Defined in: [src/plugins/utils/datas.ts:7](https://gitlab.com/united-network-ban
 
 > `const` **defaultNavigator**: `undefined` \| `Navigator`
 
-Defined in: [src/plugins/utils/datas.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L6)
+Defined in: [src/plugins/utils/datas.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L6)
 
 ***
 
@@ -758,7 +758,7 @@ Defined in: [src/plugins/utils/datas.ts:6](https://gitlab.com/united-network-ban
 
 > `const` **defaultWindow**: `undefined` \| `Window` & *typeof* `globalThis`
 
-Defined in: [src/plugins/utils/datas.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L4)
+Defined in: [src/plugins/utils/datas.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L4)
 
 ***
 
@@ -766,7 +766,7 @@ Defined in: [src/plugins/utils/datas.ts:4](https://gitlab.com/united-network-ban
 
 > `const` **isClient**: `boolean`
 
-Defined in: [src/plugins/utils/datas.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L3)
+Defined in: [src/plugins/utils/datas.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L3)
 
 ## Functions
 
@@ -774,7 +774,7 @@ Defined in: [src/plugins/utils/datas.ts:3](https://gitlab.com/united-network-ban
 
 > **createFilterWrapper**\<`T`\>(`filter`, `fn`): (`this`, ...`args`) => `Promise`\<`Awaited`\<`ReturnType`\<`T`\>\>\>
 
-Defined in: [src/plugins/utils/datas.ts:301](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L301)
+Defined in: [src/plugins/utils/datas.ts:301](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L301)
 
 #### Type Parameters
 
@@ -816,7 +816,7 @@ Defined in: [src/plugins/utils/datas.ts:301](https://gitlab.com/united-network-b
 
 > **debounceFilter**(`ms`, `options`): [`EventFilter`](#eventfilter)\<`any`[], `any`, [`AnyFn`](#anyfn)\>
 
-Defined in: [src/plugins/utils/datas.ts:317](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L317)
+Defined in: [src/plugins/utils/datas.ts:317](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L317)
 
 Create an EventFilter that debounce the events
 
@@ -840,7 +840,7 @@ Create an EventFilter that debounce the events
 
 > **isObject**(`val`): `val is object`
 
-Defined in: [src/plugins/utils/datas.ts:298](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L298)
+Defined in: [src/plugins/utils/datas.ts:298](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L298)
 
 #### Parameters
 
@@ -858,7 +858,7 @@ Defined in: [src/plugins/utils/datas.ts:298](https://gitlab.com/united-network-b
 
 > **noop**(): `void`
 
-Defined in: [src/plugins/utils/datas.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L8)
+Defined in: [src/plugins/utils/datas.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L8)
 
 #### Returns
 
@@ -870,7 +870,7 @@ Defined in: [src/plugins/utils/datas.ts:8](https://gitlab.com/united-network-ban
 
 > **promiseTimeout**(`ms`, `throwOnTimeout`, `reason`): `Promise`\<`void`\>
 
-Defined in: [src/plugins/utils/datas.ts:371](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L371)
+Defined in: [src/plugins/utils/datas.ts:371](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L371)
 
 #### Parameters
 
@@ -896,7 +896,7 @@ Defined in: [src/plugins/utils/datas.ts:371](https://gitlab.com/united-network-b
 
 > **toArray**\<`T`\>(`value`): `T` *extends* readonly `any`[] ? `T`\<`T`\> : \[`T`\]
 
-Defined in: [src/plugins/utils/datas.ts:295](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L295)
+Defined in: [src/plugins/utils/datas.ts:295](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L295)
 
 #### Type Parameters
 
@@ -920,7 +920,7 @@ Defined in: [src/plugins/utils/datas.ts:295](https://gitlab.com/united-network-b
 
 > **tryOnScopeDispose**(`fn`): `boolean`
 
-Defined in: [src/plugins/utils/datas.ts:384](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L384)
+Defined in: [src/plugins/utils/datas.ts:384](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L384)
 
 #### Parameters
 
@@ -940,7 +940,7 @@ Defined in: [src/plugins/utils/datas.ts:384](https://gitlab.com/united-network-b
 
 > **until**\<`T`\>(`r`): [`UntilArrayInstance`](#untilarrayinstance)\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:284](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L284)
+Defined in: [src/plugins/utils/datas.ts:284](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L284)
 
 ##### Type Parameters
 
@@ -962,7 +962,7 @@ Defined in: [src/plugins/utils/datas.ts:284](https://gitlab.com/united-network-b
 
 > **until**\<`T`\>(`r`): [`UntilValueInstance`](#untilvalueinstance)\<`T`\>
 
-Defined in: [src/plugins/utils/datas.ts:285](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L285)
+Defined in: [src/plugins/utils/datas.ts:285](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L285)
 
 ##### Type Parameters
 

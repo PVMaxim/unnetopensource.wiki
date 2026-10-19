@@ -12,7 +12,7 @@
 
 > **assert**(`condition`, `failureMessage?`): `asserts condition`
 
-Defined in: [src/plugins/qrcode-reader/misc/util.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-reader/misc/util.ts#L43)
+Defined in: [src/plugins/qrcode-reader/misc/util.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-reader/misc/util.ts#L43)
 
 Throws an error if the `condition` in the first argument is `false`.
 This function is useful to make assumptions explicit. For example,
@@ -55,7 +55,7 @@ can access properties without type error.
 
 > **assertNever**(`_witness`): `never`
 
-Defined in: [src/plugins/qrcode-reader/misc/util.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-reader/misc/util.ts#L49)
+Defined in: [src/plugins/qrcode-reader/misc/util.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-reader/misc/util.ts#L49)
 
 #### Parameters
 
@@ -73,7 +73,7 @@ Defined in: [src/plugins/qrcode-reader/misc/util.ts:49](https://gitlab.com/unite
 
 > **idempotent**\<`T`\>(`action`): (...`args`) => `undefined` \| `T`
 
-Defined in: [src/plugins/qrcode-reader/misc/util.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-reader/misc/util.ts#L5)
+Defined in: [src/plugins/qrcode-reader/misc/util.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-reader/misc/util.ts#L5)
 
 Takes a function `action` and returns a new function, that behaves
 like action but when called a second time does nothing.

@@ -12,7 +12,7 @@
 
 > `const` **resolveRef**: \{\<`T`\>(`r`): `Readonly`\<`Ref`\<`T`\>\>; \<`T`\>(`r`): `ComputedRef`\<`T`\>; \<`T`\>(`r`): `Ref`\<`T`\>; \<`T`\>(`r`): `Ref`\<`T`\>; \<`T`, `K`\>(`object`, `key`): `ToRef`\<`T`\[`K`\]\>; \<`T`, `K`\>(`object`, `key`, `defaultValue`): `ToRef`\<`Exclude`\<`T`\[`K`\], `undefined`\>\>; \} = `toRef`
 
-Defined in: [src/plugins/utils/toRef.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L28)
+Defined in: [src/plugins/utils/toRef.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L28)
 
 #### Call Signature
 
@@ -178,7 +178,7 @@ use `toRef` instead
 
 > **toRef**\<`T`\>(`r`): `Readonly`\<`Ref`\<`T`\>\>
 
-Defined in: [src/plugins/utils/toRef.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L10)
+Defined in: [src/plugins/utils/toRef.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L10)
 
 Normalize value/ref/getter to `ref` or `computed`.
 
@@ -202,7 +202,7 @@ Normalize value/ref/getter to `ref` or `computed`.
 
 > **toRef**\<`T`\>(`r`): `ComputedRef`\<`T`\>
 
-Defined in: [src/plugins/utils/toRef.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L11)
+Defined in: [src/plugins/utils/toRef.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L11)
 
 Normalize value/ref/getter to `ref` or `computed`.
 
@@ -226,7 +226,7 @@ Normalize value/ref/getter to `ref` or `computed`.
 
 > **toRef**\<`T`\>(`r`): `Ref`\<`T`\>
 
-Defined in: [src/plugins/utils/toRef.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L12)
+Defined in: [src/plugins/utils/toRef.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L12)
 
 Normalize value/ref/getter to `ref` or `computed`.
 
@@ -250,7 +250,7 @@ Normalize value/ref/getter to `ref` or `computed`.
 
 > **toRef**\<`T`\>(`r`): `Ref`\<`T`\>
 
-Defined in: [src/plugins/utils/toRef.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L13)
+Defined in: [src/plugins/utils/toRef.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L13)
 
 Normalize value/ref/getter to `ref` or `computed`.
 
@@ -274,7 +274,7 @@ Normalize value/ref/getter to `ref` or `computed`.
 
 > **toRef**\<`T`, `K`\>(`object`, `key`): `ToRef`\<`T`\[`K`\]\>
 
-Defined in: [src/plugins/utils/toRef.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L14)
+Defined in: [src/plugins/utils/toRef.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L14)
 
 Normalize value/ref/getter to `ref` or `computed`.
 
@@ -306,7 +306,7 @@ Normalize value/ref/getter to `ref` or `computed`.
 
 > **toRef**\<`T`, `K`\>(`object`, `key`, `defaultValue`): `ToRef`\<`Exclude`\<`T`\[`K`\], `undefined`\>\>
 
-Defined in: [src/plugins/utils/toRef.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/toRef.ts#L15)
+Defined in: [src/plugins/utils/toRef.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/toRef.ts#L15)
 
 Normalize value/ref/getter to `ref` or `computed`.
 

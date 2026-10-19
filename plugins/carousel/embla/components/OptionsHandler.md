@@ -12,7 +12,7 @@
 
 > **OptionsHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/OptionsHandler.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/OptionsHandler.ts#L6)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:6](https://
 
 > **mergeOptions**: \<`TypeA`, `TypeB`\>(`optionsA`, `optionsB?`) => `TypeA`
 
-Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/OptionsHandler.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/OptionsHandler.ts#L7)
 
 ###### Type Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:7](https://
 
 > **optionsAtMedia**: \<`Type`\>(`options`) => `Type`
 
-Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/OptionsHandler.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/OptionsHandler.ts#L11)
 
 ###### Type Parameters
 
@@ -72,7 +72,7 @@ Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:11](https:/
 
 > **optionsMediaQueries**: (`optionsList`) => `MediaQueryList`[]
 
-Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/OptionsHandler.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/OptionsHandler.ts#L12)
 
 ###### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:12](https:/
 
 > **OptionsHandler**(`ownerWindow`): [`OptionsHandlerType`](#optionshandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/OptionsHandler.ts#L15)
+Defined in: [src/plugins/carousel/embla/components/OptionsHandler.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/OptionsHandler.ts#L15)
 
 #### Parameters
 

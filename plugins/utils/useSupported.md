@@ -12,7 +12,7 @@
 
 > **UseSupportedReturn** = `ReturnType`\<*typeof* [`useSupported`](#usesupported)\>
 
-Defined in: [src/plugins/utils/useSupported.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useSupported.ts#L15)
+Defined in: [src/plugins/utils/useSupported.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useSupported.ts#L15)
 
 ## Functions
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/utils/useSupported.ts:15](https://gitlab.com/united-net
 
 > **useSupported**(`callback`): `ComputedRef`\<`boolean`\>
 
-Defined in: [src/plugins/utils/useSupported.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useSupported.ts#L4)
+Defined in: [src/plugins/utils/useSupported.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useSupported.ts#L4)
 
 #### Parameters
 

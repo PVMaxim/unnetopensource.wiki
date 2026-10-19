@@ -10,7 +10,7 @@
 
 ### PriceProvider
 
-Defined in: [src/api/pricing.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L41)
+Defined in: [src/api/pricing.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L41)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/pricing.ts:41](https://gitlab.com/united-network-bank-card/
 
 > **new PriceProvider**(`args`): [`PriceProvider`](#priceprovider)
 
-Defined in: [src/api/pricing.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L55)
+Defined in: [src/api/pricing.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L55)
 
 ###### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/api/pricing.ts:55](https://gitlab.com/united-network-bank-card/
 
 > **\_getCoinList**(): `Promise`\<`CoinSearchItem`[]\>
 
-Defined in: [src/api/pricing.ts:152](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L152)
+Defined in: [src/api/pricing.ts:152](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L152)
 
 ###### Returns
 
@@ -52,7 +52,7 @@ Defined in: [src/api/pricing.ts:152](https://gitlab.com/united-network-bank-card
 
 > **clone**(): [`PriceProvider`](#priceprovider)
 
-Defined in: [src/api/pricing.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L68)
+Defined in: [src/api/pricing.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L68)
 
 ###### Returns
 
@@ -62,7 +62,7 @@ Defined in: [src/api/pricing.ts:68](https://gitlab.com/united-network-bank-card/
 
 > **findTokens**(`text`): `Promise`\<`CoinSearchItem`[]\>
 
-Defined in: [src/api/pricing.ts:137](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L137)
+Defined in: [src/api/pricing.ts:137](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L137)
 
 ###### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/api/pricing.ts:137](https://gitlab.com/united-network-bank-card
 
 > **getIconUrl**(`ticker`): `string`
 
-Defined in: [src/api/pricing.ts:148](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L148)
+Defined in: [src/api/pricing.ts:148](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L148)
 
 ###### Parameters
 
@@ -94,7 +94,7 @@ Defined in: [src/api/pricing.ts:148](https://gitlab.com/united-network-bank-card
 
 > **getPrice**(`ticker`): `Promise`\<`undefined` \| [`TokenPriceInfo`](common.md#tokenpriceinfo)\>
 
-Defined in: [src/api/pricing.ts:108](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L108)
+Defined in: [src/api/pricing.ts:108](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L108)
 
 ###### Parameters
 
@@ -110,7 +110,7 @@ Defined in: [src/api/pricing.ts:108](https://gitlab.com/united-network-bank-card
 
 > **getTickerByAddress**(`address`): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/pricing.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L82)
+Defined in: [src/api/pricing.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L82)
 
 ###### Parameters
 
@@ -126,7 +126,7 @@ Defined in: [src/api/pricing.ts:82](https://gitlab.com/united-network-bank-card/
 
 > **getTokenPriceByAddress**(`id`, `tokenAddress`): `Promise`\<`number`\>
 
-Defined in: [src/api/pricing.ts:179](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L179)
+Defined in: [src/api/pricing.ts:179](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L179)
 
 ###### Parameters
 
@@ -146,7 +146,7 @@ Defined in: [src/api/pricing.ts:179](https://gitlab.com/united-network-bank-card
 
 > **getTokenPriceByIds**(`id`): `Promise`\<`number`\>
 
-Defined in: [src/api/pricing.ts:189](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L189)
+Defined in: [src/api/pricing.ts:189](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L189)
 
 ###### Parameters
 
@@ -162,7 +162,7 @@ Defined in: [src/api/pricing.ts:189](https://gitlab.com/united-network-bank-card
 
 > **registerToken**(`ticker`): `void`
 
-Defined in: [src/api/pricing.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pricing.ts#L75)
+Defined in: [src/api/pricing.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pricing.ts#L75)
 
 ###### Parameters
 

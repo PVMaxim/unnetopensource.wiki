@@ -10,7 +10,7 @@
 
 ### EvmBlockchain
 
-Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmBlockchain.ts#L4)
+Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmBlockchain.ts#L4)
 
 #### Properties
 
@@ -18,10 +18,10 @@ Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:4](https://gitlab.com/un
 
 > **chainId**: [`EvmChainId`](evmChainId.md#evmchainid)
 
-Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmBlockchain.ts#L5)
+Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmBlockchain.ts#L5)
 
 ##### manager
 
 > **manager**: [`EvmManager`](../../evm/manager.md#evmmanager)
 
-Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmBlockchain.ts#L6)
+Defined in: [src/api/walletConnect/evm/evmBlockchain.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmBlockchain.ts#L6)

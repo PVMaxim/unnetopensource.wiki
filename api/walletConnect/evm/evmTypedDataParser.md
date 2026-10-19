@@ -10,7 +10,7 @@
 
 ### EvmTypedDataSignMethodVersion
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L4)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L4)
 
 #### Enumeration Members
 
@@ -18,25 +18,25 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:4](https://gitlab.c
 
 > **V1**: `0`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L5)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L5)
 
 ##### V3
 
 > **V3**: `1`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L6)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L6)
 
 ##### V4
 
 > **V4**: `2`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L7)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L7)
 
 ## Interfaces
 
 ### EvmTypedDataParsed
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L10)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L10)
 
 #### Properties
 
@@ -44,25 +44,25 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:10](https://gitlab.
 
 > **domainName**: `string`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L11)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L11)
 
 ##### message
 
 > **message**: `Record`\<`string`, `any`\>
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L13)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L13)
 
 ##### primaryType
 
 > **primaryType**: `string`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L12)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L12)
 
 ##### signMethodVersion
 
 > **signMethodVersion**: [`EvmTypedDataSignMethodVersion`](#evmtypeddatasignmethodversion)
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L14)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L14)
 
 ## Type Aliases
 
@@ -70,7 +70,7 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:14](https://gitlab.
 
 > **EvmTypedDataParsedDerefed** = `GetDerefed`\<[`EvmTypedDataParsedRef`](#evmtypeddataparsedref)\>
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L20)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L20)
 
 ***
 
@@ -78,7 +78,7 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:20](https://gitlab.
 
 > **EvmTypedDataParsedRef** = `ReturnType`\<*typeof* `evmTypedDataParser.parse`\>
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L19)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L19)
 
 ## Variables
 
@@ -86,4 +86,4 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:19](https://gitlab.
 
 > `const` **evmTypedDataParser**: `EvmTypedDataParser`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataParser.ts#L49)
+Defined in: [src/api/walletConnect/evm/evmTypedDataParser.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataParser.ts#L49)

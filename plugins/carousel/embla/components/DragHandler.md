@@ -12,7 +12,7 @@
 
 > **DragHandlerOptionType** = `boolean` \| `DragHandlerCallbackType`
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L29)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L29)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:29](https://gi
 
 > **DragHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L31)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L31)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:31](https://gi
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L33)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L33)
 
 ###### Returns
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:33](https://gi
 
 > **init**: (`emblaApi`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L32)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L32)
 
 ###### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:32](https://gi
 
 > **pointerDown**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L34)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L34)
 
 ###### Returns
 
@@ -66,7 +66,7 @@ Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:34](https://gi
 
 > **DragHandler**(`axis`, `rootNode`, `ownerDocument`, `ownerWindow`, `target`, `dragTracker`, `location`, `animation`, `scrollTo`, `scrollBody`, `scrollTarget`, `index`, `eventHandler`, `percentOfView`, `dragFree`, `dragThreshold`, `skipSnaps`, `baseFriction`, `watchDrag`): [`DragHandlerType`](#draghandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/DragHandler.ts#L37)
+Defined in: [src/plugins/carousel/embla/components/DragHandler.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/DragHandler.ts#L37)
 
 #### Parameters
 

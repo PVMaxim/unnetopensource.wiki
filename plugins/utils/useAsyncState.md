@@ -10,7 +10,7 @@
 
 ### UseAsyncStateOptions
 
-Defined in: [src/plugins/utils/useAsyncState.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L17)
+Defined in: [src/plugins/utils/useAsyncState.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L17)
 
 #### Type Parameters
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/utils/useAsyncState.ts:17](https://gitlab.com/united-ne
 
 > `optional` **delay**: `number`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L23)
+Defined in: [src/plugins/utils/useAsyncState.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L23)
 
 Delay for executing the promise. In milliseconds.
 
@@ -42,7 +42,7 @@ Delay for executing the promise. In milliseconds.
 
 > `optional` **immediate**: `boolean`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L33)
+Defined in: [src/plugins/utils/useAsyncState.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L33)
 
 Execute the promise right after the function is invoked.
 Will apply the delay if any.
@@ -59,7 +59,7 @@ true
 
 > `optional` **onError**: (`e`) => `void`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L38)
+Defined in: [src/plugins/utils/useAsyncState.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L38)
 
 Callback when error is caught.
 
@@ -77,7 +77,7 @@ Callback when error is caught.
 
 > `optional` **onSuccess**: (`data`) => `void`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L44)
+Defined in: [src/plugins/utils/useAsyncState.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L44)
 
 Callback when success is caught.
 
@@ -95,7 +95,7 @@ Callback when success is caught.
 
 > `optional` **resetOnExecute**: `boolean`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L55)
+Defined in: [src/plugins/utils/useAsyncState.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L55)
 
 Sets the state to initialState before executing the promise.
 
@@ -113,7 +113,7 @@ true
 
 > `optional` **shallow**: `Shallow`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:62](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L62)
+Defined in: [src/plugins/utils/useAsyncState.ts:62](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L62)
 
 Use shallowRef.
 
@@ -127,7 +127,7 @@ true
 
 > `optional` **throwError**: `boolean`
 
-Defined in: [src/plugins/utils/useAsyncState.ts:69](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L69)
+Defined in: [src/plugins/utils/useAsyncState.ts:69](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L69)
 
 An error is thrown when executing the execute function
 
@@ -141,7 +141,7 @@ false
 
 ### UseAsyncStateReturnBase
 
-Defined in: [src/plugins/utils/useAsyncState.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L5)
+Defined in: [src/plugins/utils/useAsyncState.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L5)
 
 #### Type Parameters
 
@@ -163,13 +163,13 @@ Defined in: [src/plugins/utils/useAsyncState.ts:5](https://gitlab.com/united-net
 
 > **error**: `Ref`\<`unknown`\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L9)
+Defined in: [src/plugins/utils/useAsyncState.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L9)
 
 ##### execute()
 
 > **execute**: (`delay?`, ...`args`) => `Promise`\<`Data`\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L10)
+Defined in: [src/plugins/utils/useAsyncState.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L10)
 
 ###### Parameters
 
@@ -189,19 +189,19 @@ Defined in: [src/plugins/utils/useAsyncState.ts:10](https://gitlab.com/united-ne
 
 > **isLoading**: `Ref`\<`boolean`\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L8)
+Defined in: [src/plugins/utils/useAsyncState.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L8)
 
 ##### isReady
 
 > **isReady**: `Ref`\<`boolean`\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L7)
+Defined in: [src/plugins/utils/useAsyncState.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L7)
 
 ##### state
 
 > **state**: `Shallow` *extends* `true` ? `Ref`\<`Data`, `Data`\> : `Ref`\<`UnwrapRef`\<`Data`\>, `UnwrapRef`\<`Data`\>\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L6)
+Defined in: [src/plugins/utils/useAsyncState.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L6)
 
 ## Type Aliases
 
@@ -209,7 +209,7 @@ Defined in: [src/plugins/utils/useAsyncState.ts:6](https://gitlab.com/united-net
 
 > **UseAsyncStateReturn**\<`Data`, `Params`, `Shallow`\> = [`UseAsyncStateReturnBase`](#useasyncstatereturnbase)\<`Data`, `Params`, `Shallow`\> & `PromiseLike`\<[`UseAsyncStateReturnBase`](#useasyncstatereturnbase)\<`Data`, `Params`, `Shallow`\>\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L13)
+Defined in: [src/plugins/utils/useAsyncState.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L13)
 
 #### Type Parameters
 
@@ -231,7 +231,7 @@ Defined in: [src/plugins/utils/useAsyncState.ts:13](https://gitlab.com/united-ne
 
 > **useAsyncState**\<`Data`, `Params`, `Shallow`\>(`promise`, `initialState`, `options?`): [`UseAsyncStateReturn`](#useasyncstatereturn)\<`Data`, `Params`, `Shallow`\>
 
-Defined in: [src/plugins/utils/useAsyncState.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useAsyncState.ts#L81)
+Defined in: [src/plugins/utils/useAsyncState.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useAsyncState.ts#L81)
 
 Reactive async state. Will not block your setup function and will trigger changes once
 the promise is ready.

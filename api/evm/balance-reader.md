@@ -10,7 +10,7 @@
 
 ### BasicEvmBalanceReader
 
-Defined in: [src/api/evm/balance-reader.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L24)
+Defined in: [src/api/evm/balance-reader.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L24)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/evm/balance-reader.ts:24](https://gitlab.com/united-network
 
 > **new BasicEvmBalanceReader**(`provider`): [`BasicEvmBalanceReader`](#basicevmbalancereader)
 
-Defined in: [src/api/evm/balance-reader.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L30)
+Defined in: [src/api/evm/balance-reader.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L30)
 
 ###### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/api/evm/balance-reader.ts:30](https://gitlab.com/united-network
 
 > **clearCache**(): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L38)
+Defined in: [src/api/evm/balance-reader.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L38)
 
 ###### Returns
 
@@ -54,7 +54,7 @@ Defined in: [src/api/evm/balance-reader.ts:38](https://gitlab.com/united-network
 
 > **getTokenBalance**(`token`, `owner`, `force?`): `Promise`\<`bigint`\>
 
-Defined in: [src/api/evm/balance-reader.ts:42](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L42)
+Defined in: [src/api/evm/balance-reader.ts:42](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L42)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/evm/balance-reader.ts:42](https://gitlab.com/united-network
 
 > **registerToken**(`_address`): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L36)
+Defined in: [src/api/evm/balance-reader.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L36)
 
 ###### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [src/api/evm/balance-reader.ts:36](https://gitlab.com/united-network
 
 ### BatchEvmBalanceReader
 
-Defined in: [src/api/evm/balance-reader.ts:102](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L102)
+Defined in: [src/api/evm/balance-reader.ts:102](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L102)
 
 #### Implements
 
@@ -114,7 +114,7 @@ Defined in: [src/api/evm/balance-reader.ts:102](https://gitlab.com/united-networ
 
 > **new BatchEvmBalanceReader**(`multicall`): [`BatchEvmBalanceReader`](#batchevmbalancereader)
 
-Defined in: [src/api/evm/balance-reader.ts:109](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L109)
+Defined in: [src/api/evm/balance-reader.ts:109](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L109)
 
 ###### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [src/api/evm/balance-reader.ts:109](https://gitlab.com/united-networ
 
 > **clearCache**(): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:120](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L120)
+Defined in: [src/api/evm/balance-reader.ts:120](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L120)
 
 ###### Returns
 
@@ -146,7 +146,7 @@ Defined in: [src/api/evm/balance-reader.ts:120](https://gitlab.com/united-networ
 
 > **getTokenBalance**(`token`, `owner`, `force?`): `Promise`\<`bigint`\>
 
-Defined in: [src/api/evm/balance-reader.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L126)
+Defined in: [src/api/evm/balance-reader.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L126)
 
 ###### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [src/api/evm/balance-reader.ts:126](https://gitlab.com/united-networ
 
 > **registerToken**(`address`): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:116](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L116)
+Defined in: [src/api/evm/balance-reader.ts:116](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L116)
 
 ###### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [src/api/evm/balance-reader.ts:116](https://gitlab.com/united-networ
 
 ### BalanceReader
 
-Defined in: [src/api/evm/balance-reader.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L15)
+Defined in: [src/api/evm/balance-reader.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L15)
 
 #### Methods
 
@@ -202,7 +202,7 @@ Defined in: [src/api/evm/balance-reader.ts:15](https://gitlab.com/united-network
 
 > **clearCache**(): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L19)
+Defined in: [src/api/evm/balance-reader.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L19)
 
 ###### Returns
 
@@ -212,7 +212,7 @@ Defined in: [src/api/evm/balance-reader.ts:19](https://gitlab.com/united-network
 
 > **getTokenBalance**(`token`, `owner`, `force?`): `Promise`\<`bigint`\>
 
-Defined in: [src/api/evm/balance-reader.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L18)
+Defined in: [src/api/evm/balance-reader.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L18)
 
 ###### Parameters
 
@@ -236,7 +236,7 @@ Defined in: [src/api/evm/balance-reader.ts:18](https://gitlab.com/united-network
 
 > **registerToken**(`address`): `void`
 
-Defined in: [src/api/evm/balance-reader.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/balance-reader.ts#L17)
+Defined in: [src/api/evm/balance-reader.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/balance-reader.ts#L17)
 
 ###### Parameters
 

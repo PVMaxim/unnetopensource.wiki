@@ -12,7 +12,7 @@
 
 > **SlidesToScrollOptionType** = `"auto"` \| `number`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesToScroll.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesToScroll.ts#L11)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:11](https:/
 
 > **SlidesToScrollType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesToScroll.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesToScroll.ts#L13)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:13](https:/
 
 > **groupSlides**: \<`Type`\>(`array`) => `Type`[][]
 
-Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesToScroll.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesToScroll.ts#L14)
 
 ###### Type Parameters
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:14](https:/
 
 > **SlidesToScroll**(`axis`, `viewSize`, `slidesToScroll`, `loop`, `containerRect`, `slideRects`, `startGap`, `endGap`, `pixelTolerance`): [`SlidesToScrollType`](#slidestoscrolltype)
 
-Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlidesToScroll.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/SlidesToScroll.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlidesToScroll.ts#L17)
 
 #### Parameters
 

@@ -12,7 +12,7 @@
 
 > `const` **memory**: `WebAssembly.Memory`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L3)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L3)
 
 ## Functions
 
@@ -20,7 +20,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:3](https://gitla
 
 > **\_\_wbindgen\_add\_to\_stack\_pointer**(`a`): `number`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L9)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L9)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:9](https://gitla
 
 > **\_\_wbindgen\_exn\_store**(`a`): `void`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L11)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L11)
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:11](https://gitl
 
 > **\_\_wbindgen\_free**(`a`, `b`, `c`): `void`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L10)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L10)
 
 #### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:10](https://gitl
 
 > **\_\_wbindgen\_malloc**(`a`, `b`): `number`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L7)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L7)
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:7](https://gitla
 
 > **\_\_wbindgen\_realloc**(`a`, `b`, `c`, `d`): `number`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L8)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L8)
 
 #### Parameters
 
@@ -134,7 +134,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:8](https://gitla
 
 > **deriveFromLabsMnemonic**(`a`, `b`, `c`, `d`): `void`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L6)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L6)
 
 #### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:6](https://gitla
 
 > **generateLabsMnemonic**(): `number`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L5)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L5)
 
 #### Returns
 
@@ -176,7 +176,7 @@ Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:5](https://gitla
 
 > **getBip39Hints**(`a`, `b`): `number`
 
-Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L4)
+Defined in: [src/api/pkg/venom\_card\_extra\_wasm\_bg.wasm.d.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/pkg/venom_card_extra_wasm_bg.wasm.d.ts#L4)
 
 #### Parameters
 

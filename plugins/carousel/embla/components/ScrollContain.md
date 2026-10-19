@@ -12,7 +12,7 @@
 
 > **ScrollContainOptionType** = `false` \| `"trimSnaps"` \| `"keepSnaps"`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollContain.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollContain.ts#L4)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:4](https://g
 
 > **ScrollContainType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollContain.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollContain.ts#L6)
 
 #### Properties
 
@@ -28,13 +28,13 @@ Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:6](https://g
 
 > **scrollContainLimit**: [`LimitType`](Limit.md#limittype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollContain.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollContain.ts#L8)
 
 ##### snapsContained
 
 > **snapsContained**: `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollContain.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollContain.ts#L7)
 
 ## Functions
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:7](https://g
 
 > **ScrollContain**(`viewSize`, `contentSize`, `snapsAligned`, `containScroll`, `pixelTolerance`): [`ScrollContainType`](#scrollcontaintype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollContain.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/ScrollContain.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollContain.ts#L11)
 
 #### Parameters
 

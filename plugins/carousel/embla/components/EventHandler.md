@@ -10,7 +10,7 @@
 
 ### EmblaEventListType
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L8)
 
 #### Properties
 
@@ -18,79 +18,79 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:8](https://gi
 
 > **destroy**: `"destroy"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L17)
 
 ##### init
 
 > **init**: `"init"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L9)
 
 ##### pointerDown
 
 > **pointerDown**: `"pointerDown"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L10)
 
 ##### pointerUp
 
 > **pointerUp**: `"pointerUp"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L11)
 
 ##### reInit
 
 > **reInit**: `"reInit"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L18)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L18)
 
 ##### resize
 
 > **resize**: `"resize"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L19)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L19)
 
 ##### scroll
 
 > **scroll**: `"scroll"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L14)
 
 ##### select
 
 > **select**: `"select"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L15)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L15)
 
 ##### settle
 
 > **settle**: `"settle"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L16)
 
 ##### slideFocus
 
 > **slideFocus**: `"slideFocus"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L21)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L21)
 
 ##### slideFocusStart
 
 > **slideFocusStart**: `"slideFocusStart"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L20)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L20)
 
 ##### slidesChanged
 
 > **slidesChanged**: `"slidesChanged"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L12)
 
 ##### slidesInView
 
 > **slidesInView**: `"slidesInView"`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L13)
 
 ## Type Aliases
 
@@ -98,7 +98,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:13](https://g
 
 > **EmblaEventType** = [`EmblaEventListType`](#emblaeventlisttype)\[keyof [`EmblaEventListType`](#emblaeventlisttype)\]
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L6)
 
 ***
 
@@ -106,7 +106,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:6](https://gi
 
 > **EventHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L24)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L24)
 
 #### Properties
 
@@ -114,7 +114,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:24](https://g
 
 > **clear**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L29)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L29)
 
 ###### Returns
 
@@ -124,7 +124,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:29](https://g
 
 > **emit**: (`evt`) => [`EventHandlerType`](#eventhandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L26)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L26)
 
 ###### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:26](https://g
 
 > **init**: (`emblaApi`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L25)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L25)
 
 ###### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:25](https://g
 
 > **off**: (`evt`, `cb`) => [`EventHandlerType`](#eventhandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L28)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L28)
 
 ###### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:28](https://g
 
 > **on**: (`evt`, `cb`) => [`EventHandlerType`](#eventhandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L27)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L27)
 
 ###### Parameters
 
@@ -198,7 +198,7 @@ Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:27](https://g
 
 > **EventHandler**(): [`EventHandlerType`](#eventhandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventHandler.ts#L32)
+Defined in: [src/plugins/carousel/embla/components/EventHandler.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventHandler.ts#L32)
 
 #### Returns
 

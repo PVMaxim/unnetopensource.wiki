@@ -15,7 +15,7 @@
 
 ### QrCode
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L52)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L52)
 
 #### Constructors
 
@@ -23,7 +23,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:52](https://gitlab.com/uni
 
 > **new QrCode**(`version`, `errorCorrectionLevel`, `dataCodewords`, `msk`): [`QrCode`](#qrcode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:174](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L174)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:174](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L174)
 
 ###### Parameters
 
@@ -53,37 +53,37 @@ readonly `number`[]
 
 > `readonly` **errorCorrectionLevel**: [`Ecc`](namespaces/QrCode.md#ecc)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:180](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L180)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:180](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L180)
 
 ##### mask
 
 > `readonly` **mask**: `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:158](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L158)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:158](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L158)
 
 ##### size
 
 > `readonly` **size**: `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:153](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L153)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:153](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L153)
 
 ##### version
 
 > `readonly` **version**: `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:177](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L177)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:177](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L177)
 
 ##### MAX\_VERSION
 
 > `readonly` `static` **MAX\_VERSION**: `number` = `40`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:679](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L679)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:679](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L679)
 
 ##### MIN\_VERSION
 
 > `readonly` `static` **MIN\_VERSION**: `number` = `1`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:677](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L677)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:677](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L677)
 
 #### Methods
 
@@ -91,7 +91,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:677](https://gitlab.com/un
 
 > **getModule**(`x`, `y`): `boolean`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:235](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L235)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:235](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L235)
 
 ###### Parameters
 
@@ -111,7 +111,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:235](https://gitlab.com/un
 
 > **getModules**(): `boolean`[][]
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:239](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L239)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:239](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L239)
 
 ###### Returns
 
@@ -121,7 +121,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:239](https://gitlab.com/un
 
 > `static` **encodeBinary**(`data`, `ecl`): [`QrCode`](#qrcode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:71](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L71)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:71](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L71)
 
 ###### Parameters
 
@@ -141,7 +141,7 @@ readonly `number`[]
 
 > `static` **encodeSegments**(`segs`, `ecl`, `minVersion`, `maxVersion`, `mask`, `boostEcl`): [`QrCode`](#qrcode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:88](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L88)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:88](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L88)
 
 ###### Parameters
 
@@ -177,7 +177,7 @@ readonly [`QrSegment`](#qrsegment)[]
 
 > `static` **encodeText**(`text`, `ecl`): [`QrCode`](#qrcode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:61](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L61)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:61](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L61)
 
 ###### Parameters
 
@@ -197,7 +197,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:61](https://gitlab.com/uni
 
 ### QrSegment
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:745](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L745)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:745](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L745)
 
 #### Constructors
 
@@ -205,7 +205,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:745](https://gitlab.com/un
 
 > **new QrSegment**(`mode`, `numChars`, `bitData`): [`QrSegment`](#qrsegment)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:848](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L848)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:848](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L848)
 
 ###### Parameters
 
@@ -231,13 +231,13 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:848](https://gitlab.com/un
 
 > `readonly` **mode**: [`Mode`](namespaces/QrSegment.md#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:850](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L850)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:850](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L850)
 
 ##### numChars
 
 > `readonly` **numChars**: `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:855](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L855)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:855](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L855)
 
 #### Methods
 
@@ -245,7 +245,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:855](https://gitlab.com/un
 
 > **getData**(): `number`[]
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:869](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L869)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:869](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L869)
 
 ###### Returns
 
@@ -255,7 +255,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:869](https://gitlab.com/un
 
 > `static` **getTotalBits**(`segs`, `version`): `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:876](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L876)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:876](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L876)
 
 ###### Parameters
 
@@ -275,7 +275,7 @@ readonly [`QrSegment`](#qrsegment)[]
 
 > `static` **isAlphanumeric**(`text`): `boolean`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:838](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L838)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:838](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L838)
 
 ###### Parameters
 
@@ -291,7 +291,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:838](https://gitlab.com/un
 
 > `static` **isNumeric**(`text`): `boolean`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:830](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L830)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:830](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L830)
 
 ###### Parameters
 
@@ -307,7 +307,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:830](https://gitlab.com/un
 
 > `static` **makeAlphanumeric**(`text`): [`QrSegment`](#qrsegment)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:777](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L777)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:777](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L777)
 
 ###### Parameters
 
@@ -323,7 +323,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:777](https://gitlab.com/un
 
 > `static` **makeBytes**(`data`): [`QrSegment`](#qrsegment)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:752](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L752)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:752](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L752)
 
 ###### Parameters
 
@@ -339,7 +339,7 @@ readonly `number`[]
 
 > `static` **makeEci**(`assignVal`): [`QrSegment`](#qrsegment)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:810](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L810)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:810](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L810)
 
 ###### Parameters
 
@@ -355,7 +355,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:810](https://gitlab.com/un
 
 > `static` **makeNumeric**(`digits`): [`QrSegment`](#qrsegment)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:761](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L761)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:761](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L761)
 
 ###### Parameters
 
@@ -371,7 +371,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:761](https://gitlab.com/un
 
 > `static` **makeSegments**(`text`): [`QrSegment`](#qrsegment)[]
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:795](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L795)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:795](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L795)
 
 ###### Parameters
 

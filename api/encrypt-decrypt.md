@@ -12,7 +12,7 @@
 
 > **decryptData**(`data`): `undefined` \| `string`
 
-Defined in: [src/api/encrypt-decrypt.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/encrypt-decrypt.ts#L38)
+Defined in: [src/api/encrypt-decrypt.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/encrypt-decrypt.ts#L38)
 
 Decrypts data using AES with a pre-computed key and IV.
 
@@ -36,7 +36,7 @@ The decrypted data as a UTF-8 string, or undefined if input data is falsy or dec
 
 > **encryptData**(`data`): `undefined` \| `string`
 
-Defined in: [src/api/encrypt-decrypt.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/encrypt-decrypt.ts#L24)
+Defined in: [src/api/encrypt-decrypt.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/encrypt-decrypt.ts#L24)
 
 Encrypts data using AES with a pre-computed key and IV.
 

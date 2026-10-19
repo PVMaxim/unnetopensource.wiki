@@ -10,7 +10,7 @@
 
 ### VenomRequestChunkFactory
 
-Defined in: [src/api/venom/request.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/request.ts#L5)
+Defined in: [src/api/venom/request.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/request.ts#L5)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/venom/request.ts:5](https://gitlab.com/united-network-bank-
 
 > **new VenomRequestChunkFactory**(`sidReader`): [`VenomRequestChunkFactory`](#venomrequestchunkfactory)
 
-Defined in: [src/api/venom/request.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/request.ts#L7)
+Defined in: [src/api/venom/request.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/request.ts#L7)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/venom/request.ts:7](https://gitlab.com/united-network-bank-
 
 > `readonly` **sidReader**: () => `Promise`\<`undefined` \| `number`\>
 
-Defined in: [src/api/venom/request.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/request.ts#L7)
+Defined in: [src/api/venom/request.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/request.ts#L7)
 
 ###### Returns
 
@@ -48,7 +48,7 @@ Defined in: [src/api/venom/request.ts:7](https://gitlab.com/united-network-bank-
 
 > **create**(`args`): `Promise`\<[`Ed25519RequestChunk`](../request-chunks.md#ed25519requestchunk)\>
 
-Defined in: [src/api/venom/request.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/request.ts#L10)
+Defined in: [src/api/venom/request.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/request.ts#L10)
 
 ###### Parameters
 

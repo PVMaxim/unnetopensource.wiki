@@ -10,7 +10,7 @@
 
 ### XrplCore
 
-Defined in: [src/api/xrpl/core.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L34)
+Defined in: [src/api/xrpl/core.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L34)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/xrpl/core.ts:34](https://gitlab.com/united-network-bank-car
 
 > **new XrplCore**(`args`): [`XrplCore`](#xrplcore)
 
-Defined in: [src/api/xrpl/core.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L41)
+Defined in: [src/api/xrpl/core.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L41)
 
 ###### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/api/xrpl/core.ts:41](https://gitlab.com/united-network-bank-car
 
 > `readonly` **getTransactionLink**: (`hash`) => `string`
 
-Defined in: [src/api/xrpl/core.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L37)
+Defined in: [src/api/xrpl/core.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L37)
 
 ###### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [src/api/xrpl/core.ts:37](https://gitlab.com/united-network-bank-car
 
 > `readonly` **provider**: [`LazyValue`](../utils.md#lazyvalue)\<`Client`\>
 
-Defined in: [src/api/xrpl/core.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L36)
+Defined in: [src/api/xrpl/core.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L36)
 
 #### Methods
 
@@ -66,7 +66,7 @@ Defined in: [src/api/xrpl/core.ts:36](https://gitlab.com/united-network-bank-car
 
 > **accountExists**(`account`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/xrpl/core.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L59)
+Defined in: [src/api/xrpl/core.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L59)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/xrpl/core.ts:59](https://gitlab.com/united-network-bank-car
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/xrpl/core.ts:121](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L121)
+Defined in: [src/api/xrpl/core.ts:121](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L121)
 
 ###### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [src/api/xrpl/core.ts:121](https://gitlab.com/united-network-bank-ca
 
 > **getTrustLines**(`account`): `Promise`\<`Map`\<`string`, [`TrustLineInfo`](#trustlineinfo)\>\>
 
-Defined in: [src/api/xrpl/core.ts:79](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L79)
+Defined in: [src/api/xrpl/core.ts:79](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L79)
 
 ###### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [src/api/xrpl/core.ts:79](https://gitlab.com/united-network-bank-car
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/xrpl/core.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L55)
+Defined in: [src/api/xrpl/core.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L55)
 
 ###### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [src/api/xrpl/core.ts:55](https://gitlab.com/united-network-bank-car
 
 ### TrustLineInfo
 
-Defined in: [src/api/xrpl/core.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L14)
+Defined in: [src/api/xrpl/core.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L14)
 
 #### Properties
 
@@ -152,10 +152,10 @@ Defined in: [src/api/xrpl/core.ts:14](https://gitlab.com/united-network-bank-car
 
 > **balance**: `string`
 
-Defined in: [src/api/xrpl/core.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L15)
+Defined in: [src/api/xrpl/core.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L15)
 
 ##### limit
 
 > **limit**: `string`
 
-Defined in: [src/api/xrpl/core.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/core.ts#L16)
+Defined in: [src/api/xrpl/core.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/core.ts#L16)

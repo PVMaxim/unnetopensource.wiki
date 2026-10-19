@@ -10,7 +10,7 @@
 
 ### TatumEvmHistory
 
-Defined in: [src/api/evm/providers/tatum.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/tatum.ts#L21)
+Defined in: [src/api/evm/providers/tatum.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/tatum.ts#L21)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/evm/providers/tatum.ts:21](https://gitlab.com/united-networ
 
 > **new TatumEvmHistory**(`args`): [`TatumEvmHistory`](#tatumevmhistory)
 
-Defined in: [src/api/evm/providers/tatum.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/tatum.ts#L29)
+Defined in: [src/api/evm/providers/tatum.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/tatum.ts#L29)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/api/evm/providers/tatum.ts:29](https://gitlab.com/united-networ
 
 > **\_doGetTransactions**(`args`): `Promise`\<[`TransactionInfo`](../../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/evm/providers/tatum.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/tatum.ts#L57)
+Defined in: [src/api/evm/providers/tatum.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/tatum.ts#L57)
 
 ###### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [src/api/evm/providers/tatum.ts:57](https://gitlab.com/united-networ
 
 > **getNativeTransactions**(`owner`): `Promise`\<[`TransactionInfo`](../../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/evm/providers/tatum.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/tatum.ts#L39)
+Defined in: [src/api/evm/providers/tatum.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/tatum.ts#L39)
 
 ###### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [src/api/evm/providers/tatum.ts:39](https://gitlab.com/united-networ
 
 > **getTokenTransactions**(`args`): `Promise`\<[`TransactionInfo`](../../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/evm/providers/tatum.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/tatum.ts#L46)
+Defined in: [src/api/evm/providers/tatum.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/tatum.ts#L46)
 
 ###### Parameters
 

@@ -10,7 +10,7 @@
 
 ### TronMulticall
 
-Defined in: [src/api/tron/multicall.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L8)
+Defined in: [src/api/tron/multicall.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L8)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/tron/multicall.ts:8](https://gitlab.com/united-network-bank
 
 > **new TronMulticall**(`provider`, `address`): [`TronMulticall`](#tronmulticall)
 
-Defined in: [src/api/tron/multicall.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L14)
+Defined in: [src/api/tron/multicall.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L14)
 
 ###### Parameters
 
@@ -44,13 +44,13 @@ Defined in: [src/api/tron/multicall.ts:14](https://gitlab.com/united-network-ban
 
 > `readonly` **address**: `string`
 
-Defined in: [src/api/tron/multicall.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L11)
+Defined in: [src/api/tron/multicall.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L11)
 
 ##### provider
 
 > `readonly` **provider**: `TronWeb`
 
-Defined in: [src/api/tron/multicall.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L10)
+Defined in: [src/api/tron/multicall.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L10)
 
 #### Methods
 
@@ -58,7 +58,7 @@ Defined in: [src/api/tron/multicall.ts:10](https://gitlab.com/united-network-ban
 
 > **buildGetBlockNumber**(): [`MulticallCall`](../evm/multicall.md#multicallcall)
 
-Defined in: [src/api/tron/multicall.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L29)
+Defined in: [src/api/tron/multicall.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L29)
 
 ###### Returns
 
@@ -72,7 +72,7 @@ Defined in: [src/api/tron/multicall.ts:29](https://gitlab.com/united-network-ban
 
 > **buildGetEthBalance**(`owner`): [`MulticallCall`](../evm/multicall.md#multicallcall)
 
-Defined in: [src/api/tron/multicall.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L20)
+Defined in: [src/api/tron/multicall.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L20)
 
 ###### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [src/api/tron/multicall.ts:20](https://gitlab.com/united-network-ban
 
 > **execute**(`calls`): `Promise`\<[`MulticallCallResult`](../evm/multicall.md#multicallcallresult)[]\>
 
-Defined in: [src/api/tron/multicall.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/multicall.ts#L37)
+Defined in: [src/api/tron/multicall.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/multicall.ts#L37)
 
 ###### Parameters
 

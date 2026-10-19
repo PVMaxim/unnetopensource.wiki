@@ -10,7 +10,7 @@
 
 ### SingletonPromiseReturn()
 
-Defined in: [src/plugins/utils/singletonPromise.ts:1](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/singletonPromise.ts#L1)
+Defined in: [src/plugins/utils/singletonPromise.ts:1](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/singletonPromise.ts#L1)
 
 #### Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/utils/singletonPromise.ts:1](https://gitlab.com/united-
 
 > **SingletonPromiseReturn**(): `Promise`\<`T`\>
 
-Defined in: [src/plugins/utils/singletonPromise.ts:2](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/singletonPromise.ts#L2)
+Defined in: [src/plugins/utils/singletonPromise.ts:2](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/singletonPromise.ts#L2)
 
 #### Returns
 
@@ -32,7 +32,7 @@ Defined in: [src/plugins/utils/singletonPromise.ts:2](https://gitlab.com/united-
 
 > **reset**: () => `Promise`\<`void`\>
 
-Defined in: [src/plugins/utils/singletonPromise.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/singletonPromise.ts#L7)
+Defined in: [src/plugins/utils/singletonPromise.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/singletonPromise.ts#L7)
 
 Reset current staled promise.
 await it to have proper shutdown.
@@ -47,7 +47,7 @@ await it to have proper shutdown.
 
 > **createSingletonPromise**\<`T`\>(`fn`): [`SingletonPromiseReturn`](#singletonpromisereturn)\<`T`\>
 
-Defined in: [src/plugins/utils/singletonPromise.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/singletonPromise.ts#L22)
+Defined in: [src/plugins/utils/singletonPromise.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/singletonPromise.ts#L22)
 
 Create singleton promise function
 
@@ -83,7 +83,7 @@ await promise() // and be resolved together
 
 > **invoke**\<`T`\>(`fn`): `T`
 
-Defined in: [src/plugins/utils/singletonPromise.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/singletonPromise.ts#L40)
+Defined in: [src/plugins/utils/singletonPromise.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/singletonPromise.ts#L40)
 
 #### Type Parameters
 

@@ -12,7 +12,7 @@
 
 > **FocusHandlerOptionType** = `boolean` \| `FocusHandlerCallbackType`
 
-Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideFocus.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideFocus.ts#L14)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:14](https://git
 
 > **SlideFocusType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideFocus.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideFocus.ts#L16)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:16](https://git
 
 > **init**: (`emblaApi`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideFocus.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideFocus.ts#L17)
 
 ###### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:17](https://git
 
 > **SlideFocus**(`root`, `slides`, `slideRegistry`, `scrollTo`, `scrollBody`, `eventStore`, `eventHandler`, `watchFocus`): [`SlideFocusType`](#slidefocustype)
 
-Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideFocus.ts#L20)
+Defined in: [src/plugins/carousel/embla/components/SlideFocus.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideFocus.ts#L20)
 
 #### Parameters
 

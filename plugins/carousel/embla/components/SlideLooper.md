@@ -12,7 +12,7 @@
 
 > **SlideLooperType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L19)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L19)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:19](https://gi
 
 > **canLoop**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L20)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L20)
 
 ###### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:20](https://gi
 
 > **clear**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L21)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L21)
 
 ###### Returns
 
@@ -40,7 +40,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:21](https://gi
 
 > **loop**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L22)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L22)
 
 ###### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:22](https://gi
 
 > **loopPoints**: `LoopPointType`[]
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L23)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L23)
 
 ## Functions
 
@@ -58,7 +58,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:23](https://gi
 
 > **SlideLooper**(`axis`, `viewSize`, `contentSize`, `slideSizes`, `slideSizesWithGaps`, `snaps`, `scrollSnaps`, `location`, `slides`): [`SlideLooperType`](#slideloopertype)
 
-Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideLooper.ts#L26)
+Defined in: [src/plugins/carousel/embla/components/SlideLooper.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideLooper.ts#L26)
 
 #### Parameters
 

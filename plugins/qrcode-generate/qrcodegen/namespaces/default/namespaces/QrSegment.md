@@ -10,7 +10,7 @@
 
 ### Mode
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:965](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L965)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:965](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L965)
 
 #### Properties
 
@@ -18,37 +18,37 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:965](https://gitlab.com/un
 
 > `readonly` **modeBits**: `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:980](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L980)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:980](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L980)
 
 ##### ALPHANUMERIC
 
 > `readonly` `static` **ALPHANUMERIC**: [`Mode`](#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:970](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L970)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:970](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L970)
 
 ##### BYTE
 
 > `readonly` `static` **BYTE**: [`Mode`](#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:971](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L971)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:971](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L971)
 
 ##### ECI
 
 > `readonly` `static` **ECI**: [`Mode`](#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:973](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L973)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:973](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L973)
 
 ##### KANJI
 
 > `readonly` `static` **KANJI**: [`Mode`](#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:972](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L972)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:972](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L972)
 
 ##### NUMERIC
 
 > `readonly` `static` **NUMERIC**: [`Mode`](#mode)
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:969](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L969)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:969](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L969)
 
 #### Methods
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:969](https://gitlab.com/un
 
 > **numCharCountBits**(`ver`): `number`
 
-Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:989](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-generate/qrcodegen.ts#L989)
+Defined in: [src/plugins/qrcode-generate/qrcodegen.ts:989](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-generate/qrcodegen.ts#L989)
 
 ###### Parameters
 

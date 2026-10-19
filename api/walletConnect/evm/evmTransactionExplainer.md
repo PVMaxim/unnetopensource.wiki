@@ -10,7 +10,7 @@
 
 ### EvmTransactionExplanationType
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L17)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L17)
 
 #### Enumeration Members
 
@@ -18,19 +18,19 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:17](https://gi
 
 > **EvmTokenApprove**: `"EVM_TOKEN_APPROVE"`
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L19)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L19)
 
 ##### EvmTokenApproveNone
 
 > **EvmTokenApproveNone**: `"EVM_TOKEN_APPROVE_NONE"`
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L18)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L18)
 
 ## Interfaces
 
 ### EvmTokenApproveExplanation
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L28)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L28)
 
 #### Properties
 
@@ -38,31 +38,31 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:28](https://gi
 
 > **limit**: [`EvmAmount`](evmAmount.md#evmamount)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L32)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L32)
 
 ##### spender
 
 > **spender**: [`EvmActorRecognizedRef`](evmActorRecognizer.md#evmactorrecognizedref)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L31)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L31)
 
 ##### token
 
 > **token**: [`EvmTokenRecognized`](evmTokenRecognizer.md#evmtokenrecognized)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L30)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L30)
 
 ##### type
 
 > **type**: [`EvmTokenApprove`](#evmtokenapprove)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L29)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L29)
 
 ***
 
 ### EvmTokenApproveNoneExplanation
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L22)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L22)
 
 #### Properties
 
@@ -70,19 +70,19 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:22](https://gi
 
 > **spender**: [`EvmActorRecognizedRef`](evmActorRecognizer.md#evmactorrecognizedref)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L25)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L25)
 
 ##### token
 
 > **token**: [`EvmTokenRecognized`](evmTokenRecognizer.md#evmtokenrecognized)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L24)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L24)
 
 ##### type
 
 > **type**: [`EvmTokenApproveNone`](#evmtokenapprovenone)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L23)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L23)
 
 ## Type Aliases
 
@@ -90,7 +90,7 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:23](https://gi
 
 > **EvmMethodRecognizedRef** = `ReturnType`\<*typeof* `evmTransactionExplaner.explain`\>
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L39)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L39)
 
 ***
 
@@ -98,7 +98,7 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:39](https://gi
 
 > **EvmTransactionExplanation** = [`EvmTokenApproveNoneExplanation`](#evmtokenapprovenoneexplanation) \| [`EvmTokenApproveExplanation`](#evmtokenapproveexplanation)
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L35)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L35)
 
 ## Variables
 
@@ -106,7 +106,7 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:35](https://gi
 
 > `const` **EVM\_TOKEN\_APPROVE**: `"EVM_TOKEN_APPROVE"` = `'EVM_TOKEN_APPROVE'`
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L15)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L15)
 
 ***
 
@@ -114,7 +114,7 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:15](https://gi
 
 > `const` **EVM\_TOKEN\_APPROVE\_NONE**: `"EVM_TOKEN_APPROVE_NONE"` = `'EVM_TOKEN_APPROVE_NONE'`
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L14)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L14)
 
 ***
 
@@ -122,4 +122,4 @@ Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:14](https://gi
 
 > `const` **evmTransactionExplaner**: `EvmTransactionExplainer`
 
-Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:122](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTransactionExplainer.ts#L122)
+Defined in: [src/api/walletConnect/evm/evmTransactionExplainer.ts:122](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTransactionExplainer.ts#L122)

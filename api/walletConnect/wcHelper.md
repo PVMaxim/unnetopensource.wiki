@@ -10,7 +10,7 @@
 
 ### WalletConnectHelper
 
-Defined in: [src/api/walletConnect/wcHelper.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L29)
+Defined in: [src/api/walletConnect/wcHelper.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L29)
 
 #### Methods
 
@@ -18,7 +18,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:29](https://gitlab.com/united-net
 
 > **approveSession**(`proposal`, `namespaces`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:223](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L223)
+Defined in: [src/api/walletConnect/wcHelper.ts:223](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L223)
 
 ###### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:223](https://gitlab.com/united-ne
 
 > **connect**(`uri`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:196](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L196)
+Defined in: [src/api/walletConnect/wcHelper.ts:196](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L196)
 
 ###### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:196](https://gitlab.com/united-ne
 
 > **disconnectSession**(`topic`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:240](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L240)
+Defined in: [src/api/walletConnect/wcHelper.ts:240](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L240)
 
 ###### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:240](https://gitlab.com/united-ne
 
 > **getConnectedApps**(): [`ConnectedAppsList`](#connectedappslist)
 
-Defined in: [src/api/walletConnect/wcHelper.ts:154](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L154)
+Defined in: [src/api/walletConnect/wcHelper.ts:154](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L154)
 
 ###### Returns
 
@@ -80,7 +80,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:154](https://gitlab.com/united-ne
 
 > **onSessionAuthenticate**(`authRequest`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:150](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L150)
+Defined in: [src/api/walletConnect/wcHelper.ts:150](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L150)
 
 ###### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:150](https://gitlab.com/united-ne
 
 > **onSessionDelete**(`args`): `void`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:141](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L141)
+Defined in: [src/api/walletConnect/wcHelper.ts:141](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L141)
 
 ###### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:141](https://gitlab.com/united-ne
 
 > **onSessionPing**(`args`): `void`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:146](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L146)
+Defined in: [src/api/walletConnect/wcHelper.ts:146](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L146)
 
 ###### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:146](https://gitlab.com/united-ne
 
 > **onSessionProposal**(`proposal`): `void`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L86)
+Defined in: [src/api/walletConnect/wcHelper.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L86)
 
 ###### Parameters
 
@@ -144,7 +144,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:86](https://gitlab.com/united-net
 
 > **onSessionRequest**(`requestEvent`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:95](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L95)
+Defined in: [src/api/walletConnect/wcHelper.ts:95](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L95)
 
 ###### Parameters
 
@@ -160,7 +160,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:95](https://gitlab.com/united-net
 
 > **rejectSession**(`proposal`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:233](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L233)
+Defined in: [src/api/walletConnect/wcHelper.ts:233](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L233)
 
 ###### Parameters
 
@@ -176,7 +176,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:233](https://gitlab.com/united-ne
 
 > **respondSessionRequest**(`request`, `response`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:247](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L247)
+Defined in: [src/api/walletConnect/wcHelper.ts:247](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L247)
 
 ###### Parameters
 
@@ -196,7 +196,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:247](https://gitlab.com/united-ne
 
 > **test**(): `void`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:258](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L258)
+Defined in: [src/api/walletConnect/wcHelper.ts:258](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L258)
 
 ###### Returns
 
@@ -206,7 +206,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:258](https://gitlab.com/united-ne
 
 > `static` **create**(`relayUrl?`): `Promise`\<[`WalletConnectHelper`](#walletconnecthelper)\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L32)
+Defined in: [src/api/walletConnect/wcHelper.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L32)
 
 ###### Parameters
 
@@ -222,7 +222,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:32](https://gitlab.com/united-net
 
 ### ConnectedAppSession
 
-Defined in: [src/api/walletConnect/wcHelper.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L19)
+Defined in: [src/api/walletConnect/wcHelper.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L19)
 
 #### Properties
 
@@ -230,13 +230,13 @@ Defined in: [src/api/walletConnect/wcHelper.ts:19](https://gitlab.com/united-net
 
 > **peerMetadata**: `Metadata`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L20)
+Defined in: [src/api/walletConnect/wcHelper.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L20)
 
 ##### topic
 
 > **topic**: `string`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L21)
+Defined in: [src/api/walletConnect/wcHelper.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L21)
 
 ## Type Aliases
 
@@ -244,7 +244,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:21](https://gitlab.com/united-net
 
 > **ConnectedAppsList** = `object`[]
 
-Defined in: [src/api/walletConnect/wcHelper.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L24)
+Defined in: [src/api/walletConnect/wcHelper.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L24)
 
 #### Type Declaration
 
@@ -262,7 +262,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:24](https://gitlab.com/united-net
 
 > `const` **connectedAppsCache**: `Ref`\<`object`[], [`ConnectedAppsList`](#connectedappslist) \| `object`[]\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:450](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L450)
+Defined in: [src/api/walletConnect/wcHelper.ts:450](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L450)
 
 ***
 
@@ -270,7 +270,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:450](https://gitlab.com/united-ne
 
 > `const` **walletConnectHelper**: `Ref`\<`undefined` \| [`WalletConnectHelper`](#walletconnecthelper), `undefined` \| [`WalletConnectHelper`](#walletconnecthelper)\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:448](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L448)
+Defined in: [src/api/walletConnect/wcHelper.ts:448](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L448)
 
 ## Functions
 
@@ -278,7 +278,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:448](https://gitlab.com/united-ne
 
 > **initWalletConnectHelper**(`relayUrl`): `Promise`\<`void`\>
 
-Defined in: [src/api/walletConnect/wcHelper.ts:464](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L464)
+Defined in: [src/api/walletConnect/wcHelper.ts:464](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L464)
 
 #### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [src/api/walletConnect/wcHelper.ts:464](https://gitlab.com/united-ne
 
 > **invalidateConnectedAppsCache**(): `void`
 
-Defined in: [src/api/walletConnect/wcHelper.ts:470](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcHelper.ts#L470)
+Defined in: [src/api/walletConnect/wcHelper.ts:470](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcHelper.ts#L470)
 
 #### Returns
 

@@ -12,7 +12,7 @@
 
 > **ScrollProgressType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollProgress.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollProgress.ts#L3)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:3](https://
 
 > **get**: (`n`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollProgress.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollProgress.ts#L4)
 
 ###### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:4](https://
 
 > **ScrollProgress**(`limit`): [`ScrollProgressType`](#scrollprogresstype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollProgress.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollProgress.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollProgress.ts#L7)
 
 #### Parameters
 

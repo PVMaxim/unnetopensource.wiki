@@ -10,7 +10,7 @@
 
 ### XrplRequest
 
-Defined in: [src/api/xrpl/request.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L17)
+Defined in: [src/api/xrpl/request.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L17)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/xrpl/request.ts:17](https://gitlab.com/united-network-bank-
 
 > `readonly` **chunks**: [`Secp256k1RequestChunk`](../request-chunks.md#secp256k1requestchunk)[]
 
-Defined in: [src/api/xrpl/request.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L18)
+Defined in: [src/api/xrpl/request.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L18)
 
 ###### Implementation of
 
@@ -34,7 +34,7 @@ Defined in: [src/api/xrpl/request.ts:18](https://gitlab.com/united-network-bank-
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/xrpl/request.ts:62](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L62)
+Defined in: [src/api/xrpl/request.ts:62](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L62)
 
 ###### Returns
 
@@ -48,7 +48,7 @@ Defined in: [src/api/xrpl/request.ts:62](https://gitlab.com/united-network-bank-
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/xrpl/request.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L66)
+Defined in: [src/api/xrpl/request.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L66)
 
 ###### Returns
 
@@ -62,7 +62,7 @@ Defined in: [src/api/xrpl/request.ts:66](https://gitlab.com/united-network-bank-
 
 > `static` **create**(`args`): `Promise`\<[`XrplRequest`](#xrplrequest)\>
 
-Defined in: [src/api/xrpl/request.ts:45](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L45)
+Defined in: [src/api/xrpl/request.ts:45](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L45)
 
 ###### Parameters
 
@@ -90,4 +90,4 @@ Defined in: [src/api/xrpl/request.ts:45](https://gitlab.com/united-network-bank-
 
 > `const` **XRPL\_NATIVE\_DECIMALS**: `6` = `6`
 
-Defined in: [src/api/xrpl/request.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/xrpl/request.ts#L13)
+Defined in: [src/api/xrpl/request.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/xrpl/request.ts#L13)

@@ -10,7 +10,7 @@
 
 ### TronManager
 
-Defined in: [src/api/tron/manager.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L16)
+Defined in: [src/api/tron/manager.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L16)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/tron/manager.ts:16](https://gitlab.com/united-network-bank-
 
 > **new TronManager**(`args`): [`TronManager`](#tronmanager)
 
-Defined in: [src/api/tron/manager.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L26)
+Defined in: [src/api/tron/manager.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L26)
 
 ###### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/api/tron/manager.ts:26](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` `optional` **\_lazyTokenManifest**: [`LazyValue`](../utils.md#lazyvalue)\<`ParsedTokenManifest`\>
 
-Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L20)
+Defined in: [src/api/manager-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L20)
 
 ###### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L19)
+Defined in: [src/api/manager-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L19)
 
 ###### Inherited from
 
@@ -106,7 +106,7 @@ Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_tokens**: `Map`\<`string`, [`Token`](../common.md#token)\>
 
-Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L18)
+Defined in: [src/api/manager-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L18)
 
 ###### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-
 
 > `readonly` **nativeCoin**: [`Token`](../common.md#token)
 
-Defined in: [src/api/tron/manager.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L19)
+Defined in: [src/api/tron/manager.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L19)
 
 ###### Implementation of
 
@@ -126,13 +126,13 @@ Defined in: [src/api/tron/manager.ts:19](https://gitlab.com/united-network-bank-
 
 > `readonly` **provider**: `TronWeb`
 
-Defined in: [src/api/tron/manager.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L20)
+Defined in: [src/api/tron/manager.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L20)
 
 ##### type
 
 > `readonly` **type**: `"tron"` = `"tron"`
 
-Defined in: [src/api/tron/manager.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L18)
+Defined in: [src/api/tron/manager.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L18)
 
 ###### Implementation of
 
@@ -144,7 +144,7 @@ Defined in: [src/api/tron/manager.ts:18](https://gitlab.com/united-network-bank-
 
 > `protected` **\_checkTokenOnChain**(`address`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/tron/manager.ts:95](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L95)
+Defined in: [src/api/tron/manager.ts:95](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L95)
 
 ###### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [src/api/tron/manager.ts:95](https://gitlab.com/united-network-bank-
 
 > `protected` **\_createToken**(`metadata`): [`Token`](../common.md#token)
 
-Defined in: [src/api/tron/manager.ts:83](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L83)
+Defined in: [src/api/tron/manager.ts:83](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L83)
 
 ###### Parameters
 
@@ -184,7 +184,7 @@ Defined in: [src/api/tron/manager.ts:83](https://gitlab.com/united-network-bank-
 
 > `protected` **\_getLazyTicker**(`metadata`): [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L143)
+Defined in: [src/api/manager-base.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L143)
 
 ###### Parameters
 
@@ -204,7 +204,7 @@ Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank
 
 > `protected` **\_normalizeAddress**(`address`): `string`
 
-Defined in: [src/api/tron/manager.ts:79](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L79)
+Defined in: [src/api/tron/manager.ts:79](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L79)
 
 ###### Parameters
 
@@ -224,7 +224,7 @@ Defined in: [src/api/tron/manager.ts:79](https://gitlab.com/united-network-bank-
 
 > **addToken**(`token`): `void`
 
-Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L41)
+Defined in: [src/api/manager-base.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L41)
 
 ###### Parameters
 
@@ -248,7 +248,7 @@ Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-
 
 > **addTokenByMetadata**(`metadata`): `void`
 
-Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L49)
+Defined in: [src/api/manager-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L49)
 
 ###### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-
 
 > **findTokens**(`text`): `Promise`\<[`Token`](../common.md#token)[]\>
 
-Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L67)
+Defined in: [src/api/manager-base.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L67)
 
 ###### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-
 
 > **getEstimatedCost**(`__namedParameters`): `Promise`\<`number`\>
 
-Defined in: [src/api/tron/manager.ts:112](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L112)
+Defined in: [src/api/tron/manager.ts:112](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L112)
 
 ###### Parameters
 
@@ -330,7 +330,7 @@ Defined in: [src/api/tron/manager.ts:112](https://gitlab.com/united-network-bank
 
 > **getToken**(`id`): `undefined` \| [`Token`](../common.md#token)
 
-Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L59)
+Defined in: [src/api/manager-base.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L59)
 
 ###### Parameters
 
@@ -354,7 +354,7 @@ Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-
 
 > **getTokens**(): [`Token`](../common.md#token)[]
 
-Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L63)
+Defined in: [src/api/manager-base.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L63)
 
 ###### Returns
 
@@ -372,7 +372,7 @@ Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-
 
 > **getTransactionStatus**(`txHash`): `Promise`\<`number`\>
 
-Defined in: [src/api/tron/manager.ts:102](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L102)
+Defined in: [src/api/tron/manager.ts:102](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L102)
 
 ###### Parameters
 
@@ -388,7 +388,7 @@ Defined in: [src/api/tron/manager.ts:102](https://gitlab.com/united-network-bank
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/tron/manager.ts:71](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L71)
+Defined in: [src/api/tron/manager.ts:71](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L71)
 
 ###### Parameters
 
@@ -408,7 +408,7 @@ Defined in: [src/api/tron/manager.ts:71](https://gitlab.com/united-network-bank-
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/tron/manager.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/manager.ts#L75)
+Defined in: [src/api/tron/manager.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/manager.ts#L75)
 
 ###### Parameters
 

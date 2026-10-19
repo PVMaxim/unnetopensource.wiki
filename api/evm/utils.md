@@ -12,7 +12,7 @@
 
 > **convertEthersError**(`error`): `Error`
 
-Defined in: [src/api/evm/utils.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/utils.ts#L6)
+Defined in: [src/api/evm/utils.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/utils.ts#L6)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/api/evm/utils.ts:6](https://gitlab.com/united-network-bank-card
 
 > **wrapEthersErrors**\<`T`\>(`fn`): `Promise`\<`T`\>
 
-Defined in: [src/api/evm/utils.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/utils.ts#L13)
+Defined in: [src/api/evm/utils.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/utils.ts#L13)
 
 #### Type Parameters
 

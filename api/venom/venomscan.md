@@ -10,7 +10,7 @@
 
 ### VenomScan
 
-Defined in: [src/api/venom/venomscan.ts:45](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/venomscan.ts#L45)
+Defined in: [src/api/venom/venomscan.ts:45](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/venomscan.ts#L45)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/venom/venomscan.ts:45](https://gitlab.com/united-network-ba
 
 > **new VenomScan**(`args`): [`VenomScan`](#venomscan)
 
-Defined in: [src/api/venom/venomscan.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/venomscan.ts#L51)
+Defined in: [src/api/venom/venomscan.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/venomscan.ts#L51)
 
 ###### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/api/venom/venomscan.ts:51](https://gitlab.com/united-network-ba
 
 > **getNativeTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/venom/venomscan.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/venomscan.ts#L59)
+Defined in: [src/api/venom/venomscan.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/venomscan.ts#L59)
 
 ###### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [src/api/venom/venomscan.ts:59](https://gitlab.com/united-network-ba
 
 > **getTokenTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/venom/venomscan.ts:109](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/venomscan.ts#L109)
+Defined in: [src/api/venom/venomscan.ts:109](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/venomscan.ts#L109)
 
 ###### Parameters
 

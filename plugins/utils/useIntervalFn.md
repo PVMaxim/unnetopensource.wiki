@@ -10,7 +10,7 @@
 
 ### UseIntervalFnOptions
 
-Defined in: [src/plugins/utils/useIntervalFn.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useIntervalFn.ts#L6)
+Defined in: [src/plugins/utils/useIntervalFn.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useIntervalFn.ts#L6)
 
 #### Properties
 
@@ -18,7 +18,7 @@ Defined in: [src/plugins/utils/useIntervalFn.ts:6](https://gitlab.com/united-net
 
 > `optional` **immediate**: `boolean`
 
-Defined in: [src/plugins/utils/useIntervalFn.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useIntervalFn.ts#L12)
+Defined in: [src/plugins/utils/useIntervalFn.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useIntervalFn.ts#L12)
 
 Start the timer immediately
 
@@ -32,7 +32,7 @@ true
 
 > `optional` **immediateCallback**: `boolean`
 
-Defined in: [src/plugins/utils/useIntervalFn.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useIntervalFn.ts#L19)
+Defined in: [src/plugins/utils/useIntervalFn.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useIntervalFn.ts#L19)
 
 Execute the callback immediately after calling `resume`
 
@@ -48,7 +48,7 @@ false
 
 > **UseIntervalFnReturn** = [`Pausable`](datas.md#pausable)
 
-Defined in: [src/plugins/utils/useIntervalFn.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useIntervalFn.ts#L22)
+Defined in: [src/plugins/utils/useIntervalFn.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useIntervalFn.ts#L22)
 
 ## Functions
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/utils/useIntervalFn.ts:22](https://gitlab.com/united-ne
 
 > **useIntervalFn**(`cb`, `interval`, `options`): [`Pausable`](datas.md#pausable)
 
-Defined in: [src/plugins/utils/useIntervalFn.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useIntervalFn.ts#L31)
+Defined in: [src/plugins/utils/useIntervalFn.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useIntervalFn.ts#L31)
 
 Wrapper for `setInterval` with controls
 

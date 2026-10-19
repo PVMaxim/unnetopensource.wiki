@@ -12,7 +12,7 @@
 
 > **getTokenInfo**(`args`): `Promise`\<`undefined` \| \{ `name`: `string`; `symbol`: `string`; \}\>
 
-Defined in: [src/api/solana/solana-fm.ts:58](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/solana-fm.ts#L58)
+Defined in: [src/api/solana/solana-fm.ts:58](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/solana-fm.ts#L58)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/solana/solana-fm.ts:58](https://gitlab.com/united-network-b
 
 > **getTransfers**(`args`): `Promise`\<[`TransactionInfo`](../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/solana/solana-fm.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/solana-fm.ts#L90)
+Defined in: [src/api/solana/solana-fm.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/solana-fm.ts#L90)
 
 #### Parameters
 

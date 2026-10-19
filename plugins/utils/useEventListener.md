@@ -10,7 +10,7 @@
 
 ### GeneralEventListener()
 
-Defined in: [src/plugins/utils/useEventListener.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L18)
+Defined in: [src/plugins/utils/useEventListener.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L18)
 
 #### Type Parameters
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/utils/useEventListener.ts:18](https://gitlab.com/united
 
 > **GeneralEventListener**(`evt`): `void`
 
-Defined in: [src/plugins/utils/useEventListener.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L19)
+Defined in: [src/plugins/utils/useEventListener.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L19)
 
 #### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/utils/useEventListener.ts:19](https://gitlab.com/united
 
 > **DocumentEventName** = keyof `DocumentEventMap`
 
-Defined in: [src/plugins/utils/useEventListener.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L16)
+Defined in: [src/plugins/utils/useEventListener.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L16)
 
 ***
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/utils/useEventListener.ts:16](https://gitlab.com/united
 
 > **WindowEventName** = keyof `WindowEventMap`
 
-Defined in: [src/plugins/utils/useEventListener.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L15)
+Defined in: [src/plugins/utils/useEventListener.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L15)
 
 ## Functions
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/utils/useEventListener.ts:15](https://gitlab.com/united
 
 > **useEventListener**\<`E`\>(`event`, `listener`, `options?`): [`Fn`](datas.md#fn-1)
 
-Defined in: [src/plugins/utils/useEventListener.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L32)
+Defined in: [src/plugins/utils/useEventListener.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L32)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 
@@ -90,7 +90,7 @@ Overload 1: Omitted Window target
 
 > **useEventListener**\<`E`\>(`target`, `event`, `listener`, `options?`): [`Fn`](datas.md#fn-1)
 
-Defined in: [src/plugins/utils/useEventListener.ts:48](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L48)
+Defined in: [src/plugins/utils/useEventListener.ts:48](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L48)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 
@@ -128,7 +128,7 @@ Overload 2: Explicitly Window target
 
 > **useEventListener**\<`E`\>(`target`, `event`, `listener`, `options?`): [`Fn`](datas.md#fn-1)
 
-Defined in: [src/plugins/utils/useEventListener.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L65)
+Defined in: [src/plugins/utils/useEventListener.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L65)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 
@@ -166,7 +166,7 @@ Overload 3: Explicitly Document target
 
 > **useEventListener**\<`E`\>(`target`, `event`, `listener`, `options?`): () => `void`
 
-Defined in: [src/plugins/utils/useEventListener.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L82)
+Defined in: [src/plugins/utils/useEventListener.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L82)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 
@@ -208,7 +208,7 @@ Overload 4: Explicitly HTMLElement target
 
 > **useEventListener**\<`Names`, `EventType`\>(`target`, `event`, `listener`, `options?`): [`Fn`](datas.md#fn-1)
 
-Defined in: [src/plugins/utils/useEventListener.ts:99](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L99)
+Defined in: [src/plugins/utils/useEventListener.ts:99](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L99)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 
@@ -250,7 +250,7 @@ Overload 5: Custom event target with event type infer
 
 > **useEventListener**\<`EventType`\>(`target`, `event`, `listener`, `options?`): [`Fn`](datas.md#fn-1)
 
-Defined in: [src/plugins/utils/useEventListener.ts:116](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useEventListener.ts#L116)
+Defined in: [src/plugins/utils/useEventListener.ts:116](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useEventListener.ts#L116)
 
 Register using addEventListener on mounted, and removeEventListener automatically on unmounted.
 

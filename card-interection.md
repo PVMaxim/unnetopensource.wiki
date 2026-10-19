@@ -114,7 +114,7 @@ async function sendCommandToCard(commandData: Uint8Array) {
   const priority = store.state.settings.cardReaderPriority;
 
   if (priority === 'fido') {
-    const options = buildFidoRequest({ hostname: "united.network", data: commandData });
+    const options = buildFidoRequest({ hostname: window.location.hostname, data: commandData });
     const assertion = await startAuthentication(options);
     return assertion.response.signature;
   } else if (priority === 'nfc') {

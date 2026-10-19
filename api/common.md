@@ -10,7 +10,7 @@
 
 ### CardErrorCode
 
-Defined in: [src/api/common.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L19)
+Defined in: [src/api/common.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L19)
 
 #### Enumeration Members
 
@@ -18,25 +18,25 @@ Defined in: [src/api/common.ts:19](https://gitlab.com/united-network-bank-card/u
 
 > **BadPin**: `1`
 
-Defined in: [src/api/common.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L21)
+Defined in: [src/api/common.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L21)
 
 ##### CardLocked
 
 > **CardLocked**: `2`
 
-Defined in: [src/api/common.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L22)
+Defined in: [src/api/common.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L22)
 
 ##### Success
 
 > **Success**: `0`
 
-Defined in: [src/api/common.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L20)
+Defined in: [src/api/common.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L20)
 
 ## Interfaces
 
 ### BlockchainManager
 
-Defined in: [src/api/common.ts:134](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L134)
+Defined in: [src/api/common.ts:134](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L134)
 
 #### Properties
 
@@ -44,13 +44,13 @@ Defined in: [src/api/common.ts:134](https://gitlab.com/united-network-bank-card/
 
 > `readonly` **nativeCoin**: [`Token`](#token)
 
-Defined in: [src/api/common.ts:136](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L136)
+Defined in: [src/api/common.ts:136](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L136)
 
 ##### type
 
 > `readonly` **type**: `"bitcoin"` \| `"evm"` \| `"solana"` \| `"ton"` \| `"tron"` \| `"venom"` \| `"xrpl"`
 
-Defined in: [src/api/common.ts:135](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L135)
+Defined in: [src/api/common.ts:135](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L135)
 
 #### Methods
 
@@ -58,7 +58,7 @@ Defined in: [src/api/common.ts:135](https://gitlab.com/united-network-bank-card/
 
 > **addToken**(`token`): `void`
 
-Defined in: [src/api/common.ts:138](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L138)
+Defined in: [src/api/common.ts:138](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L138)
 
 ###### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [src/api/common.ts:138](https://gitlab.com/united-network-bank-card/
 
 > **addTokenByMetadata**(`metadata`): `void`
 
-Defined in: [src/api/common.ts:139](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L139)
+Defined in: [src/api/common.ts:139](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L139)
 
 ###### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/api/common.ts:139](https://gitlab.com/united-network-bank-card/
 
 > **findTokens**(`text`): `Promise`\<[`Token`](#token)[]\>
 
-Defined in: [src/api/common.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L143)
+Defined in: [src/api/common.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L143)
 
 ###### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [src/api/common.ts:143](https://gitlab.com/united-network-bank-card/
 
 > **getToken**(`id`): `undefined` \| [`Token`](#token)
 
-Defined in: [src/api/common.ts:141](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L141)
+Defined in: [src/api/common.ts:141](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L141)
 
 ###### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [src/api/common.ts:141](https://gitlab.com/united-network-bank-card/
 
 > **getTokens**(): [`Token`](#token)[]
 
-Defined in: [src/api/common.ts:142](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L142)
+Defined in: [src/api/common.ts:142](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L142)
 
 ###### Returns
 
@@ -132,7 +132,7 @@ Defined in: [src/api/common.ts:142](https://gitlab.com/united-network-bank-card/
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:145](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L145)
+Defined in: [src/api/common.ts:145](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L145)
 
 ###### Parameters
 
@@ -148,7 +148,7 @@ Defined in: [src/api/common.ts:145](https://gitlab.com/united-network-bank-card/
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/common.ts:146](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L146)
+Defined in: [src/api/common.ts:146](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L146)
 
 ###### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [src/api/common.ts:146](https://gitlab.com/united-network-bank-card/
 
 ### CardKeys
 
-Defined in: [src/api/common.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L11)
+Defined in: [src/api/common.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L11)
 
 #### Properties
 
@@ -172,25 +172,25 @@ Defined in: [src/api/common.ts:11](https://gitlab.com/united-network-bank-card/u
 
 > `optional` **ed25519**: `string`
 
-Defined in: [src/api/common.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L14)
+Defined in: [src/api/common.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L14)
 
 ##### ioPublicKey?
 
 > `optional` **ioPublicKey**: `string`
 
-Defined in: [src/api/common.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L12)
+Defined in: [src/api/common.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L12)
 
 ##### secp256k1?
 
 > `optional` **secp256k1**: `string`
 
-Defined in: [src/api/common.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L13)
+Defined in: [src/api/common.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L13)
 
 ***
 
 ### HistoryProvider
 
-Defined in: [src/api/common.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L40)
+Defined in: [src/api/common.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L40)
 
 #### Methods
 
@@ -198,7 +198,7 @@ Defined in: [src/api/common.ts:40](https://gitlab.com/united-network-bank-card/u
 
 > **getNativeTransactions**(`owner`): `Promise`\<[`TransactionInfo`](#transactioninfo)[]\>
 
-Defined in: [src/api/common.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L41)
+Defined in: [src/api/common.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L41)
 
 ###### Parameters
 
@@ -214,7 +214,7 @@ Defined in: [src/api/common.ts:41](https://gitlab.com/united-network-bank-card/u
 
 > **getTokenTransactions**(`args`): `Promise`\<[`TransactionInfo`](#transactioninfo)[]\>
 
-Defined in: [src/api/common.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L43)
+Defined in: [src/api/common.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L43)
 
 ###### Parameters
 
@@ -236,7 +236,7 @@ Defined in: [src/api/common.ts:43](https://gitlab.com/united-network-bank-card/u
 
 ### Logger
 
-Defined in: [src/api/common.ts:2](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L2)
+Defined in: [src/api/common.ts:2](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L2)
 
 #### Methods
 
@@ -244,7 +244,7 @@ Defined in: [src/api/common.ts:2](https://gitlab.com/united-network-bank-card/un
 
 > **debug**(`message`): `any`
 
-Defined in: [src/api/common.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L3)
+Defined in: [src/api/common.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L3)
 
 ###### Parameters
 
@@ -260,7 +260,7 @@ Defined in: [src/api/common.ts:3](https://gitlab.com/united-network-bank-card/un
 
 > **error**(`message`): `any`
 
-Defined in: [src/api/common.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L6)
+Defined in: [src/api/common.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L6)
 
 ###### Parameters
 
@@ -276,7 +276,7 @@ Defined in: [src/api/common.ts:6](https://gitlab.com/united-network-bank-card/un
 
 > **info**(`message`): `any`
 
-Defined in: [src/api/common.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L4)
+Defined in: [src/api/common.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L4)
 
 ###### Parameters
 
@@ -292,7 +292,7 @@ Defined in: [src/api/common.ts:4](https://gitlab.com/united-network-bank-card/un
 
 > **warn**(`message`): `any`
 
-Defined in: [src/api/common.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L5)
+Defined in: [src/api/common.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L5)
 
 ###### Parameters
 
@@ -308,7 +308,7 @@ Defined in: [src/api/common.ts:5](https://gitlab.com/united-network-bank-card/un
 
 ### Request
 
-Defined in: [src/api/common.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L66)
+Defined in: [src/api/common.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L66)
 
 #### Properties
 
@@ -316,7 +316,7 @@ Defined in: [src/api/common.ts:66](https://gitlab.com/united-network-bank-card/u
 
 > `readonly` **chunks**: [`RequestChunk`](#requestchunk)[]
 
-Defined in: [src/api/common.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L67)
+Defined in: [src/api/common.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L67)
 
 #### Methods
 
@@ -324,7 +324,7 @@ Defined in: [src/api/common.ts:67](https://gitlab.com/united-network-bank-card/u
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L68)
+Defined in: [src/api/common.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L68)
 
 ###### Returns
 
@@ -334,7 +334,7 @@ Defined in: [src/api/common.ts:68](https://gitlab.com/united-network-bank-card/u
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:69](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L69)
+Defined in: [src/api/common.ts:69](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L69)
 
 ###### Returns
 
@@ -344,7 +344,7 @@ Defined in: [src/api/common.ts:69](https://gitlab.com/united-network-bank-card/u
 
 ### RequestChunk
 
-Defined in: [src/api/common.ts:50](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L50)
+Defined in: [src/api/common.ts:50](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L50)
 
 #### Methods
 
@@ -352,7 +352,7 @@ Defined in: [src/api/common.ts:50](https://gitlab.com/united-network-bank-card/u
 
 > **buildCardRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/common.ts:53](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L53)
+Defined in: [src/api/common.ts:53](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L53)
 
 ###### Parameters
 
@@ -370,7 +370,7 @@ Defined in: [src/api/common.ts:53](https://gitlab.com/united-network-bank-card/u
 
 > **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/common.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L57)
+Defined in: [src/api/common.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L57)
 
 ###### Returns
 
@@ -380,7 +380,7 @@ Defined in: [src/api/common.ts:57](https://gitlab.com/united-network-bank-card/u
 
 > **isSigned**(): `boolean`
 
-Defined in: [src/api/common.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L51)
+Defined in: [src/api/common.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L51)
 
 ###### Returns
 
@@ -390,7 +390,7 @@ Defined in: [src/api/common.ts:51](https://gitlab.com/united-network-bank-card/u
 
 > **processCardResponse**(`rawData`): `object`
 
-Defined in: [src/api/common.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L59)
+Defined in: [src/api/common.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L59)
 
 ###### Parameters
 
@@ -418,7 +418,7 @@ Defined in: [src/api/common.ts:59](https://gitlab.com/united-network-bank-card/u
 
 ### Token
 
-Defined in: [src/api/common.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L81)
+Defined in: [src/api/common.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L81)
 
 #### Properties
 
@@ -426,19 +426,19 @@ Defined in: [src/api/common.ts:81](https://gitlab.com/united-network-bank-card/u
 
 > `readonly` **id**: `string`
 
-Defined in: [src/api/common.ts:83](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L83)
+Defined in: [src/api/common.ts:83](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L83)
 
 ##### isMandatory
 
 > `readonly` **isMandatory**: `boolean`
 
-Defined in: [src/api/common.ts:85](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L85)
+Defined in: [src/api/common.ts:85](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L85)
 
 ##### isNative
 
 > `readonly` **isNative**: `boolean`
 
-Defined in: [src/api/common.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L84)
+Defined in: [src/api/common.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L84)
 
 #### Methods
 
@@ -446,7 +446,7 @@ Defined in: [src/api/common.ts:84](https://gitlab.com/united-network-bank-card/u
 
 > **getAddress**(): `string`
 
-Defined in: [src/api/common.ts:94](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L94)
+Defined in: [src/api/common.ts:94](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L94)
 
 ###### Returns
 
@@ -456,7 +456,7 @@ Defined in: [src/api/common.ts:94](https://gitlab.com/united-network-bank-card/u
 
 > `optional` **getApprovedAmount**(`args`): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:95](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L95)
+Defined in: [src/api/common.ts:95](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L95)
 
 ###### Parameters
 
@@ -478,7 +478,7 @@ Defined in: [src/api/common.ts:95](https://gitlab.com/united-network-bank-card/u
 
 > **getAvailableBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L90)
+Defined in: [src/api/common.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L90)
 
 ###### Parameters
 
@@ -494,7 +494,7 @@ Defined in: [src/api/common.ts:90](https://gitlab.com/united-network-bank-card/u
 
 > **getBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:89](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L89)
+Defined in: [src/api/common.ts:89](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L89)
 
 ###### Parameters
 
@@ -510,7 +510,7 @@ Defined in: [src/api/common.ts:89](https://gitlab.com/united-network-bank-card/u
 
 > **getDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/common.ts:92](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L92)
+Defined in: [src/api/common.ts:92](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L92)
 
 ###### Returns
 
@@ -520,7 +520,7 @@ Defined in: [src/api/common.ts:92](https://gitlab.com/united-network-bank-card/u
 
 > **getIconUrl**(): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/common.ts:93](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L93)
+Defined in: [src/api/common.ts:93](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L93)
 
 ###### Returns
 
@@ -530,7 +530,7 @@ Defined in: [src/api/common.ts:93](https://gitlab.com/united-network-bank-card/u
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L87)
+Defined in: [src/api/common.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L87)
 
 ###### Returns
 
@@ -540,7 +540,7 @@ Defined in: [src/api/common.ts:87](https://gitlab.com/united-network-bank-card/u
 
 > **getPrice**(): `Promise`\<`undefined` \| [`TokenPriceInfo`](#tokenpriceinfo)\>
 
-Defined in: [src/api/common.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L91)
+Defined in: [src/api/common.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L91)
 
 ###### Returns
 
@@ -550,7 +550,7 @@ Defined in: [src/api/common.ts:91](https://gitlab.com/united-network-bank-card/u
 
 > **getSymbol**(): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:88](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L88)
+Defined in: [src/api/common.ts:88](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L88)
 
 ###### Returns
 
@@ -560,7 +560,7 @@ Defined in: [src/api/common.ts:88](https://gitlab.com/united-network-bank-card/u
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/common.ts:108](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L108)
+Defined in: [src/api/common.ts:108](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L108)
 
 ###### Parameters
 
@@ -586,7 +586,7 @@ Defined in: [src/api/common.ts:108](https://gitlab.com/united-network-bank-card/
 
 > `optional` **getWalletAddress**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/common.ts:100](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L100)
+Defined in: [src/api/common.ts:100](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L100)
 
 ###### Parameters
 
@@ -602,7 +602,7 @@ Defined in: [src/api/common.ts:100](https://gitlab.com/united-network-bank-card/
 
 > `optional` **swap**(`args`): `Promise`\<[`Request`](#request)\>
 
-Defined in: [src/api/common.ts:117](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L117)
+Defined in: [src/api/common.ts:117](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L117)
 
 ###### Parameters
 
@@ -618,7 +618,7 @@ Defined in: [src/api/common.ts:117](https://gitlab.com/united-network-bank-card/
 
 > **transfer**(`args`): `Promise`\<[`Request`](#request)\>
 
-Defined in: [src/api/common.ts:102](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L102)
+Defined in: [src/api/common.ts:102](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L102)
 
 ###### Parameters
 
@@ -644,7 +644,7 @@ Defined in: [src/api/common.ts:102](https://gitlab.com/united-network-bank-card/
 
 ### TokenMetadataInput
 
-Defined in: [src/api/common.ts:122](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L122)
+Defined in: [src/api/common.ts:122](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L122)
 
 #### Properties
 
@@ -652,49 +652,49 @@ Defined in: [src/api/common.ts:122](https://gitlab.com/united-network-bank-card/
 
 > **address**: `string`
 
-Defined in: [src/api/common.ts:123](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L123)
+Defined in: [src/api/common.ts:123](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L123)
 
 ##### decimals?
 
 > `optional` **decimals**: `number`
 
-Defined in: [src/api/common.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L126)
+Defined in: [src/api/common.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L126)
 
 ##### icon?
 
 > `optional` **icon**: `string`
 
-Defined in: [src/api/common.ts:129](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L129)
+Defined in: [src/api/common.ts:129](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L129)
 
 ##### isMandatory?
 
 > `optional` **isMandatory**: `boolean`
 
-Defined in: [src/api/common.ts:128](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L128)
+Defined in: [src/api/common.ts:128](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L128)
 
 ##### name?
 
 > `optional` **name**: `string`
 
-Defined in: [src/api/common.ts:124](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L124)
+Defined in: [src/api/common.ts:124](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L124)
 
 ##### symbol?
 
 > `optional` **symbol**: `string`
 
-Defined in: [src/api/common.ts:125](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L125)
+Defined in: [src/api/common.ts:125](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L125)
 
 ##### ticker?
 
 > `optional` **ticker**: `string`
 
-Defined in: [src/api/common.ts:127](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L127)
+Defined in: [src/api/common.ts:127](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L127)
 
 ***
 
 ### TokenPriceInfo
 
-Defined in: [src/api/common.ts:74](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L74)
+Defined in: [src/api/common.ts:74](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L74)
 
 #### Properties
 
@@ -702,19 +702,19 @@ Defined in: [src/api/common.ts:74](https://gitlab.com/united-network-bank-card/u
 
 > **usd24hChange**: `string`
 
-Defined in: [src/api/common.ts:76](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L76)
+Defined in: [src/api/common.ts:76](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L76)
 
 ##### usdPrice
 
 > **usdPrice**: `string`
 
-Defined in: [src/api/common.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L75)
+Defined in: [src/api/common.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L75)
 
 ***
 
 ### TransactionInfo
 
-Defined in: [src/api/common.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L29)
+Defined in: [src/api/common.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L29)
 
 #### Properties
 
@@ -722,43 +722,43 @@ Defined in: [src/api/common.ts:29](https://gitlab.com/united-network-bank-card/u
 
 > **amount**: `string`
 
-Defined in: [src/api/common.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L35)
+Defined in: [src/api/common.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L35)
 
 ##### confirmed
 
 > **confirmed**: `boolean`
 
-Defined in: [src/api/common.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L32)
+Defined in: [src/api/common.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L32)
 
 ##### direction
 
 > **direction**: [`TransactionDirection`](#transactiondirection)
 
-Defined in: [src/api/common.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L33)
+Defined in: [src/api/common.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L33)
 
 ##### id
 
 > **id**: `string`
 
-Defined in: [src/api/common.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L30)
+Defined in: [src/api/common.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L30)
 
 ##### scannerUrl
 
 > **scannerUrl**: `string`
 
-Defined in: [src/api/common.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L36)
+Defined in: [src/api/common.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L36)
 
 ##### success
 
 > **success**: `boolean`
 
-Defined in: [src/api/common.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L31)
+Defined in: [src/api/common.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L31)
 
 ##### timestamp
 
 > **timestamp**: `number`
 
-Defined in: [src/api/common.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L34)
+Defined in: [src/api/common.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L34)
 
 ## Type Aliases
 
@@ -766,4 +766,4 @@ Defined in: [src/api/common.ts:34](https://gitlab.com/united-network-bank-card/u
 
 > **TransactionDirection** = `"in"` \| `"out"`
 
-Defined in: [src/api/common.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/common.ts#L27)
+Defined in: [src/api/common.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/common.ts#L27)

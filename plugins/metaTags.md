@@ -12,7 +12,7 @@
 
 > `const` **metaTagPlugin**: `object`
 
-Defined in: [src/plugins/metaTags.ts:295](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L295)
+Defined in: [src/plugins/metaTags.ts:295](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L295)
 
 #### Type Declaration
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/metaTags.ts:295](https://gitlab.com/united-network-bank
 
 > `const` **RTL\_LOCALES**: `string`[]
 
-Defined in: [src/plugins/metaTags.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L4)
+Defined in: [src/plugins/metaTags.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L4)
 
 ## Functions
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/metaTags.ts:4](https://gitlab.com/united-network-bank-c
 
 > **setCanonical**(`to`): `void`
 
-Defined in: [src/plugins/metaTags.ts:248](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L248)
+Defined in: [src/plugins/metaTags.ts:248](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L248)
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/metaTags.ts:248](https://gitlab.com/united-network-bank
 
 > **setCurrentUrl**(`url`): `void`
 
-Defined in: [src/plugins/metaTags.ts:160](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L160)
+Defined in: [src/plugins/metaTags.ts:160](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L160)
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/plugins/metaTags.ts:160](https://gitlab.com/united-network-bank
 
 > **setDefaultSchema**(): `void`
 
-Defined in: [src/plugins/metaTags.ts:196](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L196)
+Defined in: [src/plugins/metaTags.ts:196](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L196)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/plugins/metaTags.ts:196](https://gitlab.com/united-network-bank
 
 > **setDescription**(`description`): `void`
 
-Defined in: [src/plugins/metaTags.ts:154](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L154)
+Defined in: [src/plugins/metaTags.ts:154](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L154)
 
 #### Parameters
 
@@ -118,7 +118,7 @@ Defined in: [src/plugins/metaTags.ts:154](https://gitlab.com/united-network-bank
 
 > **setFollow**(`follow`): `void`
 
-Defined in: [src/plugins/metaTags.ts:146](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L146)
+Defined in: [src/plugins/metaTags.ts:146](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L146)
 
 #### Parameters
 
@@ -136,7 +136,7 @@ Defined in: [src/plugins/metaTags.ts:146](https://gitlab.com/united-network-bank
 
 > **setLocale**(`locale`): `void`
 
-Defined in: [src/plugins/metaTags.ts:224](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L224)
+Defined in: [src/plugins/metaTags.ts:224](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L224)
 
 #### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [src/plugins/metaTags.ts:224](https://gitlab.com/united-network-bank
 
 > **setLocaleAlternate**(`locales`): `void`
 
-Defined in: [src/plugins/metaTags.ts:230](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L230)
+Defined in: [src/plugins/metaTags.ts:230](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L230)
 
 #### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/plugins/metaTags.ts:230](https://gitlab.com/united-network-bank
 
 > **setLocaleToUse**(`locale`): `void`
 
-Defined in: [src/plugins/metaTags.ts:136](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L136)
+Defined in: [src/plugins/metaTags.ts:136](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L136)
 
 #### Parameters
 
@@ -190,7 +190,7 @@ Defined in: [src/plugins/metaTags.ts:136](https://gitlab.com/united-network-bank
 
 > **setMetaAttributes**(`to`, `from`): `void`
 
-Defined in: [src/plugins/metaTags.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L29)
+Defined in: [src/plugins/metaTags.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L29)
 
 #### Parameters
 
@@ -212,7 +212,7 @@ Defined in: [src/plugins/metaTags.ts:29](https://gitlab.com/united-network-bank-
 
 > **setPreconnect**(`urls`): `void`
 
-Defined in: [src/plugins/metaTags.ts:265](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L265)
+Defined in: [src/plugins/metaTags.ts:265](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L265)
 
 #### Parameters
 
@@ -230,7 +230,7 @@ Defined in: [src/plugins/metaTags.ts:265](https://gitlab.com/united-network-bank
 
 > **setText**(`text`): `string`
 
-Defined in: [src/plugins/metaTags.ts:279](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L279)
+Defined in: [src/plugins/metaTags.ts:279](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L279)
 
 #### Parameters
 
@@ -248,7 +248,7 @@ Defined in: [src/plugins/metaTags.ts:279](https://gitlab.com/united-network-bank
 
 > **setTitle**(`title`): `void`
 
-Defined in: [src/plugins/metaTags.ts:140](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L140)
+Defined in: [src/plugins/metaTags.ts:140](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L140)
 
 #### Parameters
 
@@ -266,7 +266,7 @@ Defined in: [src/plugins/metaTags.ts:140](https://gitlab.com/united-network-bank
 
 > **setupMetaTagsHandler**(`router`): `void`
 
-Defined in: [src/plugins/metaTags.ts:287](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L287)
+Defined in: [src/plugins/metaTags.ts:287](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L287)
 
 #### Parameters
 
@@ -284,7 +284,7 @@ Defined in: [src/plugins/metaTags.ts:287](https://gitlab.com/united-network-bank
 
 > **updateOrCreateMetaTag**(`tagName`, `content`, `type`, `tagNameSelector`, `contentSelector`, `additionalAttributes`): `void`
 
-Defined in: [src/plugins/metaTags.ts:169](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L169)
+Defined in: [src/plugins/metaTags.ts:169](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L169)
 
 #### Parameters
 
@@ -322,7 +322,7 @@ Defined in: [src/plugins/metaTags.ts:169](https://gitlab.com/united-network-bank
 
 > **updateOrCreateSchema**(`json`): `void`
 
-Defined in: [src/plugins/metaTags.ts:209](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/metaTags.ts#L209)
+Defined in: [src/plugins/metaTags.ts:209](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/metaTags.ts#L209)
 
 #### Parameters
 

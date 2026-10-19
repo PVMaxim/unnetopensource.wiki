@@ -12,7 +12,7 @@
 
 > `const` **ABI\_SIMULATION\_ERC20\_WRAPPED**: `object`[]
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L40)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L40)
 
 Extract of the Wrapped ERC-20 ABI required for simulation.
 
@@ -40,7 +40,7 @@ Extract of the Wrapped ERC-20 ABI required for simulation.
 
 > `const` **ABI\_SIMULATION\_ERC721\_LEGACY**: `object`[]
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:62](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L62)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:62](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L62)
 
 Extract of the legacy ERC-721 ABI required for simulation.
 
@@ -68,7 +68,7 @@ Extract of the legacy ERC-721 ABI required for simulation.
 
 > `const` **CHAIN\_IDS**: `object`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:1](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L1)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:1](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L1)
 
 #### Type Declaration
 
@@ -198,7 +198,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants
 
 > `const` **GAS\_BUFFER\_CHAIN\_OVERRIDES**: `object`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L34)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/constants.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/constants.ts#L34)
 
 #### Type Declaration
 

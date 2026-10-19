@@ -12,7 +12,7 @@
 
 > **MapOldSources**\<`T`, `Immediate`\> = \{ \[K in keyof T\]: T\[K\] extends WatchSource\<infer V\> ? Immediate extends true ? V \| undefined : V : never \}
 
-Defined in: [src/plugins/utils/watchImmediate.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/watchImmediate.ts#L9)
+Defined in: [src/plugins/utils/watchImmediate.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/watchImmediate.ts#L9)
 
 #### Type Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/utils/watchImmediate.ts:9](https://gitlab.com/united-ne
 
 > **MapSources**\<`T`\> = `{ [K in keyof T]: T[K] extends WatchSource<infer V> ? V : never }`
 
-Defined in: [src/plugins/utils/watchImmediate.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/watchImmediate.ts#L5)
+Defined in: [src/plugins/utils/watchImmediate.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/watchImmediate.ts#L5)
 
 #### Type Parameters
 
@@ -48,7 +48,7 @@ Shorthand for watching value with {immediate: true}
 
 > **watchImmediate**\<`T`\>(`source`, `cb`, `options?`): `WatchStopHandle`
 
-Defined in: [src/plugins/utils/watchImmediate.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/watchImmediate.ts#L14)
+Defined in: [src/plugins/utils/watchImmediate.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/watchImmediate.ts#L14)
 
 ##### Type Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/plugins/utils/watchImmediate.ts:14](https://gitlab.com/united-n
 
 > **watchImmediate**\<`T`\>(`source`, `cb`, `options?`): `WatchStopHandle`
 
-Defined in: [src/plugins/utils/watchImmediate.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/watchImmediate.ts#L20)
+Defined in: [src/plugins/utils/watchImmediate.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/watchImmediate.ts#L20)
 
 ##### Type Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/plugins/utils/watchImmediate.ts:20](https://gitlab.com/united-n
 
 > **watchImmediate**\<`T`\>(`source`, `cb`, `options?`): `WatchStopHandle`
 
-Defined in: [src/plugins/utils/watchImmediate.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/watchImmediate.ts#L26)
+Defined in: [src/plugins/utils/watchImmediate.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/watchImmediate.ts#L26)
 
 ##### Type Parameters
 

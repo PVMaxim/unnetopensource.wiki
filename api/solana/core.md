@@ -10,7 +10,7 @@
 
 ### SolanaCore
 
-Defined in: [src/api/solana/core.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L24)
+Defined in: [src/api/solana/core.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L24)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/solana/core.ts:24](https://gitlab.com/united-network-bank-c
 
 > **new SolanaCore**(`args`): [`SolanaCore`](#solanacore)
 
-Defined in: [src/api/solana/core.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L32)
+Defined in: [src/api/solana/core.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L32)
 
 ###### Parameters
 
@@ -46,19 +46,19 @@ Defined in: [src/api/solana/core.ts:32](https://gitlab.com/united-network-bank-c
 
 > `readonly` **rpc**: `Connection`
 
-Defined in: [src/api/solana/core.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L26)
+Defined in: [src/api/solana/core.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L26)
 
 ##### scannerApiClient?
 
 > `readonly` `optional` **scannerApiClient**: [`SolScan`](solscan.md#solscan)
 
-Defined in: [src/api/solana/core.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L27)
+Defined in: [src/api/solana/core.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L27)
 
 ##### splBalanceReader
 
 > `readonly` **splBalanceReader**: [`SplBalanceReader`](spl-balance-reader.md#splbalancereader)
 
-Defined in: [src/api/solana/core.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L28)
+Defined in: [src/api/solana/core.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L28)
 
 #### Methods
 
@@ -66,7 +66,7 @@ Defined in: [src/api/solana/core.ts:28](https://gitlab.com/united-network-bank-c
 
 > **createRequest**(`args`): `Promise`\<[`SolanaRequest`](#solanarequest)\>
 
-Defined in: [src/api/solana/core.ts:69](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L69)
+Defined in: [src/api/solana/core.ts:69](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L69)
 
 ###### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [src/api/solana/core.ts:69](https://gitlab.com/united-network-bank-c
 
 > **getPublicKey**(`keys?`): `string`
 
-Defined in: [src/api/solana/core.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L57)
+Defined in: [src/api/solana/core.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L57)
 
 ###### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/api/solana/core.ts:57](https://gitlab.com/united-network-bank-c
 
 > **getTransactionLink**(`signature`): `string`
 
-Defined in: [src/api/solana/core.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L65)
+Defined in: [src/api/solana/core.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L65)
 
 ###### Parameters
 
@@ -124,7 +124,7 @@ Defined in: [src/api/solana/core.ts:65](https://gitlab.com/united-network-bank-c
 
 > **getWalletAddress**(`keys`): `string`
 
-Defined in: [src/api/solana/core.ts:61](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L61)
+Defined in: [src/api/solana/core.ts:61](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L61)
 
 ###### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/api/solana/core.ts:61](https://gitlab.com/united-network-bank-c
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/solana/core.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L49)
+Defined in: [src/api/solana/core.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L49)
 
 ###### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/api/solana/core.ts:49](https://gitlab.com/united-network-bank-c
 
 ### SolanaRequest
 
-Defined in: [src/api/solana/core.ts:110](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L110)
+Defined in: [src/api/solana/core.ts:110](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L110)
 
 #### Implements
 
@@ -168,7 +168,7 @@ Defined in: [src/api/solana/core.ts:110](https://gitlab.com/united-network-bank-
 
 > **new SolanaRequest**(`args`): [`SolanaRequest`](#solanarequest)
 
-Defined in: [src/api/solana/core.ts:119](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L119)
+Defined in: [src/api/solana/core.ts:119](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L119)
 
 ###### Parameters
 
@@ -204,7 +204,7 @@ Defined in: [src/api/solana/core.ts:119](https://gitlab.com/united-network-bank-
 
 > `readonly` **chunks**: [`Ed25519RequestChunk`](../request-chunks.md#ed25519requestchunk)[]
 
-Defined in: [src/api/solana/core.ts:112](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L112)
+Defined in: [src/api/solana/core.ts:112](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L112)
 
 ###### Implementation of
 
@@ -216,7 +216,7 @@ Defined in: [src/api/solana/core.ts:112](https://gitlab.com/united-network-bank-
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/solana/core.ts:139](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L139)
+Defined in: [src/api/solana/core.ts:139](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L139)
 
 ###### Returns
 
@@ -230,7 +230,7 @@ Defined in: [src/api/solana/core.ts:139](https://gitlab.com/united-network-bank-
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/solana/core.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L143)
+Defined in: [src/api/solana/core.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L143)
 
 ###### Returns
 
@@ -246,7 +246,7 @@ Defined in: [src/api/solana/core.ts:143](https://gitlab.com/united-network-bank-
 
 > `const` **SOLANA\_NATIVE\_DECIMALS**: `9` = `9`
 
-Defined in: [src/api/solana/core.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L20)
+Defined in: [src/api/solana/core.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L20)
 
 ***
 
@@ -254,7 +254,7 @@ Defined in: [src/api/solana/core.ts:20](https://gitlab.com/united-network-bank-c
 
 > `const` **SOLANA\_TX\_CONFIRM\_TIMEOUT**: `number`
 
-Defined in: [src/api/solana/core.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L19)
+Defined in: [src/api/solana/core.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L19)
 
 ## Functions
 
@@ -262,7 +262,7 @@ Defined in: [src/api/solana/core.ts:19](https://gitlab.com/united-network-bank-c
 
 > **solanaPublicKeyFromHex**(`src`): `PublicKey`
 
-Defined in: [src/api/solana/core.ts:174](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/core.ts#L174)
+Defined in: [src/api/solana/core.ts:174](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/core.ts#L174)
 
 #### Parameters
 

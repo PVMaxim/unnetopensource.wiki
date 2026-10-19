@@ -16,7 +16,7 @@
 
 > **EmblaCarouselType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L10)
 
 #### Properties
 
@@ -24,7 +24,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:10](https://
 
 > **canScrollNext**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L11)
 
 ###### Returns
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:11](https://
 
 > **canScrollPrev**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L12)
 
 ###### Returns
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:12](https://
 
 > **containerNode**: () => `HTMLElement`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L13)
 
 ###### Returns
 
@@ -54,7 +54,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:13](https://
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L15)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L15)
 
 ###### Returns
 
@@ -64,13 +64,13 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:15](https://
 
 > **emit**: [`EventHandlerType`](../EventHandler.md#eventhandlertype)\[`"emit"`\]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L18)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L18)
 
 ##### internalEngine()
 
 > **internalEngine**: () => [`EngineType`](../Engine.md#enginetype)
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L14)
 
 ###### Returns
 
@@ -80,19 +80,19 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:14](https://
 
 > **off**: [`EventHandlerType`](../EventHandler.md#eventhandlertype)\[`"off"`\]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L16)
 
 ##### on
 
 > **on**: [`EventHandlerType`](../EventHandler.md#eventhandlertype)\[`"on"`\]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L17)
 
 ##### plugins()
 
 > **plugins**: () => [`EmblaPluginsType`](../Plugins.md#emblapluginstype)
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L19)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L19)
 
 ###### Returns
 
@@ -102,7 +102,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:19](https://
 
 > **previousScrollSnap**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L20)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L20)
 
 ###### Returns
 
@@ -112,7 +112,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:20](https://
 
 > **reInit**: (`options?`, `plugins?`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L21)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L21)
 
 ###### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:21](https://
 
 > **rootNode**: () => `HTMLElement`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L22)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L22)
 
 ###### Returns
 
@@ -142,7 +142,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:22](https://
 
 > **scrollNext**: (`jump?`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L23)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L23)
 
 ###### Parameters
 
@@ -158,7 +158,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:23](https://
 
 > **scrollPrev**: (`jump?`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L24)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L24)
 
 ###### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:24](https://
 
 > **scrollProgress**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L25)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L25)
 
 ###### Returns
 
@@ -184,7 +184,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:25](https://
 
 > **scrollSnapList**: () => `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L26)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L26)
 
 ###### Returns
 
@@ -194,7 +194,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:26](https://
 
 > **scrollTo**: (`index`, `jump?`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L27)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L27)
 
 ###### Parameters
 
@@ -214,7 +214,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:27](https://
 
 > **selectedScrollSnap**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L28)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L28)
 
 ###### Returns
 
@@ -224,7 +224,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:28](https://
 
 > **slideNodes**: () => `HTMLElement`[]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L29)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L29)
 
 ###### Returns
 
@@ -234,7 +234,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:29](https://
 
 > **slidesInView**: () => `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L30)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L30)
 
 ###### Returns
 
@@ -244,7 +244,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:30](https://
 
 > **slidesNotInView**: () => `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L31)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L31)
 
 ###### Returns
 
@@ -256,7 +256,7 @@ Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:31](https://
 
 > **default**(`root`, `userOptions?`, `userPlugins?`): [`EmblaCarouselType`](#emblacarouseltype)
 
-Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EmblaCarousel.ts#L34)
+Defined in: [src/plugins/carousel/embla/components/EmblaCarousel.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EmblaCarousel.ts#L34)
 
 #### Parameters
 

@@ -10,7 +10,7 @@
 
 ### EvmTypedDataExplanationType
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L17)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L17)
 
 #### Enumeration Members
 
@@ -18,13 +18,13 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:17](https://gitl
 
 > **Permit2PermitTokens**: `"EVM_PERMIT2_PERMIT_TOKENS"`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L18)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L18)
 
 ## Interfaces
 
 ### EvmPermit2PermitTokensExplanation
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L21)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L21)
 
 #### Properties
 
@@ -32,7 +32,7 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:21](https://gitl
 
 > **details**: `object`[]
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L24)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L24)
 
 ###### amount
 
@@ -46,13 +46,13 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:24](https://gitl
 
 > **spender**: [`EvmActorRecognizedRef`](evmActorRecognizer.md#evmactorrecognizedref)
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L23)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L23)
 
 ##### type
 
 > **type**: [`Permit2PermitTokens`](#permit2permittokens)
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L22)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L22)
 
 ## Type Aliases
 
@@ -60,7 +60,7 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:22](https://gitl
 
 > **EvmTypedDataExplanation** = [`EvmPermit2PermitTokensExplanation`](#evmpermit2permittokensexplanation)
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L30)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L30)
 
 ## Variables
 
@@ -68,7 +68,7 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:30](https://gitl
 
 > `const` **EVM\_PERMIT2\_PERMIT\_TOKENS**: `"EVM_PERMIT2_PERMIT_TOKENS"` = `'EVM_PERMIT2_PERMIT_TOKENS'`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L15)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L15)
 
 ***
 
@@ -76,4 +76,4 @@ Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:15](https://gitl
 
 > `const` **evmTypedDataExplainer**: `EvmTypedDataExplainer`
 
-Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:127](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L127)
+Defined in: [src/api/walletConnect/evm/evmTypedDataExplainer.ts:127](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmTypedDataExplainer.ts#L127)

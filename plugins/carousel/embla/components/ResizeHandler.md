@@ -12,7 +12,7 @@
 
 > **ResizeHandlerOptionType** = `boolean` \| `ResizeHandlerCallbackType`
 
-Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ResizeHandler.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ResizeHandler.ts#L12)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:12](https://
 
 > **ResizeHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ResizeHandler.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ResizeHandler.ts#L14)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:14](https://
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ResizeHandler.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ResizeHandler.ts#L16)
 
 ###### Returns
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:16](https://
 
 > **init**: (`emblaApi`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ResizeHandler.ts#L15)
+Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ResizeHandler.ts#L15)
 
 ###### Parameters
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:15](https://
 
 > **ResizeHandler**(`container`, `eventHandler`, `ownerWindow`, `slides`, `axis`, `watchResize`, `nodeRects`): [`ResizeHandlerType`](#resizehandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ResizeHandler.ts#L19)
+Defined in: [src/plugins/carousel/embla/components/ResizeHandler.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ResizeHandler.ts#L19)
 
 #### Parameters
 

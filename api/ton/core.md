@@ -10,7 +10,7 @@
 
 ### UniTonCore
 
-Defined in: [src/api/ton/core.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L16)
+Defined in: [src/api/ton/core.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L16)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/ton/core.ts:16](https://gitlab.com/united-network-bank-card
 
 > **new UniTonCore**(`args`): [`UniTonCore`](#unitoncore)
 
-Defined in: [src/api/ton/core.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L23)
+Defined in: [src/api/ton/core.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L23)
 
 ###### Parameters
 
@@ -46,13 +46,13 @@ Defined in: [src/api/ton/core.ts:23](https://gitlab.com/united-network-bank-card
 
 > `readonly` **client**: `TonClient`
 
-Defined in: [src/api/ton/core.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L18)
+Defined in: [src/api/ton/core.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L18)
 
 ##### indexerApi
 
 > `readonly` **indexerApi**: [`HttpClient`](../http-client.md#httpclient)
 
-Defined in: [src/api/ton/core.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L19)
+Defined in: [src/api/ton/core.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L19)
 
 #### Methods
 
@@ -60,7 +60,7 @@ Defined in: [src/api/ton/core.ts:19](https://gitlab.com/united-network-bank-card
 
 > **createRequest**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/ton/core.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L52)
+Defined in: [src/api/ton/core.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L52)
 
 ###### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/api/ton/core.ts:52](https://gitlab.com/united-network-bank-card
 
 > **formatTxUrl**(`hash`): `string`
 
-Defined in: [src/api/ton/core.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L41)
+Defined in: [src/api/ton/core.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L41)
 
 ###### Parameters
 
@@ -106,7 +106,7 @@ Defined in: [src/api/ton/core.ts:41](https://gitlab.com/united-network-bank-card
 
 > **getWalletAddress**(`keys`): `Address`
 
-Defined in: [src/api/ton/core.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L46)
+Defined in: [src/api/ton/core.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L46)
 
 ###### Parameters
 
@@ -122,7 +122,7 @@ Defined in: [src/api/ton/core.ts:46](https://gitlab.com/united-network-bank-card
 
 > `static` **formatTxHash**(`hash`): `string`
 
-Defined in: [src/api/ton/core.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L33)
+Defined in: [src/api/ton/core.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L33)
 
 ###### Parameters
 
@@ -138,7 +138,7 @@ Defined in: [src/api/ton/core.ts:33](https://gitlab.com/united-network-bank-card
 
 > `static` **getPublicKey**(`keys`): `string`
 
-Defined in: [src/api/ton/core.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L37)
+Defined in: [src/api/ton/core.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L37)
 
 ###### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/api/ton/core.ts:37](https://gitlab.com/united-network-bank-card
 
 > **base64ToSafe**(`src`): `string`
 
-Defined in: [src/api/ton/core.ts:262](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/core.ts#L262)
+Defined in: [src/api/ton/core.ts:262](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/core.ts#L262)
 
 #### Parameters
 

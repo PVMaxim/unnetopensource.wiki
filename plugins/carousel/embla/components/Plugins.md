@@ -10,7 +10,7 @@
 
 ### EmblaPluginsType
 
-Defined in: [src/plugins/carousel/embla/components/Plugins.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Plugins.ts#L19)
+Defined in: [src/plugins/carousel/embla/components/Plugins.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Plugins.ts#L19)
 
 #### Indexable
 
@@ -22,7 +22,7 @@ Defined in: [src/plugins/carousel/embla/components/Plugins.ts:19](https://gitlab
 
 > **CreatePluginType**\<`TypeA`, `TypeB`\> = `TypeA` & `object`
 
-Defined in: [src/plugins/carousel/embla/components/Plugins.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Plugins.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/Plugins.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Plugins.ts#L9)
 
 #### Type Declaration
 
@@ -76,7 +76,7 @@ Defined in: [src/plugins/carousel/embla/components/Plugins.ts:9](https://gitlab.
 
 > **EmblaPluginType** = [`EmblaPluginsType`](#emblapluginstype)\[keyof [`EmblaPluginsType`](#emblapluginstype)\]
 
-Defined in: [src/plugins/carousel/embla/components/Plugins.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Plugins.ts#L23)
+Defined in: [src/plugins/carousel/embla/components/Plugins.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Plugins.ts#L23)
 
 ***
 
@@ -84,7 +84,7 @@ Defined in: [src/plugins/carousel/embla/components/Plugins.ts:23](https://gitlab
 
 > **LoosePluginType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Plugins.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Plugins.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Plugins.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Plugins.ts#L5)
 
 #### Index Signature
 

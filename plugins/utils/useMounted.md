@@ -12,7 +12,7 @@
 
 > **useMounted**(): `ShallowRef`\<`boolean`, `boolean`\>
 
-Defined in: [src/plugins/utils/useMounted.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useMounted.ts#L12)
+Defined in: [src/plugins/utils/useMounted.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useMounted.ts#L12)
 
 Mounted state in ref.
 

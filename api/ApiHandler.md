@@ -12,7 +12,7 @@
 
 > `const` **checkFidoSupport**: `ComputedRef`\<`boolean`\>
 
-Defined in: [src/api/ApiHandler.ts:631](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L631)
+Defined in: [src/api/ApiHandler.ts:631](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L631)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/api/ApiHandler.ts:631](https://gitlab.com/united-network-bank-c
 
 > `const` **checkNfcPermissionIsGranted**: `ComputedRef`\<`boolean`\>
 
-Defined in: [src/api/ApiHandler.ts:645](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L645)
+Defined in: [src/api/ApiHandler.ts:645](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L645)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/api/ApiHandler.ts:645](https://gitlab.com/united-network-bank-c
 
 > `const` **checkNfcSupport**: `ComputedRef`\<`boolean`\>
 
-Defined in: [src/api/ApiHandler.ts:638](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L638)
+Defined in: [src/api/ApiHandler.ts:638](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L638)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/api/ApiHandler.ts:638](https://gitlab.com/united-network-bank-c
 
 > `const` **prefixStore**: `Ref`\<`string` \| `null`\>
 
-Defined in: [src/api/ApiHandler.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L44)
+Defined in: [src/api/ApiHandler.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L44)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/api/ApiHandler.ts:44](https://gitlab.com/united-network-bank-ca
 
 > `const` **rpcList**: [`rpcListType`](constants-types.md#rpclisttype)[]
 
-Defined in: [src/api/ApiHandler.ts:74](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L74)
+Defined in: [src/api/ApiHandler.ts:74](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L74)
 
 ## Functions
 
@@ -52,7 +52,7 @@ Defined in: [src/api/ApiHandler.ts:74](https://gitlab.com/united-network-bank-ca
 
 > **clearData**(): `boolean`
 
-Defined in: [src/api/ApiHandler.ts:616](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L616)
+Defined in: [src/api/ApiHandler.ts:616](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L616)
 
 #### Returns
 
@@ -64,7 +64,7 @@ Defined in: [src/api/ApiHandler.ts:616](https://gitlab.com/united-network-bank-c
 
 > **clearUserSettings**(): `boolean`
 
-Defined in: [src/api/ApiHandler.ts:623](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L623)
+Defined in: [src/api/ApiHandler.ts:623](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L623)
 
 #### Returns
 
@@ -76,7 +76,7 @@ Defined in: [src/api/ApiHandler.ts:623](https://gitlab.com/united-network-bank-c
 
 > **getCustomTokenBase**(): [`CustomTokenBase`](constants-types.md#customtokenbase)
 
-Defined in: [src/api/ApiHandler.ts:108](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L108)
+Defined in: [src/api/ApiHandler.ts:108](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L108)
 
 #### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/api/ApiHandler.ts:108](https://gitlab.com/united-network-bank-c
 
 > **getHost**(): `string`
 
-Defined in: [src/api/ApiHandler.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L33)
+Defined in: [src/api/ApiHandler.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L33)
 
 #### Returns
 
@@ -100,7 +100,7 @@ Defined in: [src/api/ApiHandler.ts:33](https://gitlab.com/united-network-bank-ca
 
 > **getNativeCoinSymbol**(): `Promise`\<`null` \| `string`\>
 
-Defined in: [src/api/ApiHandler.ts:354](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L354)
+Defined in: [src/api/ApiHandler.ts:354](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L354)
 
 #### Returns
 
@@ -112,7 +112,7 @@ Defined in: [src/api/ApiHandler.ts:354](https://gitlab.com/united-network-bank-c
 
 > **getSelectedToken**(): [`SelectedTokenList`](constants-types.md#selectedtokenlist)
 
-Defined in: [src/api/ApiHandler.ts:89](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L89)
+Defined in: [src/api/ApiHandler.ts:89](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L89)
 
 #### Returns
 
@@ -124,7 +124,7 @@ Defined in: [src/api/ApiHandler.ts:89](https://gitlab.com/united-network-bank-ca
 
 > **getStorePrefix**(): `null` \| `string`
 
-Defined in: [src/api/ApiHandler.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L56)
+Defined in: [src/api/ApiHandler.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L56)
 
 #### Returns
 
@@ -136,7 +136,7 @@ Defined in: [src/api/ApiHandler.ts:56](https://gitlab.com/united-network-bank-ca
 
 > **getStorePrefixByKey**(`key`): `null` \| `string`
 
-Defined in: [src/api/ApiHandler.ts:47](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L47)
+Defined in: [src/api/ApiHandler.ts:47](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L47)
 
 #### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [src/api/ApiHandler.ts:47](https://gitlab.com/united-network-bank-ca
 
 > **getToken**(`id`): `any`
 
-Defined in: [src/api/ApiHandler.ts:524](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L524)
+Defined in: [src/api/ApiHandler.ts:524](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L524)
 
 #### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/api/ApiHandler.ts:524](https://gitlab.com/united-network-bank-c
 
 > **getTokenObject**(`id`, `rpcProvider`): `Promise`\<`Object`\>
 
-Defined in: [src/api/ApiHandler.ts:428](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L428)
+Defined in: [src/api/ApiHandler.ts:428](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L428)
 
 #### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [src/api/ApiHandler.ts:428](https://gitlab.com/united-network-bank-c
 
 > **getTokensList**(`isForced`): `any`[]
 
-Defined in: [src/api/ApiHandler.ts:518](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L518)
+Defined in: [src/api/ApiHandler.ts:518](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L518)
 
 #### Parameters
 
@@ -212,7 +212,7 @@ Defined in: [src/api/ApiHandler.ts:518](https://gitlab.com/united-network-bank-c
 
 > **getWallet**(`publicKeyCard`, `isForced`): `Promise`\<`null` \| `string`\>
 
-Defined in: [src/api/ApiHandler.ts:366](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L366)
+Defined in: [src/api/ApiHandler.ts:366](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L366)
 
 #### Parameters
 
@@ -280,7 +280,7 @@ Defined in: [src/api/ApiHandler.ts:366](https://gitlab.com/united-network-bank-c
 
 > **initialArbitrumManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:246](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L246)
+Defined in: [src/api/ApiHandler.ts:246](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L246)
 
 #### Parameters
 
@@ -298,7 +298,7 @@ Defined in: [src/api/ApiHandler.ts:246](https://gitlab.com/united-network-bank-c
 
 > **initialAvalancheManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:291](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L291)
+Defined in: [src/api/ApiHandler.ts:291](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L291)
 
 #### Parameters
 
@@ -316,7 +316,7 @@ Defined in: [src/api/ApiHandler.ts:291](https://gitlab.com/united-network-bank-c
 
 > **initialBaseManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:261](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L261)
+Defined in: [src/api/ApiHandler.ts:261](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L261)
 
 #### Parameters
 
@@ -334,7 +334,7 @@ Defined in: [src/api/ApiHandler.ts:261](https://gitlab.com/united-network-bank-c
 
 > **initialBitcoinManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:217](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L217)
+Defined in: [src/api/ApiHandler.ts:217](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L217)
 
 #### Parameters
 
@@ -352,7 +352,7 @@ Defined in: [src/api/ApiHandler.ts:217](https://gitlab.com/united-network-bank-c
 
 > **initialBnbManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:172](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L172)
+Defined in: [src/api/ApiHandler.ts:172](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L172)
 
 #### Parameters
 
@@ -370,7 +370,7 @@ Defined in: [src/api/ApiHandler.ts:172](https://gitlab.com/united-network-bank-c
 
 > **initialEvmManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:157](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L157)
+Defined in: [src/api/ApiHandler.ts:157](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L157)
 
 #### Parameters
 
@@ -388,7 +388,7 @@ Defined in: [src/api/ApiHandler.ts:157](https://gitlab.com/united-network-bank-c
 
 > **initialManager**(`isForced`, `rpcProvider`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:321](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L321)
+Defined in: [src/api/ApiHandler.ts:321](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L321)
 
 #### Parameters
 
@@ -410,7 +410,7 @@ Defined in: [src/api/ApiHandler.ts:321](https://gitlab.com/united-network-bank-c
 
 > **initialPolygonManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:276](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L276)
+Defined in: [src/api/ApiHandler.ts:276](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L276)
 
 #### Parameters
 
@@ -428,7 +428,7 @@ Defined in: [src/api/ApiHandler.ts:276](https://gitlab.com/united-network-bank-c
 
 > **initialSolanaManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:231](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L231)
+Defined in: [src/api/ApiHandler.ts:231](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L231)
 
 #### Parameters
 
@@ -446,7 +446,7 @@ Defined in: [src/api/ApiHandler.ts:231](https://gitlab.com/united-network-bank-c
 
 > **initialTonManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:202](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L202)
+Defined in: [src/api/ApiHandler.ts:202](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L202)
 
 #### Parameters
 
@@ -464,7 +464,7 @@ Defined in: [src/api/ApiHandler.ts:202](https://gitlab.com/united-network-bank-c
 
 > **initialTronManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:187](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L187)
+Defined in: [src/api/ApiHandler.ts:187](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L187)
 
 #### Parameters
 
@@ -482,7 +482,7 @@ Defined in: [src/api/ApiHandler.ts:187](https://gitlab.com/united-network-bank-c
 
 > **initialVenomWalletManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:140](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L140)
+Defined in: [src/api/ApiHandler.ts:140](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L140)
 
 #### Parameters
 
@@ -500,7 +500,7 @@ Defined in: [src/api/ApiHandler.ts:140](https://gitlab.com/united-network-bank-c
 
 > **initialXrplManager**(`isForced`): `string` \| [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/ApiHandler.ts:306](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L306)
+Defined in: [src/api/ApiHandler.ts:306](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L306)
 
 #### Parameters
 
@@ -518,7 +518,7 @@ Defined in: [src/api/ApiHandler.ts:306](https://gitlab.com/united-network-bank-c
 
 > **isValidWalletAddress**(`address`): `boolean`
 
-Defined in: [src/api/ApiHandler.ts:349](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L349)
+Defined in: [src/api/ApiHandler.ts:349](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L349)
 
 #### Parameters
 
@@ -536,7 +536,7 @@ Defined in: [src/api/ApiHandler.ts:349](https://gitlab.com/united-network-bank-c
 
 > **setBalances**(): `Promise`\<`void`\>
 
-Defined in: [src/api/ApiHandler.ts:543](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L543)
+Defined in: [src/api/ApiHandler.ts:543](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L543)
 
 #### Returns
 
@@ -548,7 +548,7 @@ Defined in: [src/api/ApiHandler.ts:543](https://gitlab.com/united-network-bank-c
 
 > **setDefaultSelectedToken**(`isForced`): `Promise`\<`void`\>
 
-Defined in: [src/api/ApiHandler.ts:394](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L394)
+Defined in: [src/api/ApiHandler.ts:394](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L394)
 
 #### Parameters
 
@@ -566,7 +566,7 @@ Defined in: [src/api/ApiHandler.ts:394](https://gitlab.com/united-network-bank-c
 
 > **setProviderUSDBalance**(`rpcProvider`): `Promise`\<`boolean` \| `void`\>
 
-Defined in: [src/api/ApiHandler.ts:378](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L378)
+Defined in: [src/api/ApiHandler.ts:378](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L378)
 
 #### Parameters
 
@@ -584,7 +584,7 @@ Defined in: [src/api/ApiHandler.ts:378](https://gitlab.com/united-network-bank-c
 
 > **setTokenBalance**(`id`, `rpcProvider`): `Promise`\<`void`\>
 
-Defined in: [src/api/ApiHandler.ts:440](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L440)
+Defined in: [src/api/ApiHandler.ts:440](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L440)
 
 #### Parameters
 
@@ -606,7 +606,7 @@ Defined in: [src/api/ApiHandler.ts:440](https://gitlab.com/united-network-bank-c
 
 > **setTokensBalances**(`isForced`): `Promise`\<`void`\>
 
-Defined in: [src/api/ApiHandler.ts:530](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L530)
+Defined in: [src/api/ApiHandler.ts:530](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L530)
 
 #### Parameters
 
@@ -624,7 +624,7 @@ Defined in: [src/api/ApiHandler.ts:530](https://gitlab.com/united-network-bank-c
 
 > **setupEruda**(): `Eruda`
 
-Defined in: [src/api/ApiHandler.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ApiHandler.ts#L27)
+Defined in: [src/api/ApiHandler.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ApiHandler.ts#L27)
 
 #### Returns
 

@@ -12,7 +12,7 @@
 
 > **default**(): `object`
 
-Defined in: [src/api/swap/api/bridgersApi.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/api/bridgersApi.ts#L91)
+Defined in: [src/api/swap/api/bridgersApi.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/api/bridgersApi.ts#L91)
 
 #### Returns
 

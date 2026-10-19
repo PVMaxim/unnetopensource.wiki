@@ -12,7 +12,7 @@
 
 > **formatAmount**(`balance`, `precision`): `string`
 
-Defined in: [src/api/swap/utils/formatting.ts:1](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/formatting.ts#L1)
+Defined in: [src/api/swap/utils/formatting.ts:1](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/formatting.ts#L1)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/api/swap/utils/formatting.ts:1](https://gitlab.com/united-netwo
 
 > **formatApproximateAmount**(`amount`): `string`
 
-Defined in: [src/api/swap/utils/formatting.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/formatting.ts#L20)
+Defined in: [src/api/swap/utils/formatting.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/formatting.ts#L20)
 
 #### Parameters
 

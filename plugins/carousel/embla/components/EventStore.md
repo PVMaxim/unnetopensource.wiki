@@ -12,7 +12,7 @@
 
 > **EventStoreType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/EventStore.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventStore.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/EventStore.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventStore.ts#L6)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/EventStore.ts:6](https://gitl
 
 > **add**: (`node`, `type`, `handler`, `options?`) => [`EventStoreType`](#eventstoretype)
 
-Defined in: [src/plugins/carousel/embla/components/EventStore.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventStore.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/EventStore.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventStore.ts#L7)
 
 ###### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/plugins/carousel/embla/components/EventStore.ts:7](https://gitl
 
 > **clear**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/EventStore.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventStore.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/EventStore.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventStore.ts#L13)
 
 ###### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/carousel/embla/components/EventStore.ts:13](https://git
 
 > **EventStore**(): [`EventStoreType`](#eventstoretype)
 
-Defined in: [src/plugins/carousel/embla/components/EventStore.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/EventStore.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/EventStore.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/EventStore.ts#L16)
 
 #### Returns
 

@@ -12,7 +12,7 @@
 
 > **default**: (`date`, `exp`, `locale?`) => `string`
 
-Defined in: [src/plugins/datetime/locale.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/datetime/locale.ts#L12)
+Defined in: [src/plugins/datetime/locale.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/datetime/locale.ts#L12)
 
 Use this API for locale-based formatting.
 

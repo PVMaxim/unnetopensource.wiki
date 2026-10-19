@@ -12,7 +12,7 @@
 
 > **WindowType** = `Window` & *typeof* `globalThis`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L3)
 
 ## Functions
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:3](https://gitlab.co
 
 > **arrayFromNumber**(`n`, `startAt`): `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:60](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L60)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:60](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L60)
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:60](https://gitlab.c
 
 > **arrayIsLastIndex**\<`Type`\>(`array`, `index`): `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L56)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L56)
 
 #### Type Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:56](https://gitlab.c
 
 > **arrayKeys**\<`Type`\>(`array`): `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L44)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L44)
 
 #### Type Parameters
 
@@ -94,7 +94,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:44](https://gitlab.c
 
 > **arrayLast**\<`Type`\>(`array`): `Type`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:48](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L48)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:48](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L48)
 
 #### Type Parameters
 
@@ -118,7 +118,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:48](https://gitlab.c
 
 > **arrayLastIndex**\<`Type`\>(`array`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L52)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L52)
 
 #### Type Parameters
 
@@ -142,7 +142,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:52](https://gitlab.c
 
 > **deltaAbs**(`valueB`, `valueA`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L29)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L29)
 
 #### Parameters
 
@@ -164,7 +164,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:29](https://gitlab.c
 
 > **factorAbs**(`valueB`, `valueA`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L33)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L33)
 
 #### Parameters
 
@@ -186,7 +186,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:33](https://gitlab.c
 
 > **isBoolean**(`subject`): `subject is boolean`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L13)
 
 #### Parameters
 
@@ -204,7 +204,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:13](https://gitlab.c
 
 > **isMouseEvent**(`evt`, `ownerWindow`): `evt is MouseEvent`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L86)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L86)
 
 #### Parameters
 
@@ -226,7 +226,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:86](https://gitlab.c
 
 > **isNumber**(`subject`): `subject is number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L5)
 
 #### Parameters
 
@@ -244,7 +244,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:5](https://gitlab.co
 
 > **isObject**(`subject`): `subject is Record<string, unknown>`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L17)
 
 #### Parameters
 
@@ -262,7 +262,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:17](https://gitlab.c
 
 > **isString**(`subject`): `subject is string`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L9)
 
 #### Parameters
 
@@ -280,7 +280,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:9](https://gitlab.co
 
 > **mathAbs**(`n`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L21)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L21)
 
 #### Parameters
 
@@ -298,7 +298,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:21](https://gitlab.c
 
 > **mathSign**(`n`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L25)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L25)
 
 #### Parameters
 
@@ -316,7 +316,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:25](https://gitlab.c
 
 > **objectKeys**\<`Type`\>(`object`): `string`[]
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:64](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L64)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:64](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L64)
 
 #### Type Parameters
 
@@ -340,7 +340,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:64](https://gitlab.c
 
 > **objectsMergeDeep**(`objectA`, `objectB`): `Record`\<`string`, `unknown`\>
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L68)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L68)
 
 #### Parameters
 
@@ -362,7 +362,7 @@ Defined in: [src/plugins/carousel/embla/components/utils.ts:68](https://gitlab.c
 
 > **roundToTwoDecimals**(`num`): `number`
 
-Defined in: [src/plugins/carousel/embla/components/utils.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/utils.ts#L40)
+Defined in: [src/plugins/carousel/embla/components/utils.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/utils.ts#L40)
 
 #### Parameters
 

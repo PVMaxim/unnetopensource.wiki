@@ -12,7 +12,7 @@
 
 > **ScrollBoundsType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBounds.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBounds.ts#L7)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:7](https://gi
 
 > **constrain**: (`pointerDown`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBounds.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBounds.ts#L9)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:9](https://gi
 
 > **shouldConstrain**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBounds.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBounds.ts#L8)
 
 ###### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:8](https://gi
 
 > **toggleActive**: (`active`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBounds.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBounds.ts#L10)
 
 ###### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:10](https://g
 
 > **ScrollBounds**(`limit`, `location`, `target`, `scrollBody`, `percentOfView`): [`ScrollBoundsType`](#scrollboundstype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBounds.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/ScrollBounds.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBounds.ts#L13)
 
 #### Parameters
 

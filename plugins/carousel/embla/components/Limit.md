@@ -12,7 +12,7 @@
 
 > **LimitType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L3)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:3](https://gitlab.co
 
 > **constrain**: (`n`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L7)
 
 ###### Parameters
 
@@ -36,25 +36,25 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:7](https://gitlab.co
 
 > **length**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L6)
 
 ##### max
 
 > **max**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L5)
 
 ##### min
 
 > **min**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L4)
 
 ##### reachedAny()
 
 > **reachedAny**: (`n`) => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L8)
 
 ###### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:8](https://gitlab.co
 
 > **reachedMax**: (`n`) => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L9)
 
 ###### Parameters
 
@@ -86,7 +86,7 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:9](https://gitlab.co
 
 > **reachedMin**: (`n`) => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L10)
 
 ###### Parameters
 
@@ -102,7 +102,7 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:10](https://gitlab.c
 
 > **removeOffset**: (`n`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L11)
 
 ###### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [src/plugins/carousel/embla/components/Limit.ts:11](https://gitlab.c
 
 > **Limit**(`min`, `max`): [`LimitType`](#limittype)
 
-Defined in: [src/plugins/carousel/embla/components/Limit.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Limit.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/Limit.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Limit.ts#L14)
 
 #### Parameters
 

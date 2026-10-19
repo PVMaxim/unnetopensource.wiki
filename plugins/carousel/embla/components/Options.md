@@ -12,7 +12,7 @@
 
 > **CreateOptionsType**\<`Type`\> = `Type` & `object`
 
-Defined in: [src/plugins/carousel/embla/components/Options.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Options.ts#L15)
+Defined in: [src/plugins/carousel/embla/components/Options.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Options.ts#L15)
 
 #### Type Declaration
 
@@ -40,7 +40,7 @@ Defined in: [src/plugins/carousel/embla/components/Options.ts:15](https://gitlab
 
 > **EmblaOptionsType** = `Partial`\<[`OptionsType`](#optionstype)\>
 
-Defined in: [src/plugins/carousel/embla/components/Options.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Options.ts#L66)
+Defined in: [src/plugins/carousel/embla/components/Options.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Options.ts#L66)
 
 ***
 
@@ -48,7 +48,7 @@ Defined in: [src/plugins/carousel/embla/components/Options.ts:66](https://gitlab
 
 > **LooseOptionsType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Options.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Options.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/Options.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Options.ts#L11)
 
 #### Index Signature
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/carousel/embla/components/Options.ts:11](https://gitlab
 
 > **OptionsType** = [`CreateOptionsType`](#createoptionstype)\<\{ `align`: [`AlignmentOptionType`](Alignment.md#alignmentoptiontype); `axis`: [`AxisOptionType`](Axis.md#axisoptiontype); `container`: `string` \| `HTMLElement` \| `null`; `containScroll`: [`ScrollContainOptionType`](ScrollContain.md#scrollcontainoptiontype); `direction`: [`AxisDirectionOptionType`](Axis.md#axisdirectionoptiontype); `dragFree`: `boolean`; `dragThreshold`: `number`; `duration`: `number`; `inViewThreshold`: [`SlidesInViewOptionsType`](SlidesInView.md#slidesinviewoptionstype); `loop`: `boolean`; `skipSnaps`: `boolean`; `slides`: `string` \| `HTMLElement`[] \| `NodeListOf`\<`HTMLElement`\> \| `null`; `slidesToScroll`: [`SlidesToScrollOptionType`](SlidesToScroll.md#slidestoscrolloptiontype); `startIndex`: `number`; `watchDrag`: [`DragHandlerOptionType`](DragHandler.md#draghandleroptiontype); `watchFocus`: [`FocusHandlerOptionType`](SlideFocus.md#focushandleroptiontype); `watchResize`: [`ResizeHandlerOptionType`](ResizeHandler.md#resizehandleroptiontype); `watchSlides`: [`SlidesHandlerOptionType`](SlidesHandler.md#slideshandleroptiontype); \}\>
 
-Defined in: [src/plugins/carousel/embla/components/Options.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Options.ts#L22)
+Defined in: [src/plugins/carousel/embla/components/Options.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Options.ts#L22)
 
 ## Variables
 
@@ -68,4 +68,4 @@ Defined in: [src/plugins/carousel/embla/components/Options.ts:22](https://gitlab
 
 > `const` **defaultOptions**: [`OptionsType`](#optionstype)
 
-Defined in: [src/plugins/carousel/embla/components/Options.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Options.ts#L43)
+Defined in: [src/plugins/carousel/embla/components/Options.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Options.ts#L43)

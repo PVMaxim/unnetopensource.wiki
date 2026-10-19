@@ -12,7 +12,7 @@
 
 > **TranslateType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Translate.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Translate.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/Translate.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Translate.ts#L4)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Translate.ts:4](https://gitla
 
 > **clear**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Translate.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Translate.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Translate.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Translate.ts#L5)
 
 ###### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/carousel/embla/components/Translate.ts:5](https://gitla
 
 > **to**: (`target`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Translate.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Translate.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/Translate.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Translate.ts#L6)
 
 ###### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/Translate.ts:6](https://gitla
 
 > **toggleActive**: (`active`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Translate.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Translate.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/Translate.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Translate.ts#L7)
 
 ###### Parameters
 
@@ -64,7 +64,7 @@ Defined in: [src/plugins/carousel/embla/components/Translate.ts:7](https://gitla
 
 > **Translate**(`axis`, `container`): [`TranslateType`](#translatetype)
 
-Defined in: [src/plugins/carousel/embla/components/Translate.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Translate.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Translate.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Translate.ts#L10)
 
 #### Parameters
 

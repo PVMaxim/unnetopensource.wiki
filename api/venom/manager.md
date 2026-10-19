@@ -10,7 +10,7 @@
 
 ### VenomWalletManager
 
-Defined in: [src/api/venom/manager.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L18)
+Defined in: [src/api/venom/manager.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L18)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/venom/manager.ts:18](https://gitlab.com/united-network-bank
 
 > **new VenomWalletManager**(`args`): [`VenomWalletManager`](#venomwalletmanager)
 
-Defined in: [src/api/venom/manager.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L30)
+Defined in: [src/api/venom/manager.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L30)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/venom/manager.ts:30](https://gitlab.com/united-network-bank
 
 > `protected` `readonly` `optional` **\_lazyTokenManifest**: [`LazyValue`](../utils.md#lazyvalue)\<`ParsedTokenManifest`\>
 
-Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L20)
+Defined in: [src/api/manager-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L20)
 
 ###### Inherited from
 
@@ -92,7 +92,7 @@ Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L19)
+Defined in: [src/api/manager-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L19)
 
 ###### Inherited from
 
@@ -102,7 +102,7 @@ Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_tokens**: `Map`\<`string`, [`Token`](../common.md#token)\>
 
-Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L18)
+Defined in: [src/api/manager-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L18)
 
 ###### Inherited from
 
@@ -112,7 +112,7 @@ Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-
 
 > `readonly` **nativeCoin**: [`Token`](../common.md#token)
 
-Defined in: [src/api/venom/manager.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L21)
+Defined in: [src/api/venom/manager.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L21)
 
 ###### Implementation of
 
@@ -122,7 +122,7 @@ Defined in: [src/api/venom/manager.ts:21](https://gitlab.com/united-network-bank
 
 > `readonly` **type**: `"venom"` = `"venom"`
 
-Defined in: [src/api/venom/manager.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L20)
+Defined in: [src/api/venom/manager.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L20)
 
 ###### Implementation of
 
@@ -134,7 +134,7 @@ Defined in: [src/api/venom/manager.ts:20](https://gitlab.com/united-network-bank
 
 > `protected` **\_checkTokenOnChain**(`address`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/venom/manager.ts:135](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L135)
+Defined in: [src/api/venom/manager.ts:135](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L135)
 
 ###### Parameters
 
@@ -154,7 +154,7 @@ Defined in: [src/api/venom/manager.ts:135](https://gitlab.com/united-network-ban
 
 > `protected` **\_createToken**(`metadata`): [`Token`](../common.md#token)
 
-Defined in: [src/api/venom/manager.ts:104](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L104)
+Defined in: [src/api/venom/manager.ts:104](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L104)
 
 ###### Parameters
 
@@ -174,7 +174,7 @@ Defined in: [src/api/venom/manager.ts:104](https://gitlab.com/united-network-ban
 
 > `protected` **\_createVault**(`args`): [`WVenomVault`](tokens/WVenomVault.md#wvenomvault)
 
-Defined in: [src/api/venom/manager.ts:121](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L121)
+Defined in: [src/api/venom/manager.ts:121](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L121)
 
 ###### Parameters
 
@@ -192,7 +192,7 @@ Defined in: [src/api/venom/manager.ts:121](https://gitlab.com/united-network-ban
 
 > `protected` **\_getLazyTicker**(`metadata`): [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L143)
+Defined in: [src/api/manager-base.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L143)
 
 ###### Parameters
 
@@ -212,7 +212,7 @@ Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank
 
 > `protected` **\_normalizeAddress**(`address`): `string`
 
-Defined in: [src/api/venom/manager.ts:100](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L100)
+Defined in: [src/api/venom/manager.ts:100](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L100)
 
 ###### Parameters
 
@@ -232,7 +232,7 @@ Defined in: [src/api/venom/manager.ts:100](https://gitlab.com/united-network-ban
 
 > **addToken**(`token`): `void`
 
-Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L41)
+Defined in: [src/api/manager-base.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L41)
 
 ###### Parameters
 
@@ -256,7 +256,7 @@ Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-
 
 > **addTokenByMetadata**(`metadata`): `void`
 
-Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L49)
+Defined in: [src/api/manager-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L49)
 
 ###### Parameters
 
@@ -280,7 +280,7 @@ Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-
 
 > **createToken**(`address`): [`Token`](../common.md#token)
 
-Defined in: [src/api/venom/manager.ts:117](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L117)
+Defined in: [src/api/venom/manager.ts:117](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L117)
 
 ###### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [src/api/venom/manager.ts:117](https://gitlab.com/united-network-ban
 
 > **createVault**(`address`): [`WVenomVault`](tokens/WVenomVault.md#wvenomvault)
 
-Defined in: [src/api/venom/manager.ts:131](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L131)
+Defined in: [src/api/venom/manager.ts:131](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L131)
 
 ###### Parameters
 
@@ -312,7 +312,7 @@ Defined in: [src/api/venom/manager.ts:131](https://gitlab.com/united-network-ban
 
 > **findTokens**(`text`): `Promise`\<[`Token`](../common.md#token)[]\>
 
-Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L67)
+Defined in: [src/api/manager-base.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L67)
 
 ###### Parameters
 
@@ -336,7 +336,7 @@ Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-
 
 > **getToken**(`id`): `undefined` \| [`Token`](../common.md#token)
 
-Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L59)
+Defined in: [src/api/manager-base.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L59)
 
 ###### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-
 
 > **getTokens**(): [`Token`](../common.md#token)[]
 
-Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L63)
+Defined in: [src/api/manager-base.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L63)
 
 ###### Returns
 
@@ -378,7 +378,7 @@ Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-
 
 > **getTransactionStatus**(`txHash`): `Promise`\<`number`\>
 
-Defined in: [src/api/venom/manager.ts:161](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L161)
+Defined in: [src/api/venom/manager.ts:161](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L161)
 
 ###### Parameters
 
@@ -394,7 +394,7 @@ Defined in: [src/api/venom/manager.ts:161](https://gitlab.com/united-network-ban
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/venom/manager.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L91)
+Defined in: [src/api/venom/manager.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L91)
 
 ###### Parameters
 
@@ -414,7 +414,7 @@ Defined in: [src/api/venom/manager.ts:91](https://gitlab.com/united-network-bank
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/venom/manager.ts:96](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/manager.ts#L96)
+Defined in: [src/api/venom/manager.ts:96](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/manager.ts#L96)
 
 ###### Parameters
 

@@ -10,7 +10,7 @@
 
 ### SolanaNativeCoin
 
-Defined in: [src/api/solana/native-coin.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L12)
+Defined in: [src/api/solana/native-coin.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L12)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/solana/native-coin.ts:12](https://gitlab.com/united-network
 
 > **new SolanaNativeCoin**(`args`): [`SolanaNativeCoin`](#solananativecoin)
 
-Defined in: [src/api/solana/native-coin.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L16)
+Defined in: [src/api/solana/native-coin.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L16)
 
 ###### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [src/api/solana/native-coin.ts:16](https://gitlab.com/united-network
 
 > `protected` `readonly` **\_decimals**: `number`
 
-Defined in: [src/api/token-base.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L24)
+Defined in: [src/api/token-base.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L24)
 
 ###### Inherited from
 
@@ -76,7 +76,7 @@ Defined in: [src/api/token-base.ts:24](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_icon**: `string`
 
-Defined in: [src/api/token-base.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L27)
+Defined in: [src/api/token-base.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L27)
 
 ###### Inherited from
 
@@ -86,7 +86,7 @@ Defined in: [src/api/token-base.ts:27](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_name**: `string`
 
-Defined in: [src/api/token-base.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L22)
+Defined in: [src/api/token-base.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L22)
 
 ###### Inherited from
 
@@ -96,7 +96,7 @@ Defined in: [src/api/token-base.ts:22](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/token-base.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L25)
+Defined in: [src/api/token-base.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L25)
 
 ###### Inherited from
 
@@ -106,7 +106,7 @@ Defined in: [src/api/token-base.ts:25](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_symbol**: `string`
 
-Defined in: [src/api/token-base.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L23)
+Defined in: [src/api/token-base.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L23)
 
 ###### Inherited from
 
@@ -116,7 +116,7 @@ Defined in: [src/api/token-base.ts:23](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_ticker**: `string`
 
-Defined in: [src/api/token-base.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L26)
+Defined in: [src/api/token-base.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L26)
 
 ###### Inherited from
 
@@ -126,7 +126,7 @@ Defined in: [src/api/token-base.ts:26](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **id**: `"_"` = `"_"`
 
-Defined in: [src/api/token-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L18)
+Defined in: [src/api/token-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L18)
 
 ###### Implementation of
 
@@ -140,7 +140,7 @@ Defined in: [src/api/token-base.ts:18](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isMandatory**: `true` = `true`
 
-Defined in: [src/api/token-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L20)
+Defined in: [src/api/token-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L20)
 
 ###### Implementation of
 
@@ -154,7 +154,7 @@ Defined in: [src/api/token-base.ts:20](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isNative**: `true` = `true`
 
-Defined in: [src/api/token-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L19)
+Defined in: [src/api/token-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L19)
 
 ###### Implementation of
 
@@ -170,7 +170,7 @@ Defined in: [src/api/token-base.ts:19](https://gitlab.com/united-network-bank-ca
 
 > **getAddress**(): `string`
 
-Defined in: [src/api/solana/native-coin.ts:114](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L114)
+Defined in: [src/api/solana/native-coin.ts:114](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L114)
 
 ###### Returns
 
@@ -184,7 +184,7 @@ Defined in: [src/api/solana/native-coin.ts:114](https://gitlab.com/united-networ
 
 > **getAvailableBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:69](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L69)
+Defined in: [src/api/token-base.ts:69](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L69)
 
 ###### Parameters
 
@@ -208,7 +208,7 @@ Defined in: [src/api/token-base.ts:69](https://gitlab.com/united-network-bank-ca
 
 > **getBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/solana/native-coin.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L31)
+Defined in: [src/api/solana/native-coin.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L31)
 
 ###### Parameters
 
@@ -232,7 +232,7 @@ Defined in: [src/api/solana/native-coin.ts:31](https://gitlab.com/united-network
 
 > **getDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:53](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L53)
+Defined in: [src/api/token-base.ts:53](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L53)
 
 ###### Returns
 
@@ -250,7 +250,7 @@ Defined in: [src/api/token-base.ts:53](https://gitlab.com/united-network-bank-ca
 
 > **getIconUrl**(): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L65)
+Defined in: [src/api/token-base.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L65)
 
 ###### Returns
 
@@ -268,7 +268,7 @@ Defined in: [src/api/token-base.ts:65](https://gitlab.com/united-network-bank-ca
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:45](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L45)
+Defined in: [src/api/token-base.ts:45](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L45)
 
 ###### Returns
 
@@ -286,7 +286,7 @@ Defined in: [src/api/token-base.ts:45](https://gitlab.com/united-network-bank-ca
 
 > **getPrice**(): `Promise`\<`undefined` \| [`TokenPriceInfo`](../common.md#tokenpriceinfo)\>
 
-Defined in: [src/api/token-base.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L57)
+Defined in: [src/api/token-base.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L57)
 
 ###### Returns
 
@@ -304,7 +304,7 @@ Defined in: [src/api/token-base.ts:57](https://gitlab.com/united-network-bank-ca
 
 > **getSymbol**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L49)
+Defined in: [src/api/token-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L49)
 
 ###### Returns
 
@@ -322,7 +322,7 @@ Defined in: [src/api/token-base.ts:49](https://gitlab.com/united-network-bank-ca
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/solana/native-coin.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L43)
+Defined in: [src/api/solana/native-coin.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L43)
 
 ###### Parameters
 
@@ -352,7 +352,7 @@ Defined in: [src/api/solana/native-coin.ts:43](https://gitlab.com/united-network
 
 > **swap**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/solana/native-coin.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L87)
+Defined in: [src/api/solana/native-coin.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L87)
 
 ###### Parameters
 
@@ -386,7 +386,7 @@ Defined in: [src/api/solana/native-coin.ts:87](https://gitlab.com/united-network
 
 > **transfer**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/solana/native-coin.ts:61](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/native-coin.ts#L61)
+Defined in: [src/api/solana/native-coin.ts:61](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/native-coin.ts#L61)
 
 ###### Parameters
 

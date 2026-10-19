@@ -10,7 +10,7 @@
 
 ### WVenomVault
 
-Defined in: [src/api/venom/tokens/WVenomVault.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tokens/WVenomVault.ts#L143)
+Defined in: [src/api/venom/tokens/WVenomVault.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tokens/WVenomVault.ts#L143)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/venom/tokens/WVenomVault.ts:143](https://gitlab.com/united-
 
 > **new WVenomVault**(`args`): [`WVenomVault`](#wvenomvault)
 
-Defined in: [src/api/venom/tokens/WVenomVault.ts:150](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tokens/WVenomVault.ts#L150)
+Defined in: [src/api/venom/tokens/WVenomVault.ts:150](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tokens/WVenomVault.ts#L150)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/api/venom/tokens/WVenomVault.ts:150](https://gitlab.com/united-
 
 > **acceptNative**(`args`): `Promise`\<[`Request`](../../common.md#request)\>
 
-Defined in: [src/api/venom/tokens/WVenomVault.ts:162](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tokens/WVenomVault.ts#L162)
+Defined in: [src/api/venom/tokens/WVenomVault.ts:162](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tokens/WVenomVault.ts#L162)
 
 ###### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [src/api/venom/tokens/WVenomVault.ts:162](https://gitlab.com/united-
 
 > **swap**(`args`): `Promise`\<[`Request`](../../common.md#request)\>
 
-Defined in: [src/api/venom/tokens/WVenomVault.ts:269](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tokens/WVenomVault.ts#L269)
+Defined in: [src/api/venom/tokens/WVenomVault.ts:269](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tokens/WVenomVault.ts#L269)
 
 ###### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [src/api/venom/tokens/WVenomVault.ts:269](https://gitlab.com/united-
 
 > **transfer**(`args`): `Promise`\<[`Request`](../../common.md#request)\>
 
-Defined in: [src/api/venom/tokens/WVenomVault.ts:217](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tokens/WVenomVault.ts#L217)
+Defined in: [src/api/venom/tokens/WVenomVault.ts:217](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tokens/WVenomVault.ts#L217)
 
 ###### Parameters
 

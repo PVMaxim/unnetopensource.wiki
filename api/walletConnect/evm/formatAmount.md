@@ -12,7 +12,7 @@
 
 > **formatAmount**(`locale`, `amountStr`): `string`
 
-Defined in: [src/api/walletConnect/evm/formatAmount.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/formatAmount.ts#L66)
+Defined in: [src/api/walletConnect/evm/formatAmount.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/formatAmount.ts#L66)
 
 Formats the a token amount with variable precision and significant
 digits.

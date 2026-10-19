@@ -12,7 +12,7 @@
 
 > **copyToClipboard**(`str`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/sub-utils.ts:241](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L241)
+Defined in: [src/api/sub-utils.ts:241](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L241)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/api/sub-utils.ts:241](https://gitlab.com/united-network-bank-ca
 
 > **deniteAndroid201**(): `boolean`
 
-Defined in: [src/api/sub-utils.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L24)
+Defined in: [src/api/sub-utils.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L24)
 
 Detects if card version 201 and run on Android.
 
@@ -46,7 +46,7 @@ True if running in not on Android device adn card version not 201.
 
 > **getDecodedVersion**(`data`): `null` \| `string`
 
-Defined in: [src/api/sub-utils.ts:181](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L181)
+Defined in: [src/api/sub-utils.ts:181](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L181)
 
 Converts a hexadecimal string into a dot-separated version string.
 
@@ -70,7 +70,7 @@ Hexadecimal version data.
 
 > **getDefaultCardListner**(): `void`
 
-Defined in: [src/api/sub-utils.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L32)
+Defined in: [src/api/sub-utils.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L32)
 
 Sets default card reader priority based on device type or WebView environment.
 
@@ -84,7 +84,7 @@ Sets default card reader priority based on device type or WebView environment.
 
 > **getErrorMessage**(`err`, `moduleName`): `object`
 
-Defined in: [src/api/sub-utils.ts:191](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L191)
+Defined in: [src/api/sub-utils.ts:191](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L191)
 
 Extracts and formats an error message from the given error object.
 
@@ -120,7 +120,7 @@ The error object.
 
 > **getPriceMultiplie**(`one`, `two`): `BigNumber`
 
-Defined in: [src/api/sub-utils.ts:103](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L103)
+Defined in: [src/api/sub-utils.ts:103](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L103)
 
 Multiplies two numbers and returns the result.
 
@@ -150,7 +150,7 @@ The second factor.
 
 > **getPricePercent**(`sum`, `percent`): `BigNumber`
 
-Defined in: [src/api/sub-utils.ts:92](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L92)
+Defined in: [src/api/sub-utils.ts:92](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L92)
 
 Calculates the new sum after applying a percentage to it.
 Adds or subtracts the percentage based on its sign.
@@ -181,7 +181,7 @@ The percentage to apply.
 
 > **getTokenIcon**(`providerName`): `null`
 
-Defined in: [src/api/sub-utils.ts:64](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L64)
+Defined in: [src/api/sub-utils.ts:64](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L64)
 
 #### Parameters
 
@@ -199,7 +199,7 @@ Defined in: [src/api/sub-utils.ts:64](https://gitlab.com/united-network-bank-car
 
 > **isTheSamePublicKey**(`key`): `boolean`
 
-Defined in: [src/api/sub-utils.ts:149](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L149)
+Defined in: [src/api/sub-utils.ts:149](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L149)
 
 Checks if the provided public key matches the stored one.
 Clears data and unregisters token store if not matching.
@@ -224,7 +224,7 @@ The public key to compare.
 
 > **isTheSamePublicKeyGuard**(`key`): `boolean` \| `void`
 
-Defined in: [src/api/sub-utils.ts:165](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L165)
+Defined in: [src/api/sub-utils.ts:165](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L165)
 
 Similar to isTheSamePublicKey but redirects to authorization on mismatch.
 
@@ -248,7 +248,7 @@ The public key to compare.
 
 > **isWebViewApp**(): `boolean`
 
-Defined in: [src/api/sub-utils.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L16)
+Defined in: [src/api/sub-utils.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L16)
 
 Detects if the app is running inside a Flutter WebView.
 
@@ -264,7 +264,7 @@ True if running in a WebView, false otherwise.
 
 > **roundNumber**(`str`, `val`): `string` \| `BigNumber`
 
-Defined in: [src/api/sub-utils.ts:115](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L115)
+Defined in: [src/api/sub-utils.ts:115](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L115)
 
 Rounds a number to a fixed number of decimal places using ROUND_UP mode.
 
@@ -294,7 +294,7 @@ The number of decimal places.
 
 > **roundNumberIntMin**(`str`): `string` \| `BigNumber`
 
-Defined in: [src/api/sub-utils.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L126)
+Defined in: [src/api/sub-utils.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L126)
 
 Rounds a integer number t using ROUND_DOWN mode.
 
@@ -318,7 +318,7 @@ The number to round.
 
 > **wait**(`interval`): `Promise`\<`void`\>
 
-Defined in: [src/api/sub-utils.ts:137](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/sub-utils.ts#L137)
+Defined in: [src/api/sub-utils.ts:137](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/sub-utils.ts#L137)
 
 Delays execution for the given time interval.
 

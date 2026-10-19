@@ -7,12 +7,12 @@ The project supports two primary ways to authorize a user:
 2.  **URL-based Authorization**: Accessing the application via a unique URL stored on the card's NFC tag (NDEF).
 
 ### URL Structure
-`https://united.network/<HEX_DATA>`
+`https://<YOUR_APP_DOMAIN>/<HEX_DATA>`
 
 The `<HEX_DATA>` is a **134-symbol** hash representing the serialized public keys.
 
 Example:
-`https://united.network/02f1f2f3f4f5f6f7f8f91011121314151617181920212223242526272829303132e1e2e3e4e5e6e7e8e91011121314151617181920212223242526272829303132`
+`https://<YOUR_APP_DOMAIN>/02f1f2f3f4f5f6f7f8f91011121314151617181920212223242526272829303132e1e2e3e4e5e6e7e8e91011121314151617181920212223242526272829303132`
 
 ### Hex Data Decoding
 The `<HEX_DATA>` is a serialized list of public keys. The format is:

@@ -12,7 +12,7 @@
 
 > **PluginsHandlerType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/PluginsHandler.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/PluginsHandler.ts#L5)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:5](https://
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/PluginsHandler.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/PluginsHandler.ts#L10)
 
 ###### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:10](https:/
 
 > **init**: (`emblaApi`, `plugins`) => [`EmblaPluginsType`](Plugins.md#emblapluginstype)
 
-Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/PluginsHandler.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/PluginsHandler.ts#L6)
 
 ###### Parameters
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:6](https://
 
 > **PluginsHandler**(`optionsHandler`): [`PluginsHandlerType`](#pluginshandlertype)
 
-Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/PluginsHandler.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/PluginsHandler.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/PluginsHandler.ts#L13)
 
 #### Parameters
 

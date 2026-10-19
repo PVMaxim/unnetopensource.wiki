@@ -12,7 +12,7 @@
 
 > **MaybeComputedElementRef**\<`T`\> = `MaybeRefOrGetter`\<`T`\>
 
-Defined in: [src/plugins/utils/unrefElement.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L6)
+Defined in: [src/plugins/utils/unrefElement.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L6)
 
 #### Type Parameters
 
@@ -26,7 +26,7 @@ Defined in: [src/plugins/utils/unrefElement.ts:6](https://gitlab.com/united-netw
 
 > **MaybeElement** = `HTMLElement` \| `SVGElement` \| [`VueInstance`](#vueinstance) \| `undefined` \| `null`
 
-Defined in: [src/plugins/utils/unrefElement.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L7)
+Defined in: [src/plugins/utils/unrefElement.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L7)
 
 ***
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/utils/unrefElement.ts:7](https://gitlab.com/united-netw
 
 > **MaybeElementRef**\<`T`\> = `MaybeRef`\<`T`\>
 
-Defined in: [src/plugins/utils/unrefElement.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L5)
+Defined in: [src/plugins/utils/unrefElement.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L5)
 
 #### Type Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/plugins/utils/unrefElement.ts:5](https://gitlab.com/united-netw
 
 > **UnRefElementReturn**\<`T`\> = `T` *extends* [`VueInstance`](#vueinstance) ? `Exclude`\<[`MaybeElement`](#maybeelement), [`VueInstance`](#vueinstance)\> : `T` \| `undefined`
 
-Defined in: [src/plugins/utils/unrefElement.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L9)
+Defined in: [src/plugins/utils/unrefElement.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L9)
 
 #### Type Parameters
 
@@ -62,7 +62,7 @@ Defined in: [src/plugins/utils/unrefElement.ts:9](https://gitlab.com/united-netw
 
 > **VueInstance** = `ComponentPublicInstance`
 
-Defined in: [src/plugins/utils/unrefElement.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L4)
+Defined in: [src/plugins/utils/unrefElement.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L4)
 
 ## Functions
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/utils/unrefElement.ts:4](https://gitlab.com/united-netw
 
 > **unrefElement**\<`T`\>(`elRef`): [`UnRefElementReturn`](#unrefelementreturn)\<`T`\>
 
-Defined in: [src/plugins/utils/unrefElement.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/unrefElement.ts#L16)
+Defined in: [src/plugins/utils/unrefElement.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/unrefElement.ts#L16)
 
 Get the dom element of a ref of element or Vue component instance
 

@@ -10,7 +10,7 @@
 
 ### Jetton
 
-Defined in: [src/api/ton/jetton.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L75)
+Defined in: [src/api/ton/jetton.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L75)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/ton/jetton.ts:75](https://gitlab.com/united-network-bank-ca
 
 > **new Jetton**(`args`): [`Jetton`](#jetton)
 
-Defined in: [src/api/ton/jetton.ts:83](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L83)
+Defined in: [src/api/ton/jetton.ts:83](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L83)
 
 ###### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/api/ton/jetton.ts:83](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_decimalsOverride**: `number`
 
-Defined in: [src/api/token-base.ts:89](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L89)
+Defined in: [src/api/token-base.ts:89](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L89)
 
 ###### Inherited from
 
@@ -88,7 +88,7 @@ Defined in: [src/api/token-base.ts:89](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_iconOverride**: `string`
 
-Defined in: [src/api/token-base.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L90)
+Defined in: [src/api/token-base.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L90)
 
 ###### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [src/api/token-base.ts:90](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_lazyMetadata**: [`LazyValue`](../utils.md#lazyvalue)\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/token-base.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L86)
+Defined in: [src/api/token-base.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L86)
 
 ###### Inherited from
 
@@ -108,7 +108,7 @@ Defined in: [src/api/token-base.ts:86](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_lazyTicker**: [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:85](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L85)
+Defined in: [src/api/token-base.ts:85](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L85)
 
 ###### Inherited from
 
@@ -118,7 +118,7 @@ Defined in: [src/api/token-base.ts:85](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_nameOverride**: `string`
 
-Defined in: [src/api/token-base.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L87)
+Defined in: [src/api/token-base.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L87)
 
 ###### Inherited from
 
@@ -128,7 +128,7 @@ Defined in: [src/api/token-base.ts:87](https://gitlab.com/united-network-bank-ca
 
 > `protected` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/token-base.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L84)
+Defined in: [src/api/token-base.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L84)
 
 ###### Inherited from
 
@@ -138,7 +138,7 @@ Defined in: [src/api/token-base.ts:84](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_symbolOverride**: `string`
 
-Defined in: [src/api/token-base.ts:88](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L88)
+Defined in: [src/api/token-base.ts:88](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L88)
 
 ###### Inherited from
 
@@ -148,7 +148,7 @@ Defined in: [src/api/token-base.ts:88](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **id**: `string`
 
-Defined in: [src/api/token-base.ts:80](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L80)
+Defined in: [src/api/token-base.ts:80](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L80)
 
 ###### Implementation of
 
@@ -162,7 +162,7 @@ Defined in: [src/api/token-base.ts:80](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isMandatory**: `boolean`
 
-Defined in: [src/api/token-base.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L82)
+Defined in: [src/api/token-base.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L82)
 
 ###### Implementation of
 
@@ -176,7 +176,7 @@ Defined in: [src/api/token-base.ts:82](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isNative**: `false` = `false`
 
-Defined in: [src/api/token-base.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L81)
+Defined in: [src/api/token-base.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L81)
 
 ###### Implementation of
 
@@ -192,7 +192,7 @@ Defined in: [src/api/token-base.ts:81](https://gitlab.com/united-network-bank-ca
 
 > `protected` **\_doGetMetadata**(): `Promise`\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/ton/jetton.ts:236](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L236)
+Defined in: [src/api/ton/jetton.ts:236](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L236)
 
 ###### Returns
 
@@ -206,7 +206,7 @@ Defined in: [src/api/ton/jetton.ts:236](https://gitlab.com/united-network-bank-c
 
 > `protected` **\_getMetadata**(): `Promise`\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/token-base.ts:184](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L184)
+Defined in: [src/api/token-base.ts:184](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L184)
 
 ###### Returns
 
@@ -220,7 +220,7 @@ Defined in: [src/api/token-base.ts:184](https://gitlab.com/united-network-bank-c
 
 > **getAddress**(): `string`
 
-Defined in: [src/api/ton/jetton.ts:319](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L319)
+Defined in: [src/api/ton/jetton.ts:319](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L319)
 
 ###### Returns
 
@@ -234,7 +234,7 @@ Defined in: [src/api/ton/jetton.ts:319](https://gitlab.com/united-network-bank-c
 
 > **getAndVerifyDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:168](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L168)
+Defined in: [src/api/token-base.ts:168](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L168)
 
 ###### Returns
 
@@ -248,7 +248,7 @@ Defined in: [src/api/token-base.ts:168](https://gitlab.com/united-network-bank-c
 
 > **getAvailableBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:160](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L160)
+Defined in: [src/api/token-base.ts:160](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L160)
 
 ###### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [src/api/token-base.ts:160](https://gitlab.com/united-network-bank-c
 
 > **getBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/ton/jetton.ts:121](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L121)
+Defined in: [src/api/ton/jetton.ts:121](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L121)
 
 ###### Parameters
 
@@ -296,7 +296,7 @@ Defined in: [src/api/ton/jetton.ts:121](https://gitlab.com/united-network-bank-c
 
 > **getDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:129](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L129)
+Defined in: [src/api/token-base.ts:129](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L129)
 
 ###### Returns
 
@@ -314,7 +314,7 @@ Defined in: [src/api/token-base.ts:129](https://gitlab.com/united-network-bank-c
 
 > **getIconUrl**(): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:147](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L147)
+Defined in: [src/api/token-base.ts:147](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L147)
 
 ###### Returns
 
@@ -332,7 +332,7 @@ Defined in: [src/api/token-base.ts:147](https://gitlab.com/united-network-bank-c
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:113](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L113)
+Defined in: [src/api/token-base.ts:113](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L113)
 
 ###### Returns
 
@@ -350,7 +350,7 @@ Defined in: [src/api/token-base.ts:113](https://gitlab.com/united-network-bank-c
 
 > **getPrice**(): `Promise`\<`undefined` \| [`TokenPriceInfo`](../common.md#tokenpriceinfo)\>
 
-Defined in: [src/api/token-base.ts:137](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L137)
+Defined in: [src/api/token-base.ts:137](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L137)
 
 ###### Returns
 
@@ -368,7 +368,7 @@ Defined in: [src/api/token-base.ts:137](https://gitlab.com/united-network-bank-c
 
 > **getSymbol**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:121](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L121)
+Defined in: [src/api/token-base.ts:121](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L121)
 
 ###### Returns
 
@@ -386,7 +386,7 @@ Defined in: [src/api/token-base.ts:121](https://gitlab.com/united-network-bank-c
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/ton/jetton.ts:141](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L141)
+Defined in: [src/api/ton/jetton.ts:141](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L141)
 
 ###### Parameters
 
@@ -416,7 +416,7 @@ Defined in: [src/api/ton/jetton.ts:141](https://gitlab.com/united-network-bank-c
 
 > **setPriceProvider**(`priceProvider`): `void`
 
-Defined in: [src/api/token-base.ts:164](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L164)
+Defined in: [src/api/token-base.ts:164](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L164)
 
 ###### Parameters
 
@@ -436,7 +436,7 @@ Defined in: [src/api/token-base.ts:164](https://gitlab.com/united-network-bank-c
 
 > **swap**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/ton/jetton.ts:286](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L286)
+Defined in: [src/api/ton/jetton.ts:286](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L286)
 
 ###### Parameters
 
@@ -470,7 +470,7 @@ Defined in: [src/api/ton/jetton.ts:286](https://gitlab.com/united-network-bank-c
 
 > **transfer**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/ton/jetton.ts:184](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L184)
+Defined in: [src/api/ton/jetton.ts:184](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L184)
 
 ###### Parameters
 
@@ -500,7 +500,7 @@ Defined in: [src/api/ton/jetton.ts:184](https://gitlab.com/united-network-bank-c
 
 > `static` **checkTokenOnChain**(`args`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/ton/jetton.ts:103](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/ton/jetton.ts#L103)
+Defined in: [src/api/ton/jetton.ts:103](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/ton/jetton.ts#L103)
 
 ###### Parameters
 

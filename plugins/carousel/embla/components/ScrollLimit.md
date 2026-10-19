@@ -12,7 +12,7 @@
 
 > **ScrollLimitType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLimit.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLimit.ts#L4)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:4](https://git
 
 > **limit**: [`LimitType`](Limit.md#limittype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLimit.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLimit.ts#L5)
 
 ## Functions
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:5](https://git
 
 > **ScrollLimit**(`contentSize`, `scrollSnaps`, `loop`): [`ScrollLimitType`](#scrolllimittype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLimit.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollLimit.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLimit.ts#L8)
 
 #### Parameters
 

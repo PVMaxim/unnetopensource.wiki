@@ -12,7 +12,7 @@
 
 > **ScrollSnapsType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollSnaps.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollSnaps.ts#L7)
 
 #### Properties
 
@@ -20,13 +20,13 @@ Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:7](https://git
 
 > **snaps**: `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollSnaps.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollSnaps.ts#L8)
 
 ##### snapsAligned
 
 > **snapsAligned**: `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollSnaps.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollSnaps.ts#L9)
 
 ## Functions
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:9](https://git
 
 > **ScrollSnaps**(`axis`, `alignment`, `containerRect`, `slideRects`, `slidesToScroll`): [`ScrollSnapsType`](#scrollsnapstype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollSnaps.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/ScrollSnaps.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollSnaps.ts#L12)
 
 #### Parameters
 

@@ -10,7 +10,7 @@
 
 ### EvmAmount
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L7)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L7)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:7](https://gitlab.com/united
 
 > **new EvmAmount**(`units`, `decimals`): [`EvmAmount`](#evmamount)
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L10)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L10)
 
 ###### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:10](https://gitlab.com/unite
 
 > **asDecimal**(): `string`
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L44)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L44)
 
 ###### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:44](https://gitlab.com/unite
 
 > **asDecimalUnits**(): `string`
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L40)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L40)
 
 ###### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:40](https://gitlab.com/unite
 
 > **getDecimals**(): `number`
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:48](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L48)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:48](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L48)
 
 ###### Returns
 
@@ -70,7 +70,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:48](https://gitlab.com/unite
 
 > **isZero**(): `boolean`
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L36)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L36)
 
 ###### Returns
 
@@ -80,7 +80,7 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:36](https://gitlab.com/unite
 
 > `static` **forTokenActorRef**(`units`, `tokenActorRef`): [`EvmAmountRef`](#evmamountref)
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L17)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L17)
 
 ###### Parameters
 
@@ -102,4 +102,4 @@ Defined in: [src/api/walletConnect/evm/evmAmount.ts:17](https://gitlab.com/unite
 
 > **EvmAmountRef** = `Ref`\<[`EvmAmount`](#evmamount) \| `undefined`\>
 
-Defined in: [src/api/walletConnect/evm/evmAmount.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmAmount.ts#L5)
+Defined in: [src/api/walletConnect/evm/evmAmount.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmAmount.ts#L5)

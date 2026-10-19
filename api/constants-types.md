@@ -10,7 +10,7 @@
 
 ### CustomTokenBase
 
-Defined in: [src/api/constants-types.ts:105](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L105)
+Defined in: [src/api/constants-types.ts:105](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L105)
 
 #### Indexable
 
@@ -20,7 +20,7 @@ Defined in: [src/api/constants-types.ts:105](https://gitlab.com/united-network-b
 
 ### PublicKeyCardType
 
-Defined in: [src/api/constants-types.ts:85](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L85)
+Defined in: [src/api/constants-types.ts:85](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L85)
 
 #### Properties
 
@@ -28,19 +28,19 @@ Defined in: [src/api/constants-types.ts:85](https://gitlab.com/united-network-ba
 
 > `optional` **ed25519**: `string`
 
-Defined in: [src/api/constants-types.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L87)
+Defined in: [src/api/constants-types.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L87)
 
 ##### secp256k1?
 
 > `optional` **secp256k1**: `string`
 
-Defined in: [src/api/constants-types.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L86)
+Defined in: [src/api/constants-types.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L86)
 
 ***
 
 ### rpcListType
 
-Defined in: [src/api/constants-types.ts:78](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L78)
+Defined in: [src/api/constants-types.ts:78](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L78)
 
 #### Properties
 
@@ -48,31 +48,31 @@ Defined in: [src/api/constants-types.ts:78](https://gitlab.com/united-network-ba
 
 > **name**: `string`
 
-Defined in: [src/api/constants-types.ts:79](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L79)
+Defined in: [src/api/constants-types.ts:79](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L79)
 
 ##### serialnumber
 
 > **serialnumber**: `number`
 
-Defined in: [src/api/constants-types.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L82)
+Defined in: [src/api/constants-types.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L82)
 
 ##### swapChain
 
 > **swapChain**: `string`
 
-Defined in: [src/api/constants-types.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L81)
+Defined in: [src/api/constants-types.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L81)
 
 ##### type
 
 > **type**: `string`
 
-Defined in: [src/api/constants-types.ts:80](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L80)
+Defined in: [src/api/constants-types.ts:80](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L80)
 
 ***
 
 ### SelectedTokenList
 
-Defined in: [src/api/constants-types.ts:101](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L101)
+Defined in: [src/api/constants-types.ts:101](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L101)
 
 #### Indexable
 
@@ -82,7 +82,7 @@ Defined in: [src/api/constants-types.ts:101](https://gitlab.com/united-network-b
 
 ### TokenType
 
-Defined in: [src/api/constants-types.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L90)
+Defined in: [src/api/constants-types.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L90)
 
 #### Properties
 
@@ -90,49 +90,49 @@ Defined in: [src/api/constants-types.ts:90](https://gitlab.com/united-network-ba
 
 > **additionalData**: `null` \| `object`
 
-Defined in: [src/api/constants-types.ts:98](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L98)
+Defined in: [src/api/constants-types.ts:98](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L98)
 
 ##### balance
 
 > **balance**: `null` \| `string` \| `number`
 
-Defined in: [src/api/constants-types.ts:93](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L93)
+Defined in: [src/api/constants-types.ts:93](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L93)
 
 ##### iconUrl
 
 > **iconUrl**: `null` \| `string`
 
-Defined in: [src/api/constants-types.ts:97](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L97)
+Defined in: [src/api/constants-types.ts:97](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L97)
 
 ##### isMandatory?
 
 > `optional` **isMandatory**: `boolean`
 
-Defined in: [src/api/constants-types.ts:96](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L96)
+Defined in: [src/api/constants-types.ts:96](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L96)
 
 ##### name
 
 > **name**: `null` \| `string`
 
-Defined in: [src/api/constants-types.ts:95](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L95)
+Defined in: [src/api/constants-types.ts:95](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L95)
 
 ##### price
 
 > **price**: `null` \| \{ `usd24hChange`: `number`; `usdPrice`: `number`; \}
 
-Defined in: [src/api/constants-types.ts:94](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L94)
+Defined in: [src/api/constants-types.ts:94](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L94)
 
 ##### root
 
 > **root**: `null` \| `string`
 
-Defined in: [src/api/constants-types.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L91)
+Defined in: [src/api/constants-types.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L91)
 
 ##### symbol
 
 > **symbol**: `null` \| `string`
 
-Defined in: [src/api/constants-types.ts:92](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L92)
+Defined in: [src/api/constants-types.ts:92](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L92)
 
 ## Type Aliases
 
@@ -140,7 +140,7 @@ Defined in: [src/api/constants-types.ts:92](https://gitlab.com/united-network-ba
 
 > **cardVersionType** = `object`
 
-Defined in: [src/api/constants-types.ts:109](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L109)
+Defined in: [src/api/constants-types.ts:109](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L109)
 
 #### Properties
 
@@ -148,19 +148,19 @@ Defined in: [src/api/constants-types.ts:109](https://gitlab.com/united-network-b
 
 > **date**: `string`
 
-Defined in: [src/api/constants-types.ts:112](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L112)
+Defined in: [src/api/constants-types.ts:112](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L112)
 
 ##### versionCard
 
 > **versionCard**: `string`
 
-Defined in: [src/api/constants-types.ts:111](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L111)
+Defined in: [src/api/constants-types.ts:111](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L111)
 
 ##### versionUrl
 
 > **versionUrl**: `string`
 
-Defined in: [src/api/constants-types.ts:110](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L110)
+Defined in: [src/api/constants-types.ts:110](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L110)
 
 ***
 
@@ -168,7 +168,7 @@ Defined in: [src/api/constants-types.ts:110](https://gitlab.com/united-network-b
 
 > **RpcNamesType** = *typeof* [`RPC_NAMES`](#rpc_names)
 
-Defined in: [src/api/constants-types.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L75)
+Defined in: [src/api/constants-types.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L75)
 
 ***
 
@@ -176,7 +176,7 @@ Defined in: [src/api/constants-types.ts:75](https://gitlab.com/united-network-ba
 
 > **SwapChainsType** = *typeof* [`SWAP_CHAINS`](#swap_chains)
 
-Defined in: [src/api/constants-types.ts:76](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L76)
+Defined in: [src/api/constants-types.ts:76](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L76)
 
 ## Variables
 
@@ -184,7 +184,7 @@ Defined in: [src/api/constants-types.ts:76](https://gitlab.com/united-network-ba
 
 > `const` **ALLOWED\_PING\_LENGTH**: `number`[]
 
-Defined in: [src/api/constants-types.ts:73](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L73)
+Defined in: [src/api/constants-types.ts:73](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L73)
 
 ***
 
@@ -192,7 +192,7 @@ Defined in: [src/api/constants-types.ts:73](https://gitlab.com/united-network-ba
 
 > `const` **cardVersionHistory**: [`cardVersionType`](#cardversiontype)[]
 
-Defined in: [src/api/constants-types.ts:115](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L115)
+Defined in: [src/api/constants-types.ts:115](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L115)
 
 ***
 
@@ -200,7 +200,7 @@ Defined in: [src/api/constants-types.ts:115](https://gitlab.com/united-network-b
 
 > `const` **DEPLOYER\_MIN\_BALANCE**: `0.01` = `0.01`
 
-Defined in: [src/api/constants-types.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L9)
+Defined in: [src/api/constants-types.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L9)
 
 ***
 
@@ -208,7 +208,7 @@ Defined in: [src/api/constants-types.ts:9](https://gitlab.com/united-network-ban
 
 > `const` **ETH\_USDT\_ADDRESS**: `"0xdac17f958d2ee523a2206206994597c13d831ec7"` = `"0xdac17f958d2ee523a2206206994597c13d831ec7"`
 
-Defined in: [src/api/constants-types.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L24)
+Defined in: [src/api/constants-types.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L24)
 
 ***
 
@@ -216,7 +216,7 @@ Defined in: [src/api/constants-types.ts:24](https://gitlab.com/united-network-ba
 
 > `const` **FIDO\_DEFAULT\_TIMEOUT**: `60` = `60`
 
-Defined in: [src/api/constants-types.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L15)
+Defined in: [src/api/constants-types.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L15)
 
 ***
 
@@ -224,7 +224,7 @@ Defined in: [src/api/constants-types.ts:15](https://gitlab.com/united-network-ba
 
 > `const` **NATIVE\_COIN\_DECIMALS**: `9` = `9`
 
-Defined in: [src/api/constants-types.ts:2](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L2)
+Defined in: [src/api/constants-types.ts:2](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L2)
 
 ***
 
@@ -232,7 +232,7 @@ Defined in: [src/api/constants-types.ts:2](https://gitlab.com/united-network-ban
 
 > `const` **NATIVE\_COIN\_NAME**: `"VENOM"` = `"VENOM"`
 
-Defined in: [src/api/constants-types.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L4)
+Defined in: [src/api/constants-types.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L4)
 
 ***
 
@@ -240,7 +240,7 @@ Defined in: [src/api/constants-types.ts:4](https://gitlab.com/united-network-ban
 
 > `const` **NATIVE\_COIN\_SYMBOL**: `"VENOM"` = `"VENOM"`
 
-Defined in: [src/api/constants-types.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L3)
+Defined in: [src/api/constants-types.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L3)
 
 ***
 
@@ -248,7 +248,7 @@ Defined in: [src/api/constants-types.ts:3](https://gitlab.com/united-network-ban
 
 > `const` **PING\_LENGTH\_MAX**: `8` = `8`
 
-Defined in: [src/api/constants-types.ts:72](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L72)
+Defined in: [src/api/constants-types.ts:72](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L72)
 
 ***
 
@@ -256,7 +256,7 @@ Defined in: [src/api/constants-types.ts:72](https://gitlab.com/united-network-ba
 
 > `const` **PING\_LENGTH\_MIN**: `4` = `4`
 
-Defined in: [src/api/constants-types.ts:71](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L71)
+Defined in: [src/api/constants-types.ts:71](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L71)
 
 ***
 
@@ -264,7 +264,7 @@ Defined in: [src/api/constants-types.ts:71](https://gitlab.com/united-network-ba
 
 > `const` **RPC\_NAMES**: `object`
 
-Defined in: [src/api/constants-types.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L56)
+Defined in: [src/api/constants-types.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L56)
 
 #### Type Declaration
 
@@ -322,7 +322,7 @@ Defined in: [src/api/constants-types.ts:56](https://gitlab.com/united-network-ba
 
 > `const` **SWAP\_CHAINS**: `object`
 
-Defined in: [src/api/constants-types.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L25)
+Defined in: [src/api/constants-types.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L25)
 
 #### Type Declaration
 
@@ -376,7 +376,7 @@ Defined in: [src/api/constants-types.ts:25](https://gitlab.com/united-network-ba
 
 > `const` **SWAP\_HISTORY\_STATUSES**: `object`
 
-Defined in: [src/api/constants-types.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L39)
+Defined in: [src/api/constants-types.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L39)
 
 #### Type Declaration
 
@@ -402,7 +402,7 @@ Defined in: [src/api/constants-types.ts:39](https://gitlab.com/united-network-ba
 
 > `const` **SWAP\_MIN\_VALUE\_AMOUNT**: `"1000000000"` = `"1000000000"`
 
-Defined in: [src/api/constants-types.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L22)
+Defined in: [src/api/constants-types.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L22)
 
 ***
 
@@ -410,7 +410,7 @@ Defined in: [src/api/constants-types.ts:22](https://gitlab.com/united-network-ba
 
 > `const` **SWAP\_NATIVE\_ADDRESS**: `"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"` = `"0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"`
 
-Defined in: [src/api/constants-types.ts:54](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L54)
+Defined in: [src/api/constants-types.ts:54](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L54)
 
 ***
 
@@ -418,7 +418,7 @@ Defined in: [src/api/constants-types.ts:54](https://gitlab.com/united-network-ba
 
 > `const` **SWAP\_SERVICES**: `object`
 
-Defined in: [src/api/constants-types.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L46)
+Defined in: [src/api/constants-types.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L46)
 
 #### Type Declaration
 
@@ -448,7 +448,7 @@ Defined in: [src/api/constants-types.ts:46](https://gitlab.com/united-network-ba
 
 > `const` **TIP3\_DEPLOY\_WALLET\_COST**: `"100000000"` = `"100000000"`
 
-Defined in: [src/api/constants-types.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L13)
+Defined in: [src/api/constants-types.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L13)
 
 ***
 
@@ -456,7 +456,7 @@ Defined in: [src/api/constants-types.ts:13](https://gitlab.com/united-network-ba
 
 > `const` **TIP3\_TRANSFER\_COST**: `"100000000"` = `"100000000"`
 
-Defined in: [src/api/constants-types.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L12)
+Defined in: [src/api/constants-types.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L12)
 
 ***
 
@@ -464,7 +464,7 @@ Defined in: [src/api/constants-types.ts:12](https://gitlab.com/united-network-ba
 
 > `const` **TRANSACTION\_LIFE\_TIME**: `number`
 
-Defined in: [src/api/constants-types.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L8)
+Defined in: [src/api/constants-types.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L8)
 
 ***
 
@@ -472,7 +472,7 @@ Defined in: [src/api/constants-types.ts:8](https://gitlab.com/united-network-ban
 
 > `const` **TRANSACTION\_WAIT\_DELAY**: `5` = `5`
 
-Defined in: [src/api/constants-types.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L19)
+Defined in: [src/api/constants-types.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L19)
 
 ***
 
@@ -480,7 +480,7 @@ Defined in: [src/api/constants-types.ts:19](https://gitlab.com/united-network-ba
 
 > `const` **TRANSACTION\_WAIT\_TIMEOUT**: `60` = `60`
 
-Defined in: [src/api/constants-types.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L18)
+Defined in: [src/api/constants-types.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L18)
 
 ***
 
@@ -488,7 +488,7 @@ Defined in: [src/api/constants-types.ts:18](https://gitlab.com/united-network-ba
 
 > `const` **TX\_COLLECTOR\_CHUNK\_SIZE**: `5` = `5`
 
-Defined in: [src/api/constants-types.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L17)
+Defined in: [src/api/constants-types.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L17)
 
 ***
 
@@ -496,7 +496,7 @@ Defined in: [src/api/constants-types.ts:17](https://gitlab.com/united-network-ba
 
 > `const` **WALLET\_DEPLOYMENT\_TIMEOUT**: `60` = `60`
 
-Defined in: [src/api/constants-types.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L7)
+Defined in: [src/api/constants-types.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L7)
 
 ***
 
@@ -504,4 +504,4 @@ Defined in: [src/api/constants-types.ts:7](https://gitlab.com/united-network-ban
 
 > `const` **WRAPPED\_VENOM\_ADDRESS**: `"0:77d36848bb159fa485628bc38dc37eadb74befa514395e09910f601b841f749e"` = `"0:77d36848bb159fa485628bc38dc37eadb74befa514395e09910f601b841f749e"`
 
-Defined in: [src/api/constants-types.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/constants-types.ts#L23)
+Defined in: [src/api/constants-types.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/constants-types.ts#L23)

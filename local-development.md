@@ -1,45 +1,54 @@
-# How to Run project locally
+# Local Development Guide
 
-### Prerequisites
--   **Node.js**: Required for package management and running the build server (v18+ recommended).
--   **npm**: Node Package Manager.
--   **Git**: For downloading the source code.
-
-### Download & Setup
-
-1.  **Clone the Repository**
-    Download the project source code to your local machine.
-    ```bash
-    git clone <repository-url>
-    cd united-non-custodial-front
-    ```
-
-2.  **Install Dependencies**
-    Install the required Node.js packages.
-    ```bash
-    npm install
-    ```
-
-3.  **Environment Configuration**
-    Defined in the setup documentation, this interface maps environment variables to internal configuration.
-    -   `cardsKey`: Cryptographic key.
-    -   `cardsIvKey`: Initialization vector.
-    -   `environment`: Runtime environment name.
-
-    The application relies on specific environment variables. You can export them in your shell session before running the application.
-    ```bash
-    export UNITED_CARDS_KEY="your_key_here"
-    export UNITED_CARDS_IV_KEY="your_iv_key_here"
-    export ENVIRONMENT_NAME="development"
-    ```
-
-### Execution
-
-1.  **Run Development Server**
-    Starts the local development server using Vite with Hot Module Replacement (HMR).
-    ```bash
-    npm run dev
-    ```
-    The application will be accessible at `http://localhost:8080`.
+Step-by-step guide to setting up and running United Wallet locally.
 
 ---
+
+## Prerequisites
+
+* **Node.js**: `v18.x` or `v20.x` (LTS recommended)
+* **npm**: `v9+` or `yarn`
+* **Git**
+* **NFC-enabled smartphone or USB card reader**: For physical card testing (iOS Safari supports FIDO/WebAuthn; Android Chrome supports WebNFC and FIDO).
+
+---
+
+## Setup Steps
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/unitednetwork-wallet/United-Network-Wallet.git
+cd United-Network-Wallet
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Setup Environment File
+
+```bash
+cp .env.example .env
+```
+
+Ensure `UNITED_CARDS_KEY`, `UNITED_CARDS_IV_KEY`, and `UNITED_CONNECT_PROJECT_ID` are configured in `.env`.
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+Access the application in your browser at `http://localhost:8080`.
+
+---
+
+## Hardware Smart Card Testing
+
+To test card authorization, PIN code setup, or signing:
+1. The hardware smart card relies on the WebAuthn/FIDO API or WebNFC.
+2. WebAuthn requires a secure origin (`localhost` or HTTPS).
+3. Contact **[info@unitednetwork.cards](mailto:info@unitednetwork.cards)** to receive developer sample cards with your domain pre-configured.

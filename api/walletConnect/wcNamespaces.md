@@ -12,7 +12,7 @@
 
 > `const` **SUPPORTED\_CHAINS**: `object`
 
-Defined in: [src/api/walletConnect/wcNamespaces.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcNamespaces.ts#L9)
+Defined in: [src/api/walletConnect/wcNamespaces.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcNamespaces.ts#L9)
 
 #### Index Signature
 
@@ -24,7 +24,7 @@ Defined in: [src/api/walletConnect/wcNamespaces.ts:9](https://gitlab.com/united-
 
 > **getSupportedNamespaces**(`keys`): `Promise`\<`Record`\<`string`, \{ `accounts`: `string`[]; `chains`: `string`[]; `events`: `string`[]; `methods`: `string`[]; \}\>\>
 
-Defined in: [src/api/walletConnect/wcNamespaces.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcNamespaces.ts#L13)
+Defined in: [src/api/walletConnect/wcNamespaces.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcNamespaces.ts#L13)
 
 #### Parameters
 

@@ -10,7 +10,7 @@
 
 ### SwapPriceProvider
 
-Defined in: [src/api/swap/utils/priceProvider.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L33)
+Defined in: [src/api/swap/utils/priceProvider.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L33)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/swap/utils/priceProvider.ts:33](https://gitlab.com/united-n
 
 > **new SwapPriceProvider**(): [`SwapPriceProvider`](#swappriceprovider)
 
-Defined in: [src/api/swap/utils/priceProvider.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L43)
+Defined in: [src/api/swap/utils/priceProvider.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L43)
 
 ###### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/api/swap/utils/priceProvider.ts:43](https://gitlab.com/united-n
 
 > **getPrice**(`token`): `Promise`\<`string`\>
 
-Defined in: [src/api/swap/utils/priceProvider.ts:50](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L50)
+Defined in: [src/api/swap/utils/priceProvider.ts:50](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L50)
 
 ###### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/api/swap/utils/priceProvider.ts:50](https://gitlab.com/united-n
 
 > **getTokenPriceByAddress**(`id`, `tokenAddress`): `Promise`\<`number`\>
 
-Defined in: [src/api/swap/utils/priceProvider.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L81)
+Defined in: [src/api/swap/utils/priceProvider.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L81)
 
 ###### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [src/api/swap/utils/priceProvider.ts:81](https://gitlab.com/united-n
 
 > **getTokenPriceByIds**(`id`): `Promise`\<`number`\>
 
-Defined in: [src/api/swap/utils/priceProvider.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L91)
+Defined in: [src/api/swap/utils/priceProvider.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L91)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/swap/utils/priceProvider.ts:91](https://gitlab.com/united-n
 
 > **getVenomTokenPrice**(`tokenAddress`): `Promise`\<`number`\>
 
-Defined in: [src/api/swap/utils/priceProvider.ts:102](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/swap/utils/priceProvider.ts#L102)
+Defined in: [src/api/swap/utils/priceProvider.ts:102](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/swap/utils/priceProvider.ts#L102)
 
 ###### Parameters
 

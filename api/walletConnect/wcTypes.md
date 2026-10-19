@@ -12,7 +12,7 @@
 
 > **SessionAuthenticateEventArgs** = `SignClientTypes.EventArguments`\[`"session_authenticate"`\]
 
-Defined in: [src/api/walletConnect/wcTypes.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcTypes.ts#L12)
+Defined in: [src/api/walletConnect/wcTypes.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcTypes.ts#L12)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/api/walletConnect/wcTypes.ts:12](https://gitlab.com/united-netw
 
 > **SessionDeleteEventArgs** = `SignClientTypes.EventArguments`\[`"session_delete"`\]
 
-Defined in: [src/api/walletConnect/wcTypes.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcTypes.ts#L9)
+Defined in: [src/api/walletConnect/wcTypes.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcTypes.ts#L9)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/api/walletConnect/wcTypes.ts:9](https://gitlab.com/united-netwo
 
 > **SessionPingEventArgs** = `SignClientTypes.EventArguments`\[`"session_ping"`\]
 
-Defined in: [src/api/walletConnect/wcTypes.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcTypes.ts#L15)
+Defined in: [src/api/walletConnect/wcTypes.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcTypes.ts#L15)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/api/walletConnect/wcTypes.ts:15](https://gitlab.com/united-netw
 
 > **SessionProposalEventArgs** = `SignClientTypes.EventArguments`\[`"session_proposal"`\]
 
-Defined in: [src/api/walletConnect/wcTypes.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcTypes.ts#L3)
+Defined in: [src/api/walletConnect/wcTypes.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcTypes.ts#L3)
 
 ***
 
@@ -44,4 +44,4 @@ Defined in: [src/api/walletConnect/wcTypes.ts:3](https://gitlab.com/united-netwo
 
 > **SessionRequestEventArgs** = `SignClientTypes.EventArguments`\[`"session_request"`\]
 
-Defined in: [src/api/walletConnect/wcTypes.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/wcTypes.ts#L6)
+Defined in: [src/api/walletConnect/wcTypes.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/wcTypes.ts#L6)

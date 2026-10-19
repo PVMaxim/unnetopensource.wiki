@@ -12,7 +12,7 @@
 
 > **Vector1DType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L3)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:3](https://gitlab
 
 > **add**: (`n`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L6)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:6](https://gitlab
 
 > **get**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L4)
 
 ###### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:4](https://gitlab
 
 > **set**: (`n`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L5)
 
 ###### Parameters
 
@@ -62,7 +62,7 @@ Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:5](https://gitlab
 
 > **subtract**: (`n`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L7)
 
 ###### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:7](https://gitlab
 
 > **Vector1D**(`initialValue`): [`Vector1DType`](#vector1dtype)
 
-Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Vector1d.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Vector1d.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Vector1d.ts#L10)
 
 #### Parameters
 

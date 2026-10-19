@@ -10,7 +10,7 @@
 
 ### CmdBatchSignSecp256k1
 
-Defined in: [src/api/card-io.ts:218](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L218)
+Defined in: [src/api/card-io.ts:218](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L218)
 
 #### Constructors
 
@@ -28,7 +28,7 @@ Defined in: [src/api/card-io.ts:218](https://gitlab.com/united-network-bank-card
 
 > `readonly` `static` **MAX\_NUM\_HASHES**: `number` = `3`
 
-Defined in: [src/api/card-io.ts:223](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L223)
+Defined in: [src/api/card-io.ts:223](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L223)
 
 #### Methods
 
@@ -36,7 +36,7 @@ Defined in: [src/api/card-io.ts:223](https://gitlab.com/united-network-bank-card
 
 > `protected` **\_doBuildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:238](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L238)
+Defined in: [src/api/card-io.ts:238](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L238)
 
 ###### Parameters
 
@@ -58,7 +58,7 @@ Defined in: [src/api/card-io.ts:238](https://gitlab.com/united-network-bank-card
 
 > **buildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:229](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L229)
+Defined in: [src/api/card-io.ts:229](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L229)
 
 ###### Parameters
 
@@ -80,7 +80,7 @@ Defined in: [src/api/card-io.ts:229](https://gitlab.com/united-network-bank-card
 
 > **getExpectedResponseSize**(`numHashes`): `number`
 
-Defined in: [src/api/card-io.ts:225](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L225)
+Defined in: [src/api/card-io.ts:225](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L225)
 
 ###### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [src/api/card-io.ts:225](https://gitlab.com/united-network-bank-card
 
 > **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:252](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L252)
+Defined in: [src/api/card-io.ts:252](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L252)
 
 ###### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [src/api/card-io.ts:252](https://gitlab.com/united-network-bank-card
 
 ### CmdGetInfo
 
-Defined in: [src/api/card-io.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L26)
+Defined in: [src/api/card-io.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L26)
 
 #### Constructors
 
@@ -146,7 +146,7 @@ Defined in: [src/api/card-io.ts:26](https://gitlab.com/united-network-bank-card/
 
 > `static` **buildRequest**(): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L35)
+Defined in: [src/api/card-io.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L35)
 
 ###### Returns
 
@@ -156,7 +156,7 @@ Defined in: [src/api/card-io.ts:35](https://gitlab.com/united-network-bank-card/
 
 > `static` **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/card-io.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L31)
+Defined in: [src/api/card-io.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L31)
 
 ###### Returns
 
@@ -166,7 +166,7 @@ Defined in: [src/api/card-io.ts:31](https://gitlab.com/united-network-bank-card/
 
 > `static` **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L39)
+Defined in: [src/api/card-io.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L39)
 
 ###### Parameters
 
@@ -194,7 +194,7 @@ Defined in: [src/api/card-io.ts:39](https://gitlab.com/united-network-bank-card/
 
 ### CmdInit
 
-Defined in: [src/api/card-io.ts:363](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L363)
+Defined in: [src/api/card-io.ts:363](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L363)
 
 #### Constructors
 
@@ -212,7 +212,7 @@ Defined in: [src/api/card-io.ts:363](https://gitlab.com/united-network-bank-card
 
 > `static` **buildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:372](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L372)
+Defined in: [src/api/card-io.ts:372](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L372)
 
 ###### Parameters
 
@@ -238,7 +238,7 @@ Defined in: [src/api/card-io.ts:372](https://gitlab.com/united-network-bank-card
 
 > `static` **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/card-io.ts:368](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L368)
+Defined in: [src/api/card-io.ts:368](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L368)
 
 ###### Returns
 
@@ -248,7 +248,7 @@ Defined in: [src/api/card-io.ts:368](https://gitlab.com/united-network-bank-card
 
 > `static` **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:400](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L400)
+Defined in: [src/api/card-io.ts:400](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L400)
 
 ###### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [src/api/card-io.ts:400](https://gitlab.com/united-network-bank-card
 
 ### CmdSetPin
 
-Defined in: [src/api/card-io.ts:307](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L307)
+Defined in: [src/api/card-io.ts:307](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L307)
 
 #### Constructors
 
@@ -290,7 +290,7 @@ Defined in: [src/api/card-io.ts:307](https://gitlab.com/united-network-bank-card
 
 > `static` **buildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:316](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L316)
+Defined in: [src/api/card-io.ts:316](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L316)
 
 ###### Parameters
 
@@ -316,7 +316,7 @@ Defined in: [src/api/card-io.ts:316](https://gitlab.com/united-network-bank-card
 
 > `static` **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/card-io.ts:312](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L312)
+Defined in: [src/api/card-io.ts:312](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L312)
 
 ###### Returns
 
@@ -326,7 +326,7 @@ Defined in: [src/api/card-io.ts:312](https://gitlab.com/united-network-bank-card
 
 > `static` **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:344](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L344)
+Defined in: [src/api/card-io.ts:344](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L344)
 
 ###### Parameters
 
@@ -350,7 +350,7 @@ Defined in: [src/api/card-io.ts:344](https://gitlab.com/united-network-bank-card
 
 ### CmdSignEd25519
 
-Defined in: [src/api/card-io.ts:171](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L171)
+Defined in: [src/api/card-io.ts:171](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L171)
 
 #### Extends
 
@@ -376,7 +376,7 @@ Defined in: [src/api/card-io.ts:171](https://gitlab.com/united-network-bank-card
 
 > `protected` **\_doBuildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:74](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L74)
+Defined in: [src/api/card-io.ts:74](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L74)
 
 ###### Parameters
 
@@ -406,7 +406,7 @@ Defined in: [src/api/card-io.ts:74](https://gitlab.com/united-network-bank-card/
 
 > `protected` **\_doParseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:98](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L98)
+Defined in: [src/api/card-io.ts:98](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L98)
 
 ###### Parameters
 
@@ -450,7 +450,7 @@ Defined in: [src/api/card-io.ts:98](https://gitlab.com/united-network-bank-card/
 
 > **buildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:173](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L173)
+Defined in: [src/api/card-io.ts:173](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L173)
 
 ###### Parameters
 
@@ -472,7 +472,7 @@ Defined in: [src/api/card-io.ts:173](https://gitlab.com/united-network-bank-card
 
 > **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/card-io.ts:70](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L70)
+Defined in: [src/api/card-io.ts:70](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L70)
 
 ###### Returns
 
@@ -486,7 +486,7 @@ Defined in: [src/api/card-io.ts:70](https://gitlab.com/united-network-bank-card/
 
 > **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:184](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L184)
+Defined in: [src/api/card-io.ts:184](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L184)
 
 ###### Parameters
 
@@ -518,7 +518,7 @@ Defined in: [src/api/card-io.ts:184](https://gitlab.com/united-network-bank-card
 
 ### CmdSignSecp256k1
 
-Defined in: [src/api/card-io.ts:124](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L124)
+Defined in: [src/api/card-io.ts:124](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L124)
 
 #### Extends
 
@@ -544,7 +544,7 @@ Defined in: [src/api/card-io.ts:124](https://gitlab.com/united-network-bank-card
 
 > `protected` **\_doBuildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:74](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L74)
+Defined in: [src/api/card-io.ts:74](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L74)
 
 ###### Parameters
 
@@ -574,7 +574,7 @@ Defined in: [src/api/card-io.ts:74](https://gitlab.com/united-network-bank-card/
 
 > `protected` **\_doParseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:98](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L98)
+Defined in: [src/api/card-io.ts:98](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L98)
 
 ###### Parameters
 
@@ -618,7 +618,7 @@ Defined in: [src/api/card-io.ts:98](https://gitlab.com/united-network-bank-card/
 
 > **buildRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/card-io.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L126)
+Defined in: [src/api/card-io.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L126)
 
 ###### Parameters
 
@@ -640,7 +640,7 @@ Defined in: [src/api/card-io.ts:126](https://gitlab.com/united-network-bank-card
 
 > **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/card-io.ts:70](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L70)
+Defined in: [src/api/card-io.ts:70](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L70)
 
 ###### Returns
 
@@ -654,7 +654,7 @@ Defined in: [src/api/card-io.ts:70](https://gitlab.com/united-network-bank-card/
 
 > **parseResponse**(`rawData`): `object`
 
-Defined in: [src/api/card-io.ts:137](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L137)
+Defined in: [src/api/card-io.ts:137](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L137)
 
 ###### Parameters
 
@@ -688,7 +688,7 @@ Defined in: [src/api/card-io.ts:137](https://gitlab.com/united-network-bank-card
 
 > **parsePublicKeyHexList**(`src`): `undefined` \| [`CardKeys`](common.md#cardkeys)
 
-Defined in: [src/api/card-io.ts:604](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/card-io.ts#L604)
+Defined in: [src/api/card-io.ts:604](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/card-io.ts#L604)
 
 #### Parameters
 

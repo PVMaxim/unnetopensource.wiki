@@ -12,7 +12,7 @@
 
 > **ScrollTargetType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L10)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:10](https://g
 
 > **byDistance**: (`force`, `snap`) => [`TargetType`](#targettype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L12)
 
 ###### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:12](https://g
 
 > **byIndex**: (`target`, `direction`) => [`TargetType`](#targettype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L11)
 
 ###### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:11](https://g
 
 > **shortcut**: (`target`, `direction`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L13)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:13](https://g
 
 > **TargetType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L5)
 
 #### Properties
 
@@ -90,13 +90,13 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:5](https://gi
 
 > **distance**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L6)
 
 ##### index
 
 > **index**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L7)
 
 ## Functions
 
@@ -104,7 +104,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:7](https://gi
 
 > **ScrollTarget**(`loop`, `scrollSnaps`, `contentSize`, `limit`, `targetVector`): [`ScrollTargetType`](#scrolltargettype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollTarget.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/ScrollTarget.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollTarget.ts#L16)
 
 #### Parameters
 

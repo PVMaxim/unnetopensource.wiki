@@ -10,7 +10,7 @@
 
 ### `abstract` TxCollectorBase
 
-Defined in: [src/api/venom/tx-utils.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L9)
+Defined in: [src/api/venom/tx-utils.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L9)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/venom/tx-utils.ts:9](https://gitlab.com/united-network-bank
 
 > **new TxCollectorBase**(`args`): [`TxCollectorBase`](#txcollectorbase)
 
-Defined in: [src/api/venom/tx-utils.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L18)
+Defined in: [src/api/venom/tx-utils.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L18)
 
 ###### Parameters
 
@@ -50,37 +50,37 @@ Defined in: [src/api/venom/tx-utils.ts:18](https://gitlab.com/united-network-ban
 
 > `protected` `readonly` **\_address**: `Address`
 
-Defined in: [src/api/venom/tx-utils.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L12)
+Defined in: [src/api/venom/tx-utils.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L12)
 
 ##### \_decimals
 
 > `protected` `readonly` **\_decimals**: `number`
 
-Defined in: [src/api/venom/tx-utils.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L13)
+Defined in: [src/api/venom/tx-utils.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L13)
 
 ##### \_lastTransactionId?
 
 > `protected` `optional` **\_lastTransactionId**: `TransactionId`
 
-Defined in: [src/api/venom/tx-utils.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L16)
+Defined in: [src/api/venom/tx-utils.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L16)
 
 ##### \_rpc
 
 > `protected` `readonly` **\_rpc**: `ProviderRpcClient`
 
-Defined in: [src/api/venom/tx-utils.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L11)
+Defined in: [src/api/venom/tx-utils.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L11)
 
 ##### \_transactions
 
 > `protected` `readonly` **\_transactions**: `Map`\<`string`, [`TransactionInfo`](../common.md#transactioninfo)\>
 
-Defined in: [src/api/venom/tx-utils.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L14)
+Defined in: [src/api/venom/tx-utils.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L14)
 
 ##### \_txUrlFormatter()
 
 > `protected` `readonly` **\_txUrlFormatter**: (`id`) => `string`
 
-Defined in: [src/api/venom/tx-utils.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L15)
+Defined in: [src/api/venom/tx-utils.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L15)
 
 ###### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [src/api/venom/tx-utils.ts:15](https://gitlab.com/united-network-ban
 
 > `abstract` `protected` **\_parseTransaction**(`tx`): `Promise`\<`undefined` \| [`TransactionInfo`](../common.md#transactioninfo)\>
 
-Defined in: [src/api/venom/tx-utils.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L87)
+Defined in: [src/api/venom/tx-utils.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L87)
 
 ###### Parameters
 
@@ -114,7 +114,7 @@ Defined in: [src/api/venom/tx-utils.ts:87](https://gitlab.com/united-network-ban
 
 > `protected` **\_readTransactions**(`args`): `Promise`\<`Transaction`[]\>
 
-Defined in: [src/api/venom/tx-utils.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L57)
+Defined in: [src/api/venom/tx-utils.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L57)
 
 ###### Parameters
 
@@ -140,7 +140,7 @@ Defined in: [src/api/venom/tx-utils.ts:57](https://gitlab.com/united-network-ban
 
 > **addTransaction**(`tx`): `Promise`\<`void`\>
 
-Defined in: [src/api/venom/tx-utils.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L31)
+Defined in: [src/api/venom/tx-utils.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L31)
 
 ###### Parameters
 
@@ -156,7 +156,7 @@ Defined in: [src/api/venom/tx-utils.ts:31](https://gitlab.com/united-network-ban
 
 > **getTransactions**(): `Promise`\<[`TransactionInfo`](../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/venom/tx-utils.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L38)
+Defined in: [src/api/venom/tx-utils.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L38)
 
 ###### Returns
 
@@ -168,7 +168,7 @@ Defined in: [src/api/venom/tx-utils.ts:38](https://gitlab.com/united-network-ban
 
 > **checkCardTransaction**(`tx`): `void`
 
-Defined in: [src/api/venom/tx-utils.ts:126](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L126)
+Defined in: [src/api/venom/tx-utils.ts:126](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L126)
 
 #### Parameters
 
@@ -186,7 +186,7 @@ Defined in: [src/api/venom/tx-utils.ts:126](https://gitlab.com/united-network-ba
 
 > **waitForTransactionTree**(`rpc`, `startTx`): `Promise`\<`Transaction`[]\>
 
-Defined in: [src/api/venom/tx-utils.ts:92](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/tx-utils.ts#L92)
+Defined in: [src/api/venom/tx-utils.ts:92](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/tx-utils.ts#L92)
 
 #### Parameters
 

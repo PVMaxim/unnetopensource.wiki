@@ -10,7 +10,7 @@
 
 ### TronRequest
 
-Defined in: [src/api/tron/request.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L14)
+Defined in: [src/api/tron/request.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L14)
 
 #### Type Parameters
 
@@ -28,7 +28,7 @@ Defined in: [src/api/tron/request.ts:14](https://gitlab.com/united-network-bank-
 
 > **new TronRequest**\<`TxContractType`\>(`args`): [`TronRequest`](#tronrequest)\<`TxContractType`\>
 
-Defined in: [src/api/tron/request.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L22)
+Defined in: [src/api/tron/request.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L22)
 
 ###### Parameters
 
@@ -60,7 +60,7 @@ Defined in: [src/api/tron/request.ts:22](https://gitlab.com/united-network-bank-
 
 > `readonly` **chunks**: [`EvmRequestChunk`](../evm/request.md#evmrequestchunk)[]
 
-Defined in: [src/api/tron/request.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L15)
+Defined in: [src/api/tron/request.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L15)
 
 ###### Implementation of
 
@@ -72,7 +72,7 @@ Defined in: [src/api/tron/request.ts:15](https://gitlab.com/united-network-bank-
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/tron/request.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L41)
+Defined in: [src/api/tron/request.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L41)
 
 ###### Returns
 
@@ -86,7 +86,7 @@ Defined in: [src/api/tron/request.ts:41](https://gitlab.com/united-network-bank-
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/tron/request.ts:54](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L54)
+Defined in: [src/api/tron/request.ts:54](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L54)
 
 ###### Returns
 
@@ -102,7 +102,7 @@ Defined in: [src/api/tron/request.ts:54](https://gitlab.com/united-network-bank-
 
 > `const` **TRON\_NATIVE\_TOKEN\_DECIMALS**: `6` = `6`
 
-Defined in: [src/api/tron/request.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L10)
+Defined in: [src/api/tron/request.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L10)
 
 ## Functions
 
@@ -110,7 +110,7 @@ Defined in: [src/api/tron/request.ts:10](https://gitlab.com/united-network-bank-
 
 > **calcTronAddress**(`publicKey`): `string`
 
-Defined in: [src/api/tron/request.ts:78](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/request.ts#L78)
+Defined in: [src/api/tron/request.ts:78](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/request.ts#L78)
 
 #### Parameters
 

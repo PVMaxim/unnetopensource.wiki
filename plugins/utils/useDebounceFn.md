@@ -12,7 +12,7 @@
 
 > **useDebounceFn**\<`T`\>(`fn`, `ms`, `options`): [`PromisifyFn`](datas.md#promisifyfn)\<`T`\>
 
-Defined in: [src/plugins/utils/useDebounceFn.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/useDebounceFn.ts#L15)
+Defined in: [src/plugins/utils/useDebounceFn.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/useDebounceFn.ts#L15)
 
 Debounce execution of a function.
 

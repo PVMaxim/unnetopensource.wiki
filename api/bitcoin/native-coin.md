@@ -10,7 +10,7 @@
 
 ### BitcoinNativeCoin
 
-Defined in: [src/api/bitcoin/native-coin.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L21)
+Defined in: [src/api/bitcoin/native-coin.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L21)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:21](https://gitlab.com/united-networ
 
 > **new BitcoinNativeCoin**(`args`): [`BitcoinNativeCoin`](#bitcoinnativecoin)
 
-Defined in: [src/api/bitcoin/native-coin.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L27)
+Defined in: [src/api/bitcoin/native-coin.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L27)
 
 ###### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:27](https://gitlab.com/united-networ
 
 > `protected` `readonly` **\_decimals**: `number`
 
-Defined in: [src/api/token-base.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L24)
+Defined in: [src/api/token-base.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L24)
 
 ###### Inherited from
 
@@ -84,7 +84,7 @@ Defined in: [src/api/token-base.ts:24](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_icon**: `string`
 
-Defined in: [src/api/token-base.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L27)
+Defined in: [src/api/token-base.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L27)
 
 ###### Inherited from
 
@@ -94,7 +94,7 @@ Defined in: [src/api/token-base.ts:27](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_name**: `string`
 
-Defined in: [src/api/token-base.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L22)
+Defined in: [src/api/token-base.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L22)
 
 ###### Inherited from
 
@@ -104,7 +104,7 @@ Defined in: [src/api/token-base.ts:22](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/token-base.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L25)
+Defined in: [src/api/token-base.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L25)
 
 ###### Inherited from
 
@@ -114,7 +114,7 @@ Defined in: [src/api/token-base.ts:25](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_symbol**: `string`
 
-Defined in: [src/api/token-base.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L23)
+Defined in: [src/api/token-base.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L23)
 
 ###### Inherited from
 
@@ -124,7 +124,7 @@ Defined in: [src/api/token-base.ts:23](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_ticker**: `string`
 
-Defined in: [src/api/token-base.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L26)
+Defined in: [src/api/token-base.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L26)
 
 ###### Inherited from
 
@@ -134,7 +134,7 @@ Defined in: [src/api/token-base.ts:26](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **id**: `"_"` = `"_"`
 
-Defined in: [src/api/token-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L18)
+Defined in: [src/api/token-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L18)
 
 ###### Implementation of
 
@@ -148,7 +148,7 @@ Defined in: [src/api/token-base.ts:18](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isMandatory**: `true` = `true`
 
-Defined in: [src/api/token-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L20)
+Defined in: [src/api/token-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L20)
 
 ###### Implementation of
 
@@ -162,7 +162,7 @@ Defined in: [src/api/token-base.ts:20](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isNative**: `true` = `true`
 
-Defined in: [src/api/token-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L19)
+Defined in: [src/api/token-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L19)
 
 ###### Implementation of
 
@@ -178,7 +178,7 @@ Defined in: [src/api/token-base.ts:19](https://gitlab.com/united-network-bank-ca
 
 > **getAddress**(): `string`
 
-Defined in: [src/api/bitcoin/native-coin.ts:389](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L389)
+Defined in: [src/api/bitcoin/native-coin.ts:389](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L389)
 
 ###### Returns
 
@@ -192,7 +192,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:389](https://gitlab.com/united-netwo
 
 > **getAvailableBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/bitcoin/native-coin.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L57)
+Defined in: [src/api/bitcoin/native-coin.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L57)
 
 ###### Parameters
 
@@ -216,7 +216,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:57](https://gitlab.com/united-networ
 
 > **getBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/bitcoin/native-coin.ts:46](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L46)
+Defined in: [src/api/bitcoin/native-coin.ts:46](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L46)
 
 ###### Parameters
 
@@ -240,7 +240,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:46](https://gitlab.com/united-networ
 
 > **getDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:53](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L53)
+Defined in: [src/api/token-base.ts:53](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L53)
 
 ###### Returns
 
@@ -258,7 +258,7 @@ Defined in: [src/api/token-base.ts:53](https://gitlab.com/united-network-bank-ca
 
 > **getIconUrl**(): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:65](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L65)
+Defined in: [src/api/token-base.ts:65](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L65)
 
 ###### Returns
 
@@ -276,7 +276,7 @@ Defined in: [src/api/token-base.ts:65](https://gitlab.com/united-network-bank-ca
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:45](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L45)
+Defined in: [src/api/token-base.ts:45](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L45)
 
 ###### Returns
 
@@ -294,7 +294,7 @@ Defined in: [src/api/token-base.ts:45](https://gitlab.com/united-network-bank-ca
 
 > **getPrice**(): `Promise`\<`undefined` \| [`TokenPriceInfo`](../common.md#tokenpriceinfo)\>
 
-Defined in: [src/api/token-base.ts:57](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L57)
+Defined in: [src/api/token-base.ts:57](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L57)
 
 ###### Returns
 
@@ -312,7 +312,7 @@ Defined in: [src/api/token-base.ts:57](https://gitlab.com/united-network-bank-ca
 
 > **getSymbol**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L49)
+Defined in: [src/api/token-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L49)
 
 ###### Returns
 
@@ -330,7 +330,7 @@ Defined in: [src/api/token-base.ts:49](https://gitlab.com/united-network-bank-ca
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/bitcoin/native-coin.ts:68](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L68)
+Defined in: [src/api/bitcoin/native-coin.ts:68](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L68)
 
 ###### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:68](https://gitlab.com/united-networ
 
 > **getWalletAddress**(`keys?`): `string`
 
-Defined in: [src/api/bitcoin/native-coin.ts:221](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L221)
+Defined in: [src/api/bitcoin/native-coin.ts:221](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L221)
 
 ###### Parameters
 
@@ -380,7 +380,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:221](https://gitlab.com/united-netwo
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/bitcoin/native-coin.ts:232](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L232)
+Defined in: [src/api/bitcoin/native-coin.ts:232](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L232)
 
 ###### Parameters
 
@@ -396,7 +396,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:232](https://gitlab.com/united-netwo
 
 > **swap**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/bitcoin/native-coin.ts:171](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L171)
+Defined in: [src/api/bitcoin/native-coin.ts:171](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L171)
 
 ###### Parameters
 
@@ -430,7 +430,7 @@ Defined in: [src/api/bitcoin/native-coin.ts:171](https://gitlab.com/united-netwo
 
 > **transfer**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/bitcoin/native-coin.ts:122](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/native-coin.ts#L122)
+Defined in: [src/api/bitcoin/native-coin.ts:122](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/native-coin.ts#L122)
 
 ###### Parameters
 

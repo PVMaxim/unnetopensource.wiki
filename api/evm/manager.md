@@ -10,7 +10,7 @@
 
 ### EvmManager
 
-Defined in: [src/api/evm/manager.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L15)
+Defined in: [src/api/evm/manager.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L15)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/evm/manager.ts:15](https://gitlab.com/united-network-bank-c
 
 > **new EvmManager**(`args`): [`EvmManager`](#evmmanager)
 
-Defined in: [src/api/evm/manager.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L24)
+Defined in: [src/api/evm/manager.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L24)
 
 ###### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/api/evm/manager.ts:24](https://gitlab.com/united-network-bank-c
 
 > `protected` `readonly` `optional` **\_lazyTokenManifest**: [`LazyValue`](../utils.md#lazyvalue)\<`ParsedTokenManifest`\>
 
-Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L20)
+Defined in: [src/api/manager-base.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L20)
 
 ###### Inherited from
 
@@ -100,7 +100,7 @@ Defined in: [src/api/manager-base.ts:20](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L19)
+Defined in: [src/api/manager-base.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L19)
 
 ###### Inherited from
 
@@ -110,7 +110,7 @@ Defined in: [src/api/manager-base.ts:19](https://gitlab.com/united-network-bank-
 
 > `protected` `readonly` **\_tokens**: `Map`\<`string`, [`Token`](../common.md#token)\>
 
-Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L18)
+Defined in: [src/api/manager-base.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L18)
 
 ###### Inherited from
 
@@ -120,7 +120,7 @@ Defined in: [src/api/manager-base.ts:18](https://gitlab.com/united-network-bank-
 
 > `readonly` **nativeCoin**: [`Token`](../common.md#token)
 
-Defined in: [src/api/evm/manager.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L19)
+Defined in: [src/api/evm/manager.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L19)
 
 ###### Implementation of
 
@@ -130,13 +130,13 @@ Defined in: [src/api/evm/manager.ts:19](https://gitlab.com/united-network-bank-c
 
 > `readonly` **provider**: `Provider`
 
-Defined in: [src/api/evm/manager.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L18)
+Defined in: [src/api/evm/manager.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L18)
 
 ##### type
 
 > `readonly` **type**: `"evm"` = `"evm"`
 
-Defined in: [src/api/evm/manager.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L17)
+Defined in: [src/api/evm/manager.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L17)
 
 ###### Implementation of
 
@@ -148,7 +148,7 @@ Defined in: [src/api/evm/manager.ts:17](https://gitlab.com/united-network-bank-c
 
 > `protected` **\_checkTokenOnChain**(`address`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/evm/manager.ts:99](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L99)
+Defined in: [src/api/evm/manager.ts:99](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L99)
 
 ###### Parameters
 
@@ -168,7 +168,7 @@ Defined in: [src/api/evm/manager.ts:99](https://gitlab.com/united-network-bank-c
 
 > `protected` **\_createToken**(`metadata`): [`Token`](../common.md#token)
 
-Defined in: [src/api/evm/manager.ts:88](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L88)
+Defined in: [src/api/evm/manager.ts:88](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L88)
 
 ###### Parameters
 
@@ -188,7 +188,7 @@ Defined in: [src/api/evm/manager.ts:88](https://gitlab.com/united-network-bank-c
 
 > `protected` **\_getLazyTicker**(`metadata`): [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L143)
+Defined in: [src/api/manager-base.ts:143](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L143)
 
 ###### Parameters
 
@@ -208,7 +208,7 @@ Defined in: [src/api/manager-base.ts:143](https://gitlab.com/united-network-bank
 
 > `protected` **\_normalizeAddress**(`address`): `string`
 
-Defined in: [src/api/evm/manager.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L84)
+Defined in: [src/api/evm/manager.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L84)
 
 ###### Parameters
 
@@ -228,7 +228,7 @@ Defined in: [src/api/evm/manager.ts:84](https://gitlab.com/united-network-bank-c
 
 > **addToken**(`token`): `void`
 
-Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L41)
+Defined in: [src/api/manager-base.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L41)
 
 ###### Parameters
 
@@ -252,7 +252,7 @@ Defined in: [src/api/manager-base.ts:41](https://gitlab.com/united-network-bank-
 
 > **addTokenByMetadata**(`metadata`): `void`
 
-Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L49)
+Defined in: [src/api/manager-base.ts:49](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L49)
 
 ###### Parameters
 
@@ -276,7 +276,7 @@ Defined in: [src/api/manager-base.ts:49](https://gitlab.com/united-network-bank-
 
 > **findTokens**(`text`): `Promise`\<[`Token`](../common.md#token)[]\>
 
-Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L67)
+Defined in: [src/api/manager-base.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L67)
 
 ###### Parameters
 
@@ -300,7 +300,7 @@ Defined in: [src/api/manager-base.ts:67](https://gitlab.com/united-network-bank-
 
 > **getEstimatedCost**(`transaction`): `Promise`\<`any`\>
 
-Defined in: [src/api/evm/manager.ts:111](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L111)
+Defined in: [src/api/evm/manager.ts:111](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L111)
 
 ###### Parameters
 
@@ -316,7 +316,7 @@ Defined in: [src/api/evm/manager.ts:111](https://gitlab.com/united-network-bank-
 
 > **getToken**(`id`): `undefined` \| [`Token`](../common.md#token)
 
-Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L59)
+Defined in: [src/api/manager-base.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L59)
 
 ###### Parameters
 
@@ -340,7 +340,7 @@ Defined in: [src/api/manager-base.ts:59](https://gitlab.com/united-network-bank-
 
 > **getTokens**(): [`Token`](../common.md#token)[]
 
-Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/manager-base.ts#L63)
+Defined in: [src/api/manager-base.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/manager-base.ts#L63)
 
 ###### Returns
 
@@ -358,7 +358,7 @@ Defined in: [src/api/manager-base.ts:63](https://gitlab.com/united-network-bank-
 
 > **getTransactionStatus**(`txHash`): `Promise`\<`number`\>
 
-Defined in: [src/api/evm/manager.ts:106](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L106)
+Defined in: [src/api/evm/manager.ts:106](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L106)
 
 ###### Parameters
 
@@ -374,7 +374,7 @@ Defined in: [src/api/evm/manager.ts:106](https://gitlab.com/united-network-bank-
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/evm/manager.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L75)
+Defined in: [src/api/evm/manager.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L75)
 
 ###### Parameters
 
@@ -394,7 +394,7 @@ Defined in: [src/api/evm/manager.ts:75](https://gitlab.com/united-network-bank-c
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/evm/manager.ts:80](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/manager.ts#L80)
+Defined in: [src/api/evm/manager.ts:80](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/manager.ts#L80)
 
 ###### Parameters
 

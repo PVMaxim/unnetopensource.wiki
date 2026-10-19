@@ -12,7 +12,7 @@
 
 > **start**(`videoEl`, `__namedParameters`): `Promise`\<`Partial`\<`MediaTrackCapabilities`\>\>
 
-Defined in: [src/plugins/qrcode-reader/misc/camera.ts:128](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-reader/misc/camera.ts#L128)
+Defined in: [src/plugins/qrcode-reader/misc/camera.ts:128](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-reader/misc/camera.ts#L128)
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Defined in: [src/plugins/qrcode-reader/misc/camera.ts:128](https://gitlab.com/un
 
 > **stop**(): `Promise`\<`void`\>
 
-Defined in: [src/plugins/qrcode-reader/misc/camera.ts:229](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/qrcode-reader/misc/camera.ts#L229)
+Defined in: [src/plugins/qrcode-reader/misc/camera.ts:229](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/qrcode-reader/misc/camera.ts#L229)
 
 #### Returns
 

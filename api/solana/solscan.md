@@ -10,7 +10,7 @@
 
 ### SolScan
 
-Defined in: [src/api/solana/solscan.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/solscan.ts#L21)
+Defined in: [src/api/solana/solscan.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/solscan.ts#L21)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/solana/solscan.ts:21](https://gitlab.com/united-network-ban
 
 > **new SolScan**(`args`): [`SolScan`](#solscan)
 
-Defined in: [src/api/solana/solscan.ts:29](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/solscan.ts#L29)
+Defined in: [src/api/solana/solscan.ts:29](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/solscan.ts#L29)
 
 ###### Parameters
 
@@ -42,7 +42,7 @@ Defined in: [src/api/solana/solscan.ts:29](https://gitlab.com/united-network-ban
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/solana/solscan.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/solscan.ts#L37)
+Defined in: [src/api/solana/solscan.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/solscan.ts#L37)
 
 ###### Parameters
 

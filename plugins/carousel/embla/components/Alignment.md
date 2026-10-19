@@ -12,7 +12,7 @@
 
 > **AlignmentOptionType** = `"start"` \| `"center"` \| `"end"` \| (`viewSize`, `snapSize`, `index`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Alignment.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Alignment.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/Alignment.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Alignment.ts#L3)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Alignment.ts:3](https://gitla
 
 > **AlignmentType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Alignment.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Alignment.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/Alignment.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Alignment.ts#L9)
 
 #### Properties
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/Alignment.ts:9](https://gitla
 
 > **measure**: (`n`, `index`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Alignment.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Alignment.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Alignment.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Alignment.ts#L10)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/carousel/embla/components/Alignment.ts:10](https://gitl
 
 > **Alignment**(`align`, `viewSize`): [`AlignmentType`](#alignmenttype)
 
-Defined in: [src/plugins/carousel/embla/components/Alignment.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Alignment.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/Alignment.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Alignment.ts#L13)
 
 #### Parameters
 

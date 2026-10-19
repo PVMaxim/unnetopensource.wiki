@@ -12,7 +12,7 @@
 
 > `const` **incomingTransactionsLogger**: `Debugger`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/logger.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/logger.ts#L7)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/logger.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/logger.ts#L7)
 
 ***
 
@@ -20,4 +20,4 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/logger.ts
 
 > `const` **projectLogger**: `Debugger`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/logger.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/logger.ts#L5)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/logger.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/logger.ts#L5)

@@ -12,7 +12,7 @@
 
 > `const` **DEPLOYER\_MIN\_BALANCE**: `0.01` = `0.01`
 
-Defined in: [src/api/venom/constants.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L13)
+Defined in: [src/api/venom/constants.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L13)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/api/venom/constants.ts:13](https://gitlab.com/united-network-ba
 
 > `const` **TIP3\_DEPLOY\_WALLET\_COST**: `"100000000"` = `"100000000"`
 
-Defined in: [src/api/venom/constants.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L17)
+Defined in: [src/api/venom/constants.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L17)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/api/venom/constants.ts:17](https://gitlab.com/united-network-ba
 
 > `const` **TIP3\_TRANSFER\_COST**: `"100000000"` = `"100000000"`
 
-Defined in: [src/api/venom/constants.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L16)
+Defined in: [src/api/venom/constants.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L16)
 
 ***
 
@@ -36,7 +36,7 @@ Defined in: [src/api/venom/constants.ts:16](https://gitlab.com/united-network-ba
 
 > `const` **TRANSACTION\_LIFE\_TIME**: `number`
 
-Defined in: [src/api/venom/constants.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L12)
+Defined in: [src/api/venom/constants.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L12)
 
 ***
 
@@ -44,7 +44,7 @@ Defined in: [src/api/venom/constants.ts:12](https://gitlab.com/united-network-ba
 
 > `const` **TRANSACTION\_WAIT\_DELAY**: `5` = `5`
 
-Defined in: [src/api/venom/constants.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L21)
+Defined in: [src/api/venom/constants.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L21)
 
 ***
 
@@ -52,7 +52,7 @@ Defined in: [src/api/venom/constants.ts:21](https://gitlab.com/united-network-ba
 
 > `const` **TRANSACTION\_WAIT\_TIMEOUT**: `60` = `60`
 
-Defined in: [src/api/venom/constants.ts:20](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L20)
+Defined in: [src/api/venom/constants.ts:20](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L20)
 
 ***
 
@@ -60,7 +60,7 @@ Defined in: [src/api/venom/constants.ts:20](https://gitlab.com/united-network-ba
 
 > `const` **TX\_COLLECTOR\_CHUNK\_SIZE**: `5` = `5`
 
-Defined in: [src/api/venom/constants.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L19)
+Defined in: [src/api/venom/constants.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L19)
 
 ***
 
@@ -68,7 +68,7 @@ Defined in: [src/api/venom/constants.ts:19](https://gitlab.com/united-network-ba
 
 > `const` **VENOM\_NATIVE\_COIN\_DECIMALS**: `9` = `9`
 
-Defined in: [src/api/venom/constants.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L8)
+Defined in: [src/api/venom/constants.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L8)
 
 ***
 
@@ -76,7 +76,7 @@ Defined in: [src/api/venom/constants.ts:8](https://gitlab.com/united-network-ban
 
 > `const` **WALLET\_DEPLOYMENT\_TIMEOUT**: `60` = `60`
 
-Defined in: [src/api/venom/constants.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L11)
+Defined in: [src/api/venom/constants.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L11)
 
 ***
 
@@ -84,4 +84,4 @@ Defined in: [src/api/venom/constants.ts:11](https://gitlab.com/united-network-ba
 
 > `const` **ZERO\_ADDRESS**: `Address`
 
-Defined in: [src/api/venom/constants.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/constants.ts#L5)
+Defined in: [src/api/venom/constants.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/constants.ts#L5)

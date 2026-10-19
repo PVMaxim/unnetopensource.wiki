@@ -10,7 +10,7 @@
 
 ### FirstTimeInteractionError
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L15)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L15)
 
 #### Extends
 
@@ -22,7 +22,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > **new FirstTimeInteractionError**(`message?`, `code?`): [`FirstTimeInteractionError`](#firsttimeinteractionerror)
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L18)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L18)
 
 ###### Parameters
 
@@ -48,13 +48,13 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > `optional` **code**: `string` \| `number`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L16)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L16)
 
 ***
 
 ### SimulationChainNotSupportedError
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L25)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L25)
 
 #### Extends
 
@@ -66,7 +66,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > **new SimulationChainNotSupportedError**(`chainId`): [`SimulationChainNotSupportedError`](#simulationchainnotsupportederror)
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L26)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L26)
 
 ###### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > `optional` **code**: `string` \| `number`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
 
 ###### Inherited from
 
@@ -98,7 +98,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 ### SimulationError
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L5)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L5)
 
 #### Extends
 
@@ -116,7 +116,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > **new SimulationError**(`message?`, `code?`): [`SimulationError`](#simulationerror)
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L8)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L8)
 
 ###### Parameters
 
@@ -142,13 +142,13 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > `optional` **code**: `string` \| `number`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
 
 ***
 
 ### SimulationInvalidResponseError
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L34)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L34)
 
 #### Extends
 
@@ -160,7 +160,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > **new SimulationInvalidResponseError**(): [`SimulationInvalidResponseError`](#simulationinvalidresponseerror)
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L35)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L35)
 
 ###### Returns
 
@@ -176,7 +176,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > `optional` **code**: `string` \| `number`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
 
 ###### Inherited from
 
@@ -186,7 +186,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 ### SimulationRevertedError
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L43)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L43)
 
 #### Extends
 
@@ -198,7 +198,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > **new SimulationRevertedError**(): [`SimulationRevertedError`](#simulationrevertederror)
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L44)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L44)
 
 ###### Returns
 
@@ -214,7 +214,7 @@ Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts
 
 > `optional` **code**: `string` \| `number`
 
-Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
+Defined in: [src/api/walletConnect/evm/metamask-transaction-controller/errors.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/metamask-transaction-controller/errors.ts#L6)
 
 ###### Inherited from
 

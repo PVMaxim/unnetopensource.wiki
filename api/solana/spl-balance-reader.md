@@ -10,7 +10,7 @@
 
 ### SplBalanceReader
 
-Defined in: [src/api/solana/spl-balance-reader.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/spl-balance-reader.ts#L7)
+Defined in: [src/api/solana/spl-balance-reader.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/spl-balance-reader.ts#L7)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/solana/spl-balance-reader.ts:7](https://gitlab.com/united-n
 
 > **new SplBalanceReader**(`rpc`): [`SplBalanceReader`](#splbalancereader)
 
-Defined in: [src/api/solana/spl-balance-reader.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/spl-balance-reader.ts#L13)
+Defined in: [src/api/solana/spl-balance-reader.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/spl-balance-reader.ts#L13)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/solana/spl-balance-reader.ts:13](https://gitlab.com/united-
 
 > **getBalance**(`mint`, `owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/solana/spl-balance-reader.ts:18](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/solana/spl-balance-reader.ts#L18)
+Defined in: [src/api/solana/spl-balance-reader.ts:18](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/solana/spl-balance-reader.ts#L18)
 
 ###### Parameters
 

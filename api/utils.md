@@ -10,7 +10,7 @@
 
 ### CachedValue
 
-Defined in: [src/api/utils.ts:124](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L124)
+Defined in: [src/api/utils.ts:124](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L124)
 
 #### Type Parameters
 
@@ -24,7 +24,7 @@ Defined in: [src/api/utils.ts:124](https://gitlab.com/united-network-bank-card/u
 
 > **new CachedValue**\<`T`\>(`getter`, `maxAge`): [`CachedValue`](#cachedvalue)\<`T`\>
 
-Defined in: [src/api/utils.ts:132](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L132)
+Defined in: [src/api/utils.ts:132](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L132)
 
 ###### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/api/utils.ts:132](https://gitlab.com/united-network-bank-card/u
 
 > **get**(): `Promise`\<`NonNullable`\<`T`\>\>
 
-Defined in: [src/api/utils.ts:148](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L148)
+Defined in: [src/api/utils.ts:148](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L148)
 
 ###### Returns
 
@@ -56,7 +56,7 @@ Defined in: [src/api/utils.ts:148](https://gitlab.com/united-network-bank-card/u
 
 > **reset**(): `void`
 
-Defined in: [src/api/utils.ts:142](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L142)
+Defined in: [src/api/utils.ts:142](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L142)
 
 ###### Returns
 
@@ -66,7 +66,7 @@ Defined in: [src/api/utils.ts:142](https://gitlab.com/united-network-bank-card/u
 
 ### LazyValue
 
-Defined in: [src/api/utils.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L90)
+Defined in: [src/api/utils.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L90)
 
 #### Type Parameters
 
@@ -80,7 +80,7 @@ Defined in: [src/api/utils.ts:90](https://gitlab.com/united-network-bank-card/un
 
 > **new LazyValue**\<`T`\>(`getter`): [`LazyValue`](#lazyvalue)\<`T`\>
 
-Defined in: [src/api/utils.ts:96](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L96)
+Defined in: [src/api/utils.ts:96](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L96)
 
 ###### Parameters
 
@@ -98,7 +98,7 @@ Defined in: [src/api/utils.ts:96](https://gitlab.com/united-network-bank-card/un
 
 > **get**(): `Promise`\<`T`\>
 
-Defined in: [src/api/utils.ts:100](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L100)
+Defined in: [src/api/utils.ts:100](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L100)
 
 ###### Returns
 
@@ -110,7 +110,7 @@ Defined in: [src/api/utils.ts:100](https://gitlab.com/united-network-bank-card/u
 
 > **fromBlockchainUnits**(`value`, `decimals`): `string`
 
-Defined in: [src/api/utils.ts:66](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L66)
+Defined in: [src/api/utils.ts:66](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L66)
 
 #### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [src/api/utils.ts:66](https://gitlab.com/united-network-bank-card/un
 
 > **getEd25519Key**(`keys?`): `string`
 
-Defined in: [src/api/utils.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L59)
+Defined in: [src/api/utils.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L59)
 
 #### Parameters
 
@@ -150,7 +150,7 @@ Defined in: [src/api/utils.ts:59](https://gitlab.com/united-network-bank-card/un
 
 > **getSecp256k1Key**(`keys?`): `string`
 
-Defined in: [src/api/utils.ts:54](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L54)
+Defined in: [src/api/utils.ts:54](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L54)
 
 #### Parameters
 
@@ -168,7 +168,7 @@ Defined in: [src/api/utils.ts:54](https://gitlab.com/united-network-bank-card/un
 
 > **parseHex**(`src`, `bytesLength`): `Uint8Array`
 
-Defined in: [src/api/utils.ts:47](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L47)
+Defined in: [src/api/utils.ts:47](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L47)
 
 #### Parameters
 
@@ -190,7 +190,7 @@ Defined in: [src/api/utils.ts:47](https://gitlab.com/united-network-bank-card/un
 
 > **parseNumberOrFail**(`src`): `number`
 
-Defined in: [src/api/utils.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L14)
+Defined in: [src/api/utils.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L14)
 
 #### Parameters
 
@@ -208,7 +208,7 @@ Defined in: [src/api/utils.ts:14](https://gitlab.com/united-network-bank-card/un
 
 > **toBlockchainUnits**(`value`, `decimals`): `bigint`
 
-Defined in: [src/api/utils.ts:76](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L76)
+Defined in: [src/api/utils.ts:76](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L76)
 
 #### Parameters
 
@@ -230,7 +230,7 @@ Defined in: [src/api/utils.ts:76](https://gitlab.com/united-network-bank-card/un
 
 > **validateHex**(`src`, `bytesLength`): `void`
 
-Defined in: [src/api/utils.ts:42](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L42)
+Defined in: [src/api/utils.ts:42](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L42)
 
 #### Parameters
 
@@ -252,7 +252,7 @@ Defined in: [src/api/utils.ts:42](https://gitlab.com/united-network-bank-card/un
 
 > **validateHex256**(`src`): `void`
 
-Defined in: [src/api/utils.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L30)
+Defined in: [src/api/utils.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L30)
 
 #### Parameters
 
@@ -270,7 +270,7 @@ Defined in: [src/api/utils.ts:30](https://gitlab.com/united-network-bank-card/un
 
 > **validateHex512**(`src`): `void`
 
-Defined in: [src/api/utils.ts:36](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L36)
+Defined in: [src/api/utils.ts:36](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L36)
 
 #### Parameters
 
@@ -288,7 +288,7 @@ Defined in: [src/api/utils.ts:36](https://gitlab.com/united-network-bank-card/un
 
 > **validateLength**(`value`, `length`): `void`
 
-Defined in: [src/api/utils.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L8)
+Defined in: [src/api/utils.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L8)
 
 #### Parameters
 
@@ -310,7 +310,7 @@ Defined in: [src/api/utils.ts:8](https://gitlab.com/united-network-bank-card/uni
 
 > **wait**(`interval`): `Promise`\<`void`\>
 
-Defined in: [src/api/utils.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/utils.ts#L22)
+Defined in: [src/api/utils.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/utils.ts#L22)
 
 #### Parameters
 

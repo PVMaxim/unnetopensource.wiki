@@ -12,7 +12,7 @@
 
 > **ScrollLooperType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLooper.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLooper.ts#L4)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:4](https://gi
 
 > **loop**: (`direction`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLooper.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLooper.ts#L5)
 
 ###### Parameters
 
@@ -38,7 +38,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:5](https://gi
 
 > **ScrollLooper**(`contentSize`, `limit`, `location`, `vectors`): [`ScrollLooperType`](#scrollloopertype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollLooper.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollLooper.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollLooper.ts#L8)
 
 #### Parameters
 

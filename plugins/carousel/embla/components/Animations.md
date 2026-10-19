@@ -12,7 +12,7 @@
 
 > **AnimationsRenderType** = (`engine`, `alpha`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L6)
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:6](https://gitl
 
 > **AnimationsType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L8)
 
 #### Properties
 
@@ -42,7 +42,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:8](https://gitl
 
 > **destroy**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L10)
 
 ###### Returns
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:10](https://git
 
 > **init**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L9)
 
 ###### Returns
 
@@ -62,7 +62,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:9](https://gitl
 
 > **render**: (`alpha`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L14)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L14)
 
 ###### Parameters
 
@@ -78,7 +78,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:14](https://git
 
 > **start**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L11)
 
 ###### Returns
 
@@ -88,7 +88,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:11](https://git
 
 > **stop**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L12)
 
 ###### Returns
 
@@ -98,7 +98,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:12](https://git
 
 > **update**: () => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L13)
 
 ###### Returns
 
@@ -110,7 +110,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:13](https://git
 
 > **AnimationsUpdateType** = (`engine`) => `void`
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L5)
 
 #### Parameters
 
@@ -128,7 +128,7 @@ Defined in: [src/plugins/carousel/embla/components/Animations.ts:5](https://gitl
 
 > **Animations**(`ownerDocument`, `ownerWindow`, `update`, `render`): [`AnimationsType`](#animationstype)
 
-Defined in: [src/plugins/carousel/embla/components/Animations.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Animations.ts#L17)
+Defined in: [src/plugins/carousel/embla/components/Animations.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Animations.ts#L17)
 
 #### Parameters
 

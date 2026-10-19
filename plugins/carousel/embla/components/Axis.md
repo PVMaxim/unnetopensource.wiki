@@ -12,7 +12,7 @@
 
 > **AxisDirectionOptionType** = `"ltr"` \| `"rtl"`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L4)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:4](https://gitlab.com
 
 > **AxisOptionType** = `"x"` \| `"y"`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:3](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L3)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:3](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L3)
 
 ***
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:3](https://gitlab.com
 
 > **AxisType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L7)
 
 #### Properties
 
@@ -36,13 +36,13 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:7](https://gitlab.com
 
 > **cross**: [`AxisOptionType`](#axisoptiontype)
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L9)
 
 ##### direction()
 
 > **direction**: (`n`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L13)
 
 ###### Parameters
 
@@ -58,13 +58,13 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:13](https://gitlab.co
 
 > **endEdge**: `AxisEdgeType`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L11)
 
 ##### measureSize()
 
 > **measureSize**: (`nodeRect`) => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L12)
 
 ###### Parameters
 
@@ -80,13 +80,13 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:12](https://gitlab.co
 
 > **scroll**: [`AxisOptionType`](#axisoptiontype)
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L8)
 
 ##### startEdge
 
 > **startEdge**: `AxisEdgeType`
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L10)
 
 ## Functions
 
@@ -94,7 +94,7 @@ Defined in: [src/plugins/carousel/embla/components/Axis.ts:10](https://gitlab.co
 
 > **Axis**(`axis`, `contentDirection`): [`AxisType`](#axistype)
 
-Defined in: [src/plugins/carousel/embla/components/Axis.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Axis.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/Axis.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Axis.ts#L16)
 
 #### Parameters
 

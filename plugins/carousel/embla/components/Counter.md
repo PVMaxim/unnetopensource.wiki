@@ -12,7 +12,7 @@
 
 > **CounterType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L4)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/Counter.ts:4](https://gitlab.
 
 > **add**: (`n`) => [`CounterType`](#countertype)
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L7)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/plugins/carousel/embla/components/Counter.ts:7](https://gitlab.
 
 > **clone**: () => [`CounterType`](#countertype)
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L8)
 
 ###### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/Counter.ts:8](https://gitlab.
 
 > **get**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L5)
 
 ###### Returns
 
@@ -56,7 +56,7 @@ Defined in: [src/plugins/carousel/embla/components/Counter.ts:5](https://gitlab.
 
 > **set**: (`n`) => [`CounterType`](#countertype)
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L6)
 
 ###### Parameters
 
@@ -74,7 +74,7 @@ Defined in: [src/plugins/carousel/embla/components/Counter.ts:6](https://gitlab.
 
 > **Counter**(`max`, `start`, `loop`): [`CounterType`](#countertype)
 
-Defined in: [src/plugins/carousel/embla/components/Counter.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/Counter.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/Counter.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/Counter.ts#L11)
 
 #### Parameters
 

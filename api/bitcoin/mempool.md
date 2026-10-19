@@ -10,7 +10,7 @@
 
 ### MempoolClient
 
-Defined in: [src/api/bitcoin/mempool.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L81)
+Defined in: [src/api/bitcoin/mempool.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L81)
 
 #### Constructors
 
@@ -18,7 +18,7 @@ Defined in: [src/api/bitcoin/mempool.ts:81](https://gitlab.com/united-network-ba
 
 > **new MempoolClient**(`host`): [`MempoolClient`](#mempoolclient)
 
-Defined in: [src/api/bitcoin/mempool.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L87)
+Defined in: [src/api/bitcoin/mempool.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L87)
 
 ###### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/bitcoin/mempool.ts:87](https://gitlab.com/united-network-ba
 
 > **getLatestBlock**(): `Promise`\<\{ `hash`: `string`; `height`: `number`; `timestamp`: `string`; \}\>
 
-Defined in: [src/api/bitcoin/mempool.ts:91](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L91)
+Defined in: [src/api/bitcoin/mempool.ts:91](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L91)
 
 ###### Returns
 
@@ -46,7 +46,7 @@ Defined in: [src/api/bitcoin/mempool.ts:91](https://gitlab.com/united-network-ba
 
 > **getRecommendedFees**(): `Promise`\<\{ `economyFee`: `number`; `fastestFee`: `number`; `halfHourFee`: `number`; `hourFee`: `number`; `minimumFee`: `number`; \}\>
 
-Defined in: [src/api/bitcoin/mempool.ts:134](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L134)
+Defined in: [src/api/bitcoin/mempool.ts:134](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L134)
 
 ###### Returns
 
@@ -56,7 +56,7 @@ Defined in: [src/api/bitcoin/mempool.ts:134](https://gitlab.com/united-network-b
 
 > **getTransaction**(`txId`): `Promise`\<\{ `fee`: `number`; `locktime`: `number`; `size`: `number`; `status`: \{ `block_hash?`: `string`; `block_height?`: `number`; `block_time?`: `number`; `confirmed`: `boolean`; \}; `txid`: `string`; `version`: `number`; `vin`: `object`[]; `vout`: `object`[]; `weight`: `number`; \}\>
 
-Defined in: [src/api/bitcoin/mempool.ts:113](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L113)
+Defined in: [src/api/bitcoin/mempool.ts:113](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L113)
 
 ###### Parameters
 
@@ -72,7 +72,7 @@ Defined in: [src/api/bitcoin/mempool.ts:113](https://gitlab.com/united-network-b
 
 > **getTransactions**(`address`): `Promise`\<`object`[]\>
 
-Defined in: [src/api/bitcoin/mempool.ts:106](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L106)
+Defined in: [src/api/bitcoin/mempool.ts:106](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L106)
 
 ###### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/api/bitcoin/mempool.ts:106](https://gitlab.com/united-network-b
 
 > **getUtxo**(`address`): `Promise`\<`object`[]\>
 
-Defined in: [src/api/bitcoin/mempool.ts:99](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L99)
+Defined in: [src/api/bitcoin/mempool.ts:99](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L99)
 
 ###### Parameters
 
@@ -104,7 +104,7 @@ Defined in: [src/api/bitcoin/mempool.ts:99](https://gitlab.com/united-network-ba
 
 > **sendTransaction**(`hexData`): `Promise`\<`void`\>
 
-Defined in: [src/api/bitcoin/mempool.ts:120](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L120)
+Defined in: [src/api/bitcoin/mempool.ts:120](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L120)
 
 ###### Parameters
 
@@ -122,4 +122,4 @@ Defined in: [src/api/bitcoin/mempool.ts:120](https://gitlab.com/united-network-b
 
 > **Utxo** = `z.infer`\<*typeof* `UtxoSchema`\>
 
-Defined in: [src/api/bitcoin/mempool.ts:77](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/mempool.ts#L77)
+Defined in: [src/api/bitcoin/mempool.ts:77](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/mempool.ts#L77)

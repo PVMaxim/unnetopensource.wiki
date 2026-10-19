@@ -10,7 +10,7 @@
 
 ### BtcRequest
 
-Defined in: [src/api/bitcoin/request.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L13)
+Defined in: [src/api/bitcoin/request.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L13)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/bitcoin/request.ts:13](https://gitlab.com/united-network-ba
 
 > **new BtcRequest**(`args`): [`BtcRequest`](#btcrequest)
 
-Defined in: [src/api/bitcoin/request.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L21)
+Defined in: [src/api/bitcoin/request.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L21)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/api/bitcoin/request.ts:21](https://gitlab.com/united-network-ba
 
 > `readonly` **chunks**: [`BatchSecp256k1RequestChunk`](../request-chunks.md#batchsecp256k1requestchunk)[]
 
-Defined in: [src/api/bitcoin/request.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L15)
+Defined in: [src/api/bitcoin/request.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L15)
 
 ###### Implementation of
 
@@ -62,7 +62,7 @@ Defined in: [src/api/bitcoin/request.ts:15](https://gitlab.com/united-network-ba
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/bitcoin/request.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L52)
+Defined in: [src/api/bitcoin/request.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L52)
 
 ###### Returns
 
@@ -76,7 +76,7 @@ Defined in: [src/api/bitcoin/request.ts:52](https://gitlab.com/united-network-ba
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/bitcoin/request.ts:56](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L56)
+Defined in: [src/api/bitcoin/request.ts:56](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L56)
 
 ###### Returns
 
@@ -90,7 +90,7 @@ Defined in: [src/api/bitcoin/request.ts:56](https://gitlab.com/united-network-ba
 
 ### DummyBtcSigner
 
-Defined in: [src/api/bitcoin/request.ts:97](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L97)
+Defined in: [src/api/bitcoin/request.ts:97](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L97)
 
 #### Implements
 
@@ -102,7 +102,7 @@ Defined in: [src/api/bitcoin/request.ts:97](https://gitlab.com/united-network-ba
 
 > **new DummyBtcSigner**(`publicKey`): [`DummyBtcSigner`](#dummybtcsigner)
 
-Defined in: [src/api/bitcoin/request.ts:102](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L102)
+Defined in: [src/api/bitcoin/request.ts:102](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L102)
 
 ###### Parameters
 
@@ -120,13 +120,13 @@ Defined in: [src/api/bitcoin/request.ts:102](https://gitlab.com/united-network-b
 
 > `readonly` **hashes**: `string`[]
 
-Defined in: [src/api/bitcoin/request.ts:100](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L100)
+Defined in: [src/api/bitcoin/request.ts:100](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L100)
 
 ##### publicKey
 
 > `readonly` **publicKey**: `Buffer`
 
-Defined in: [src/api/bitcoin/request.ts:99](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L99)
+Defined in: [src/api/bitcoin/request.ts:99](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L99)
 
 ###### Implementation of
 
@@ -138,7 +138,7 @@ Defined in: [src/api/bitcoin/request.ts:99](https://gitlab.com/united-network-ba
 
 > **sign**(`hash`, `_lowR?`): `Buffer`
 
-Defined in: [src/api/bitcoin/request.ts:107](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/request.ts#L107)
+Defined in: [src/api/bitcoin/request.ts:107](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/request.ts#L107)
 
 ###### Parameters
 

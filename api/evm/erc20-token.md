@@ -10,7 +10,7 @@
 
 ### EvmErc20Token
 
-Defined in: [src/api/evm/erc20-token.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L14)
+Defined in: [src/api/evm/erc20-token.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L14)
 
 #### Extends
 
@@ -26,7 +26,7 @@ Defined in: [src/api/evm/erc20-token.ts:14](https://gitlab.com/united-network-ba
 
 > **new EvmErc20Token**(`args`): [`EvmErc20Token`](#evmerc20token)
 
-Defined in: [src/api/evm/erc20-token.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L23)
+Defined in: [src/api/evm/erc20-token.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L23)
 
 ###### Parameters
 
@@ -90,7 +90,7 @@ Defined in: [src/api/evm/erc20-token.ts:23](https://gitlab.com/united-network-ba
 
 > `protected` `readonly` `optional` **\_decimalsOverride**: `number`
 
-Defined in: [src/api/token-base.ts:89](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L89)
+Defined in: [src/api/token-base.ts:89](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L89)
 
 ###### Inherited from
 
@@ -100,7 +100,7 @@ Defined in: [src/api/token-base.ts:89](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_iconOverride**: `string`
 
-Defined in: [src/api/token-base.ts:90](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L90)
+Defined in: [src/api/token-base.ts:90](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L90)
 
 ###### Inherited from
 
@@ -110,7 +110,7 @@ Defined in: [src/api/token-base.ts:90](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_lazyMetadata**: [`LazyValue`](../utils.md#lazyvalue)\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/token-base.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L86)
+Defined in: [src/api/token-base.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L86)
 
 ###### Inherited from
 
@@ -120,7 +120,7 @@ Defined in: [src/api/token-base.ts:86](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` **\_lazyTicker**: [`LazyValue`](../utils.md#lazyvalue)\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:85](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L85)
+Defined in: [src/api/token-base.ts:85](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L85)
 
 ###### Inherited from
 
@@ -130,7 +130,7 @@ Defined in: [src/api/token-base.ts:85](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_nameOverride**: `string`
 
-Defined in: [src/api/token-base.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L87)
+Defined in: [src/api/token-base.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L87)
 
 ###### Inherited from
 
@@ -140,7 +140,7 @@ Defined in: [src/api/token-base.ts:87](https://gitlab.com/united-network-bank-ca
 
 > `protected` **\_priceProvider**: [`PriceProvider`](../pricing.md#priceprovider)
 
-Defined in: [src/api/token-base.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L84)
+Defined in: [src/api/token-base.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L84)
 
 ###### Inherited from
 
@@ -150,7 +150,7 @@ Defined in: [src/api/token-base.ts:84](https://gitlab.com/united-network-bank-ca
 
 > `protected` `readonly` `optional` **\_symbolOverride**: `string`
 
-Defined in: [src/api/token-base.ts:88](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L88)
+Defined in: [src/api/token-base.ts:88](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L88)
 
 ###### Inherited from
 
@@ -160,7 +160,7 @@ Defined in: [src/api/token-base.ts:88](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **id**: `string`
 
-Defined in: [src/api/token-base.ts:80](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L80)
+Defined in: [src/api/token-base.ts:80](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L80)
 
 ###### Implementation of
 
@@ -174,7 +174,7 @@ Defined in: [src/api/token-base.ts:80](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isMandatory**: `boolean`
 
-Defined in: [src/api/token-base.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L82)
+Defined in: [src/api/token-base.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L82)
 
 ###### Implementation of
 
@@ -188,7 +188,7 @@ Defined in: [src/api/token-base.ts:82](https://gitlab.com/united-network-bank-ca
 
 > `readonly` **isNative**: `false` = `false`
 
-Defined in: [src/api/token-base.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L81)
+Defined in: [src/api/token-base.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L81)
 
 ###### Implementation of
 
@@ -204,7 +204,7 @@ Defined in: [src/api/token-base.ts:81](https://gitlab.com/united-network-bank-ca
 
 > `protected` **\_doGetMetadata**(): `Promise`\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/evm/erc20-token.ts:142](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L142)
+Defined in: [src/api/evm/erc20-token.ts:142](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L142)
 
 ###### Returns
 
@@ -218,7 +218,7 @@ Defined in: [src/api/evm/erc20-token.ts:142](https://gitlab.com/united-network-b
 
 > `protected` **\_getMetadata**(): `Promise`\<[`BasicTokenMetadata`](../token-base.md#basictokenmetadata)\>
 
-Defined in: [src/api/token-base.ts:184](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L184)
+Defined in: [src/api/token-base.ts:184](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L184)
 
 ###### Returns
 
@@ -232,7 +232,7 @@ Defined in: [src/api/token-base.ts:184](https://gitlab.com/united-network-bank-c
 
 > **approve**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/evm/erc20-token.ts:146](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L146)
+Defined in: [src/api/evm/erc20-token.ts:146](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L146)
 
 ###### Parameters
 
@@ -258,7 +258,7 @@ Defined in: [src/api/evm/erc20-token.ts:146](https://gitlab.com/united-network-b
 
 > **getAddress**(): `string`
 
-Defined in: [src/api/evm/erc20-token.ts:196](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L196)
+Defined in: [src/api/evm/erc20-token.ts:196](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L196)
 
 ###### Returns
 
@@ -272,7 +272,7 @@ Defined in: [src/api/evm/erc20-token.ts:196](https://gitlab.com/united-network-b
 
 > **getAndVerifyDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:168](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L168)
+Defined in: [src/api/token-base.ts:168](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L168)
 
 ###### Returns
 
@@ -286,7 +286,7 @@ Defined in: [src/api/token-base.ts:168](https://gitlab.com/united-network-bank-c
 
 > **getApprovedAmount**(`args`): `Promise`\<`string`\>
 
-Defined in: [src/api/evm/erc20-token.ts:170](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L170)
+Defined in: [src/api/evm/erc20-token.ts:170](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L170)
 
 ###### Parameters
 
@@ -312,7 +312,7 @@ Defined in: [src/api/evm/erc20-token.ts:170](https://gitlab.com/united-network-b
 
 > **getAvailableBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:160](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L160)
+Defined in: [src/api/token-base.ts:160](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L160)
 
 ###### Parameters
 
@@ -336,7 +336,7 @@ Defined in: [src/api/token-base.ts:160](https://gitlab.com/united-network-bank-c
 
 > **getBalance**(`owner`): `Promise`\<`string`\>
 
-Defined in: [src/api/evm/erc20-token.ts:73](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L73)
+Defined in: [src/api/evm/erc20-token.ts:73](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L73)
 
 ###### Parameters
 
@@ -360,7 +360,7 @@ Defined in: [src/api/evm/erc20-token.ts:73](https://gitlab.com/united-network-ba
 
 > **getDecimals**(): `Promise`\<`number`\>
 
-Defined in: [src/api/token-base.ts:129](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L129)
+Defined in: [src/api/token-base.ts:129](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L129)
 
 ###### Returns
 
@@ -378,7 +378,7 @@ Defined in: [src/api/token-base.ts:129](https://gitlab.com/united-network-bank-c
 
 > **getIconUrl**(): `Promise`\<`undefined` \| `string`\>
 
-Defined in: [src/api/token-base.ts:147](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L147)
+Defined in: [src/api/token-base.ts:147](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L147)
 
 ###### Returns
 
@@ -396,7 +396,7 @@ Defined in: [src/api/token-base.ts:147](https://gitlab.com/united-network-bank-c
 
 > **getName**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:113](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L113)
+Defined in: [src/api/token-base.ts:113](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L113)
 
 ###### Returns
 
@@ -414,7 +414,7 @@ Defined in: [src/api/token-base.ts:113](https://gitlab.com/united-network-bank-c
 
 > **getPrice**(): `Promise`\<`undefined` \| [`TokenPriceInfo`](../common.md#tokenpriceinfo)\>
 
-Defined in: [src/api/token-base.ts:137](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L137)
+Defined in: [src/api/token-base.ts:137](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L137)
 
 ###### Returns
 
@@ -432,7 +432,7 @@ Defined in: [src/api/token-base.ts:137](https://gitlab.com/united-network-bank-c
 
 > **getSymbol**(): `Promise`\<`string`\>
 
-Defined in: [src/api/token-base.ts:121](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L121)
+Defined in: [src/api/token-base.ts:121](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L121)
 
 ###### Returns
 
@@ -450,7 +450,7 @@ Defined in: [src/api/token-base.ts:121](https://gitlab.com/united-network-bank-c
 
 > **getTransactions**(`args`): `Promise`\<\{ `items`: [`TransactionInfo`](../common.md#transactioninfo)[]; `total`: `number`; \}\>
 
-Defined in: [src/api/evm/erc20-token.ts:87](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L87)
+Defined in: [src/api/evm/erc20-token.ts:87](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L87)
 
 ###### Parameters
 
@@ -480,7 +480,7 @@ Defined in: [src/api/evm/erc20-token.ts:87](https://gitlab.com/united-network-ba
 
 > **setPriceProvider**(`priceProvider`): `void`
 
-Defined in: [src/api/token-base.ts:164](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/token-base.ts#L164)
+Defined in: [src/api/token-base.ts:164](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/token-base.ts#L164)
 
 ###### Parameters
 
@@ -500,7 +500,7 @@ Defined in: [src/api/token-base.ts:164](https://gitlab.com/united-network-bank-c
 
 > **swap**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/evm/erc20-token.ts:175](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L175)
+Defined in: [src/api/evm/erc20-token.ts:175](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L175)
 
 ###### Parameters
 
@@ -534,7 +534,7 @@ Defined in: [src/api/evm/erc20-token.ts:175](https://gitlab.com/united-network-b
 
 > **transfer**(`args`): `Promise`\<[`Request`](../common.md#request)\>
 
-Defined in: [src/api/evm/erc20-token.ts:111](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L111)
+Defined in: [src/api/evm/erc20-token.ts:111](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L111)
 
 ###### Parameters
 
@@ -564,7 +564,7 @@ Defined in: [src/api/evm/erc20-token.ts:111](https://gitlab.com/united-network-b
 
 > `static` **checkTokenOnChain**(`args`): `Promise`\<`boolean`\>
 
-Defined in: [src/api/evm/erc20-token.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/erc20-token.ts#L51)
+Defined in: [src/api/evm/erc20-token.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/erc20-token.ts#L51)
 
 ###### Parameters
 

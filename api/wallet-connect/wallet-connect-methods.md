@@ -12,7 +12,7 @@
 
 > `const` **EIP155\_SIGNING\_METHOD\_NAMES**: `string`[]
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L11)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L11)
 
 ***
 
@@ -20,7 +20,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:11](https://gitlab
 
 > `const` **EIP155\_SIGNING\_METHODS**: `object`
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:1](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L1)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:1](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L1)
 
 #### Type Declaration
 
@@ -62,7 +62,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:1](https://gitlab.
 
 > `const` **EIP5792\_METHOD\_NAMES**: `string`[]
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:21](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L21)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:21](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L21)
 
 ***
 
@@ -70,7 +70,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:21](https://gitlab
 
 > `const` **EIP5792\_METHODS**: `object`
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:15](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L15)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:15](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L15)
 
 #### Type Declaration
 
@@ -96,7 +96,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:15](https://gitlab
 
 > `const` **EIP7715\_METHOD\_NAMES**: `string`[]
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L26)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L26)
 
 ***
 
@@ -104,7 +104,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:26](https://gitlab
 
 > `const` **EIP7715\_METHODS**: `object`
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:23](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L23)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:23](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L23)
 
 #### Type Declaration
 
@@ -118,7 +118,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:23](https://gitlab
 
 > `const` **TRON\_SIGNING\_METHOD\_NAMES**: `string`[]
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L32)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L32)
 
 ***
 
@@ -126,7 +126,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:32](https://gitlab
 
 > `const` **TRON\_SIGNING\_METHODS**: `object`
 
-Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-methods.ts#L28)
+Defined in: [src/api/wallet-connect/wallet-connect-methods.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-methods.ts#L28)
 
 #### Type Declaration
 

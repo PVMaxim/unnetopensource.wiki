@@ -1,57 +1,64 @@
-# United Non-Custodial
+# United Non-Custodial Wallet
 
-A secure, non-custodial cryptocurrency application that puts you in control of your assets. It supports multiple blockchains, including Bitcoin, Ethereum, and the XRP Ledger.
-<img src="publicpublic/tokens-line.svg" width="100%" alt="Tokens" />
-## Features
+A modern, high-performance open-source non-custodial Web3 cryptocurrency wallet supporting multiple blockchains (Bitcoin, Ethereum, Solana, TON, TRON, XRP Ledger, EVM Layer-2s) with NFC hardware smart card security and aggregated DEX swaps.
 
-*   **Multi-Chain Support**: Seamlessly manage assets across Bitcoin, Ethereum, and XRP Ledger.
-*   **Non-Custodial**: You have exclusive control over your private keys and funds. Your keys never leave your device.
-*   **Secure by Design**: Employs industry-standard cryptographic libraries for all blockchain interactions.
+---
 
-## Prerequisites
+### Hardware Smart Card Required for Full Functionality
 
-Before you begin, ensure you have the following installed:
+To utilize the full capabilities of the wallet (hardware-level key isolation, NFC card interaction, FIDO/WebAuthn transaction signing, and PIN code management), a physical **United Network NFC Smart Card** is required.
 
-*   Node.js (v18.x or later recommended)
-*   Yarn or npm
+**How to Request Developer Card Samples:**
+To obtain test cards pre-configured with your domain name, please reach out to our team at **[info@unitednetwork.cards](mailto:info@unitednetwork.cards)**. We will ship card samples with your designated domain programmed into the secure element.
 
-## Getting Started
+---
 
-Follow these steps to get your development environment set up.
+## Quick Start
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/your-repo.git
-cd your-repo
+git clone https://github.com/unitednetwork-wallet/United-Network-Wallet.git
+cd United-Network-Wallet
 ```
 
 ### 2. Install dependencies
 
 ```bash
-# Using npm
 npm install
-
-# Or using Yarn
-yarn install
 ```
 
-### 3. Running the Development Server
+### 3. Configure Environment Variables
 
-To start the application in development mode with hot-reloading:
+Copy the example configuration file:
+
+```bash
+cp .env.example .env
+```
+
+Review and adjust variables in `.env`:
+* `UNITED_CARDS_KEY` — Secret key used for PBKDF2 local storage encryption.
+* `UNITED_CARDS_IV_KEY` — Fallback initialization vector string.
+* `UNITED_CONNECT_PROJECT_ID` — WalletConnect Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)).
+
+### 4. Run Development Server
 
 ```bash
 npm run dev
 ```
 
-The application will be available at `http://localhost:8080` (or another port if specified in your vite config).
+The application will start on `http://localhost:8080`.
 
-### 4. Building for Production
-
-To create a production-ready build of the application:
+### 5. Build for Production
 
 ```bash
 npm run build
 ```
 
-This will compile and minify the assets into the `public/` directory.
+Compiled production assets will be generated in `dist/` (or `public/`).
+
+---
+
+## Managing Blockchains
+
+You can easily enable, disable, or remove any blockchain from the application UI and balance loaders by simply commenting out its line in `src/api/constants-types.ts` inside the `rpcList` array. For detailed instructions, see [Supported Networks](supported-networks).

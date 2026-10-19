@@ -10,7 +10,7 @@
 
 ### BitcoinManager
 
-Defined in: [src/api/bitcoin/manager.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L14)
+Defined in: [src/api/bitcoin/manager.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L14)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/bitcoin/manager.ts:14](https://gitlab.com/united-network-ba
 
 > **new BitcoinManager**(`args`): [`BitcoinManager`](#bitcoinmanager)
 
-Defined in: [src/api/bitcoin/manager.ts:19](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L19)
+Defined in: [src/api/bitcoin/manager.ts:19](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L19)
 
 ###### Parameters
 
@@ -70,7 +70,7 @@ Defined in: [src/api/bitcoin/manager.ts:19](https://gitlab.com/united-network-ba
 
 > `readonly` **nativeCoin**: [`Token`](../common.md#token)
 
-Defined in: [src/api/bitcoin/manager.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L17)
+Defined in: [src/api/bitcoin/manager.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L17)
 
 ###### Implementation of
 
@@ -80,7 +80,7 @@ Defined in: [src/api/bitcoin/manager.ts:17](https://gitlab.com/united-network-ba
 
 > `readonly` **type**: `"bitcoin"` = `"bitcoin"`
 
-Defined in: [src/api/bitcoin/manager.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L16)
+Defined in: [src/api/bitcoin/manager.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L16)
 
 ###### Implementation of
 
@@ -92,7 +92,7 @@ Defined in: [src/api/bitcoin/manager.ts:16](https://gitlab.com/united-network-ba
 
 > **addToken**(`_token`): `void`
 
-Defined in: [src/api/bitcoin/manager.ts:63](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L63)
+Defined in: [src/api/bitcoin/manager.ts:63](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L63)
 
 ###### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [src/api/bitcoin/manager.ts:63](https://gitlab.com/united-network-ba
 
 > **addTokenByMetadata**(`_metadata`): `void`
 
-Defined in: [src/api/bitcoin/manager.ts:67](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L67)
+Defined in: [src/api/bitcoin/manager.ts:67](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L67)
 
 ###### Parameters
 
@@ -132,7 +132,7 @@ Defined in: [src/api/bitcoin/manager.ts:67](https://gitlab.com/united-network-ba
 
 > **findTokens**(`_text`): `Promise`\<[`Token`](../common.md#token)[]\>
 
-Defined in: [src/api/bitcoin/manager.ts:79](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L79)
+Defined in: [src/api/bitcoin/manager.ts:79](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L79)
 
 ###### Parameters
 
@@ -152,7 +152,7 @@ Defined in: [src/api/bitcoin/manager.ts:79](https://gitlab.com/united-network-ba
 
 > **getToken**(`id`): `undefined` \| [`Token`](../common.md#token)
 
-Defined in: [src/api/bitcoin/manager.ts:71](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L71)
+Defined in: [src/api/bitcoin/manager.ts:71](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L71)
 
 ###### Parameters
 
@@ -172,7 +172,7 @@ Defined in: [src/api/bitcoin/manager.ts:71](https://gitlab.com/united-network-ba
 
 > **getTokens**(): [`Token`](../common.md#token)[]
 
-Defined in: [src/api/bitcoin/manager.ts:75](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L75)
+Defined in: [src/api/bitcoin/manager.ts:75](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L75)
 
 ###### Returns
 
@@ -186,7 +186,7 @@ Defined in: [src/api/bitcoin/manager.ts:75](https://gitlab.com/united-network-ba
 
 > **getTransactionStatus**(`_txHash`): `Promise`\<`number`\>
 
-Defined in: [src/api/bitcoin/manager.ts:83](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L83)
+Defined in: [src/api/bitcoin/manager.ts:83](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L83)
 
 ###### Parameters
 
@@ -202,7 +202,7 @@ Defined in: [src/api/bitcoin/manager.ts:83](https://gitlab.com/united-network-ba
 
 > **getWalletAddress**(`keys`): `Promise`\<`string`\>
 
-Defined in: [src/api/bitcoin/manager.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L55)
+Defined in: [src/api/bitcoin/manager.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L55)
 
 ###### Parameters
 
@@ -222,7 +222,7 @@ Defined in: [src/api/bitcoin/manager.ts:55](https://gitlab.com/united-network-ba
 
 > **isValidAddress**(`address`): `boolean`
 
-Defined in: [src/api/bitcoin/manager.ts:59](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/bitcoin/manager.ts#L59)
+Defined in: [src/api/bitcoin/manager.ts:59](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/bitcoin/manager.ts#L59)
 
 ###### Parameters
 

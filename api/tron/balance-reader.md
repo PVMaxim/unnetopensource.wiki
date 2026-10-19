@@ -10,7 +10,7 @@
 
 ### BasicTronBalanceReader
 
-Defined in: [src/api/tron/balance-reader.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/balance-reader.ts#L12)
+Defined in: [src/api/tron/balance-reader.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/balance-reader.ts#L12)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/tron/balance-reader.ts:12](https://gitlab.com/united-networ
 
 > **new BasicTronBalanceReader**(`provider`): [`BasicTronBalanceReader`](#basictronbalancereader)
 
-Defined in: [src/api/tron/balance-reader.ts:17](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/balance-reader.ts#L17)
+Defined in: [src/api/tron/balance-reader.ts:17](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/balance-reader.ts#L17)
 
 ###### Parameters
 
@@ -40,7 +40,7 @@ Defined in: [src/api/tron/balance-reader.ts:17](https://gitlab.com/united-networ
 
 > **clearCache**(): `void`
 
-Defined in: [src/api/tron/balance-reader.ts:24](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/balance-reader.ts#L24)
+Defined in: [src/api/tron/balance-reader.ts:24](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/balance-reader.ts#L24)
 
 ###### Returns
 
@@ -54,7 +54,7 @@ Defined in: [src/api/tron/balance-reader.ts:24](https://gitlab.com/united-networ
 
 > **getTokenBalance**(`token`, `owner`, `force?`): `Promise`\<`bigint`\>
 
-Defined in: [src/api/tron/balance-reader.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/balance-reader.ts#L28)
+Defined in: [src/api/tron/balance-reader.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/balance-reader.ts#L28)
 
 ###### Parameters
 
@@ -82,7 +82,7 @@ Defined in: [src/api/tron/balance-reader.ts:28](https://gitlab.com/united-networ
 
 > **registerToken**(`_address`): `void`
 
-Defined in: [src/api/tron/balance-reader.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/tron/balance-reader.ts#L22)
+Defined in: [src/api/tron/balance-reader.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/tron/balance-reader.ts#L22)
 
 ###### Parameters
 

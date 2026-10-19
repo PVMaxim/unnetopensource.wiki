@@ -10,7 +10,7 @@
 
 ### CustomKeyStore
 
-Defined in: [src/api/venom/keystore.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L7)
+Defined in: [src/api/venom/keystore.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L7)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/venom/keystore.ts:7](https://gitlab.com/united-network-bank
 
 > **new CustomKeyStore**(): [`CustomKeyStore`](#customkeystore)
 
-Defined in: [src/api/venom/keystore.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L10)
+Defined in: [src/api/venom/keystore.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L10)
 
 ###### Returns
 
@@ -34,7 +34,7 @@ Defined in: [src/api/venom/keystore.ts:10](https://gitlab.com/united-network-ban
 
 > **addSigner**(`signer`): `void`
 
-Defined in: [src/api/venom/keystore.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L14)
+Defined in: [src/api/venom/keystore.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L14)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/api/venom/keystore.ts:14](https://gitlab.com/united-network-ban
 
 > **getSigner**(`id`): `Promise`\<`undefined` \| `Signer`\>
 
-Defined in: [src/api/venom/keystore.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L26)
+Defined in: [src/api/venom/keystore.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L26)
 
 Returns signer for given id
 
@@ -72,7 +72,7 @@ Returns signer for given id
 
 > **removeSigner**(`id`): `void`
 
-Defined in: [src/api/venom/keystore.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L22)
+Defined in: [src/api/venom/keystore.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L22)
 
 ###### Parameters
 
@@ -88,7 +88,7 @@ Defined in: [src/api/venom/keystore.ts:22](https://gitlab.com/united-network-ban
 
 ### DummySIDSigner
 
-Defined in: [src/api/venom/keystore.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L34)
+Defined in: [src/api/venom/keystore.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L34)
 
 #### Implements
 
@@ -100,7 +100,7 @@ Defined in: [src/api/venom/keystore.ts:34](https://gitlab.com/united-network-ban
 
 > **new DummySIDSigner**(`publicKey`): [`DummySIDSigner`](#dummysidsigner)
 
-Defined in: [src/api/venom/keystore.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L37)
+Defined in: [src/api/venom/keystore.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L37)
 
 ###### Parameters
 
@@ -118,13 +118,13 @@ Defined in: [src/api/venom/keystore.ts:37](https://gitlab.com/united-network-ban
 
 > `optional` **lastSignatureId**: `number`
 
-Defined in: [src/api/venom/keystore.ts:35](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L35)
+Defined in: [src/api/venom/keystore.ts:35](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L35)
 
 ##### publicKey
 
 > `readonly` **publicKey**: `string`
 
-Defined in: [src/api/venom/keystore.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L37)
+Defined in: [src/api/venom/keystore.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L37)
 
 ###### Implementation of
 
@@ -136,7 +136,7 @@ Defined in: [src/api/venom/keystore.ts:37](https://gitlab.com/united-network-ban
 
 > **sign**(`_rawData`, `signatureId?`): `Promise`\<`string`\>
 
-Defined in: [src/api/venom/keystore.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/venom/keystore.ts#L39)
+Defined in: [src/api/venom/keystore.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/venom/keystore.ts#L39)
 
 Sign data as is and return a signature
 

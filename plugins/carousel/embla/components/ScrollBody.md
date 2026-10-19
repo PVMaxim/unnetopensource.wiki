@@ -12,7 +12,7 @@
 
 > **ScrollBodyType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:4](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L4)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:4](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L4)
 
 #### Properties
 
@@ -20,7 +20,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:4](https://gitl
 
 > **direction**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L5)
 
 ###### Returns
 
@@ -30,7 +30,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:5](https://gitl
 
 > **duration**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L6)
 
 ###### Returns
 
@@ -40,7 +40,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:6](https://gitl
 
 > **seek**: () => [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L8)
 
 ###### Returns
 
@@ -50,7 +50,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:8](https://gitl
 
 > **settled**: () => `boolean`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L9)
 
 ###### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:9](https://gitl
 
 > **useBaseDuration**: () => [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L11)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L11)
 
 ###### Returns
 
@@ -70,7 +70,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:11](https://git
 
 > **useBaseFriction**: () => [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L10)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L10)
 
 ###### Returns
 
@@ -80,7 +80,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:10](https://git
 
 > **useDuration**: (`n`) => [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L13)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L13)
 
 ###### Parameters
 
@@ -96,7 +96,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:13](https://git
 
 > **useFriction**: (`n`) => [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L12)
 
 ###### Parameters
 
@@ -112,7 +112,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:12](https://git
 
 > **velocity**: () => `number`
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L7)
 
 ###### Returns
 
@@ -124,7 +124,7 @@ Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:7](https://gitl
 
 > **ScrollBody**(`location`, `offsetLocation`, `previousLocation`, `target`, `baseDuration`, `baseFriction`): [`ScrollBodyType`](#scrollbodytype)
 
-Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/ScrollBody.ts#L16)
+Defined in: [src/plugins/carousel/embla/components/ScrollBody.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/ScrollBody.ts#L16)
 
 #### Parameters
 

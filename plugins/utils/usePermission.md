@@ -10,7 +10,7 @@
 
 ### UsePermissionOptions
 
-Defined in: [src/plugins/utils/usePermission.ts:31](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L31)
+Defined in: [src/plugins/utils/usePermission.ts:31](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L31)
 
 #### Extends
 
@@ -28,7 +28,7 @@ Defined in: [src/plugins/utils/usePermission.ts:31](https://gitlab.com/united-ne
 
 > `optional` **controls**: `Controls`
 
-Defined in: [src/plugins/utils/usePermission.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L37)
+Defined in: [src/plugins/utils/usePermission.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L37)
 
 Expose more controls
 
@@ -42,7 +42,7 @@ false
 
 > `optional` **navigator**: `Navigator`
 
-Defined in: [src/plugins/utils/datas.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/datas.ts#L38)
+Defined in: [src/plugins/utils/datas.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/datas.ts#L38)
 
 ###### Inherited from
 
@@ -52,7 +52,7 @@ Defined in: [src/plugins/utils/datas.ts:38](https://gitlab.com/united-network-ba
 
 ### UsePermissionReturnWithControls
 
-Defined in: [src/plugins/utils/usePermission.ts:41](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L41)
+Defined in: [src/plugins/utils/usePermission.ts:41](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L41)
 
 #### Properties
 
@@ -60,13 +60,13 @@ Defined in: [src/plugins/utils/usePermission.ts:41](https://gitlab.com/united-ne
 
 > **isSupported**: `ComputedRef`\<`boolean`\>
 
-Defined in: [src/plugins/utils/usePermission.ts:43](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L43)
+Defined in: [src/plugins/utils/usePermission.ts:43](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L43)
 
 ##### query()
 
 > **query**: () => `Promise`\<`undefined` \| `PermissionStatus`\>
 
-Defined in: [src/plugins/utils/usePermission.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L44)
+Defined in: [src/plugins/utils/usePermission.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L44)
 
 ###### Returns
 
@@ -76,7 +76,7 @@ Defined in: [src/plugins/utils/usePermission.ts:44](https://gitlab.com/united-ne
 
 > **state**: [`UsePermissionReturn`](#usepermissionreturn)
 
-Defined in: [src/plugins/utils/usePermission.ts:42](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L42)
+Defined in: [src/plugins/utils/usePermission.ts:42](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L42)
 
 ## Type Aliases
 
@@ -84,7 +84,7 @@ Defined in: [src/plugins/utils/usePermission.ts:42](https://gitlab.com/united-ne
 
 > **GeneralPermissionDescriptor** = `PermissionDescriptor` \| \{ `name`: `DescriptorNamePolyfill`; \}
 
-Defined in: [src/plugins/utils/usePermission.ts:27](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L27)
+Defined in: [src/plugins/utils/usePermission.ts:27](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L27)
 
 ***
 
@@ -92,7 +92,7 @@ Defined in: [src/plugins/utils/usePermission.ts:27](https://gitlab.com/united-ne
 
 > **UsePermissionReturn** = `Readonly`\<`ShallowRef`\<`PermissionState` \| `undefined`\>\>
 
-Defined in: [src/plugins/utils/usePermission.ts:40](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L40)
+Defined in: [src/plugins/utils/usePermission.ts:40](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L40)
 
 ## Functions
 
@@ -102,7 +102,7 @@ Defined in: [src/plugins/utils/usePermission.ts:40](https://gitlab.com/united-ne
 
 > **usePermission**(`permissionDesc`, `options?`): [`UsePermissionReturn`](#usepermissionreturn)
 
-Defined in: [src/plugins/utils/usePermission.ts:50](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L50)
+Defined in: [src/plugins/utils/usePermission.ts:50](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L50)
 
 Reactive Permissions API.
 
@@ -124,7 +124,7 @@ Reactive Permissions API.
 
 > **usePermission**(`permissionDesc`, `options`): [`UsePermissionReturnWithControls`](#usepermissionreturnwithcontrols)
 
-Defined in: [src/plugins/utils/usePermission.ts:54](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/utils/usePermission.ts#L54)
+Defined in: [src/plugins/utils/usePermission.ts:54](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/utils/usePermission.ts#L54)
 
 Reactive Permissions API.
 

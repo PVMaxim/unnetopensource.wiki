@@ -10,7 +10,7 @@
 
 ### WalletConnectHelper
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L7)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L7)
 
 #### Methods
 
@@ -18,7 +18,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:7](https://gitlab.c
 
 > **connect**(`uri`): `Promise`\<`void`\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:303](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L303)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:303](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L303)
 
 ###### Parameters
 
@@ -34,7 +34,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:303](https://gitlab
 
 > **disconnectSession**(`topic`): `Promise`\<`void`\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:330](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L330)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:330](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L330)
 
 ###### Parameters
 
@@ -50,7 +50,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:330](https://gitlab
 
 > **getPairings**(): `Struct`[]
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:299](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L299)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:299](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L299)
 
 ###### Returns
 
@@ -60,7 +60,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:299](https://gitlab
 
 > **onSessionAuthenticate**(`authRequest`): `Promise`\<`void`\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:292](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L292)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:292](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L292)
 
 ###### Parameters
 
@@ -76,7 +76,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:292](https://gitlab
 
 > **onSessionProposal**(`proposal`): `Promise`\<`void`\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:82](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L82)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:82](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L82)
 
 ###### Parameters
 
@@ -92,7 +92,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:82](https://gitlab.
 
 > **onSessionRequest**(`requestEvent`): `Promise`\<`void`\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:119](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L119)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:119](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L119)
 
 ###### Parameters
 
@@ -108,7 +108,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:119](https://gitlab
 
 > `static` **isReady**(): `boolean`
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L10)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L10)
 
 ###### Returns
 
@@ -118,7 +118,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:10](https://gitlab.
 
 > `static` **recreateIfNeeded**(`relayUrl?`): `Promise`\<[`WalletConnectHelper`](#walletconnecthelper)\>
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:22](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L22)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:22](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L22)
 
 ###### Parameters
 
@@ -134,7 +134,7 @@ Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:22](https://gitlab.
 
 > `static` **required**(): [`WalletConnectHelper`](#walletconnecthelper)
 
-Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:14](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/wallet-connect/wallet-connect-helper.ts#L14)
+Defined in: [src/api/wallet-connect/wallet-connect-helper.ts:14](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/wallet-connect/wallet-connect-helper.ts#L14)
 
 ###### Returns
 

@@ -10,7 +10,7 @@
 
 ### EvmActorRecognized
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L8)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L8)
 
 #### Properties
 
@@ -18,13 +18,13 @@ Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:8](https://gitlab.c
 
 > **address**: `string`
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L9)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L9)
 
 ##### asToken
 
 > **asToken**: `Ref`
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L10)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L10)
 
 ## Type Aliases
 
@@ -32,7 +32,7 @@ Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:10](https://gitlab.
 
 > **EvmActorRecognizedRef** = [`EvmActorRecognizedRef_`](#evmactorrecognizedref_) \| `ReturnType`\<*typeof* `evmActorRecognizer.notRecognized`\>
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L16)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L16)
 
 ***
 
@@ -40,7 +40,7 @@ Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:16](https://gitlab.
 
 > **EvmActorRecognizedRef\_** = `ReturnType`\<*typeof* `evmActorRecognizer.recognize`\>
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:13](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L13)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:13](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L13)
 
 ## Variables
 
@@ -48,4 +48,4 @@ Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:13](https://gitlab.
 
 > `const` **evmActorRecognizer**: `EvmActorRecognizer`
 
-Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/walletConnect/evm/evmActorRecognizer.ts#L44)
+Defined in: [src/api/walletConnect/evm/evmActorRecognizer.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/walletConnect/evm/evmActorRecognizer.ts#L44)

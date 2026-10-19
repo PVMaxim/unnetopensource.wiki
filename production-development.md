@@ -1,83 +1,72 @@
-# Production project deployment
+# Production Deployment
 
-### Prerequisites
--   **Node.js**: Required for package management and running the build server (v18+ recommended).
--   **npm**: Node Package Manager.
--   **Git**: For downloading the source code.
+Guide to building and deploying United Wallet for production.
 
-### Download & Setup
-
-1.  **Clone the Repository**
-    Download the project source code to your local machine.
-    ```bash
-    git clone <repository-url>
-    cd united-non-custodial-front
-    ```
-
-2.  **Install Dependencies**
-    Install the required Node.js packages.
-    ```bash
-    npm install
-    ```
-
-3.  **Environment Configuration**
-    Defined in the setup documentation, this interface maps environment variables to internal configuration.
-    -   `cardsKey`: Cryptographic key.
-    -   `cardsIvKey`: Initialization vector.
-    -   `environment`: Runtime environment name.
-
-    The application relies on specific environment variables. You can export them in your shell session before running the application.
-    ```bash
-    export UNITED_CARDS_KEY="your_key_here"
-    export UNITED_CARDS_IV_KEY="your_iv_key_here"
-    export ENVIRONMENT_NAME="production"
-    ```
-
-    **Production Environment Differences**
-    -   Enable Obfuscation.
-    -   Removes all `console.log` calls.
-    -   Removes `debugger` statements.
-    -   Removes comments from the output.
-
-### Execution
-
-1.  **Production Build**
-    To compile and minify the application for deployment (artifacts are saved to `public/` directory`):
-    ```bash
-    npm run build
-    ```
-2.  **Deploy on hosting**
-Copy compiled files and directories from `public/` directory to your hosting provider root directory
 ---
 
-## Example Deploying to Cloudflare Pages
+## 1. Prerequisites
 
-Cloudflare Pages is an excellent alternative for hosting Vite applications.
+- **Node.js**: `v18.x` or `v20.x` (LTS recommended)
+- **npm**: `v9+` or `yarn`
+- **Git**
 
-**Prerequisites:**
-- A Cloudflare account.
-- (Optional) Wrangler CLI: `npm install -g wrangler`
+---
 
-**Option A: Git Integration (Recommended)**
+## 2. Environment Configuration
 
-1.  Push your code to a GitHub/GitLab repository.
-2.  Log in to the Cloudflare Dashboard and go to **Pages**.
-3.  Click **Create a project** > **Connect to Git**.
-4.  Select your repository.
-5.  **Build Settings**:
-    - **Framework Preset**: Vite
-    - **Build command**: `npm run build` (or `make build`)
-    - **Output directory**: `public` (Note: Ypu can change or verify `Output directory` in `vite.config.js`.).
-6.  Click **Save and Deploy**.
+Ensure your production environment variables are properly defined in `.env`:
 
-**Option B: Direct Upload (CLI)**
+```bash
+cp .env.example .env
+```
 
-1.  Build the project locally:
-    ```bash
-    make build
-    ```
-2.  Deploy using Wrangler:
-    ```bash
-    # Assuming 'public' is the build output folder
-    npx wrangler pages deploy public --project-name united-network
-    ```
+### Critical Production Settings:
+- `UNITED_CARDS_KEY`: Set to a strong, random 32+ character passphrase. This key is used for client-side PBKDF2 salt derivation to encrypt sensitive card metadata in browser `localStorage`.
+- `UNITED_CARDS_IV_KEY`: Set to a unique 32-character initialization vector string.
+- `UNITED_CONNECT_PROJECT_ID`: Your production WalletConnect v2 Project ID from [cloud.reown.com](https://cloud.reown.com).
+
+---
+
+## 3. Production Build
+
+To compile and optimize the application:
+
+```bash
+npm run build
+```
+
+### Production Optimizations Applied by Vite:
+- Dead-code elimination and tree-shaking.
+- Code-splitting into optimized asynchronous chunks.
+- Console log removal and asset minification.
+- Compiled production artifacts are emitted to the `public/` directory (configured via `outDir` in `vite.config.js`).
+
+---
+
+## 4. Hosting Options
+
+Because United Wallet is a client-side Single Page Application (SPA), the compiled output from the `public/` directory can be deployed to any static web host or CDN:
+
+### Deploying to Cloudflare Pages
+
+Cloudflare Pages provides global edge distribution with automatic HTTPS and DDoS protection.
+
+#### Option A: GitHub Integration (Recommended)
+1. Push your repository to GitHub (`https://github.com/unitednetwork-wallet/United-Network-Wallet`).
+2. In the Cloudflare Dashboard, navigate to **Compute (Workers) > Pages**.
+3. Select **Connect to Git** and choose the repository.
+4. Set Build Settings:
+   - **Framework Preset**: `Vite`
+   - **Build command**: `npm run build`
+   - **Build output directory**: `public`
+5. Add your environment variables in the Cloudflare Pages settings.
+6. Click **Save and Deploy**.
+
+#### Option B: Direct Upload via Wrangler CLI
+```bash
+npm run build
+npx wrangler pages deploy public --project-name united-network-wallet
+```
+
+### Other Static Hosting Providers
+You can deploy the contents of the build folder to **Vercel**, **Netlify**, **AWS S3 + CloudFront**, or **Nginx**. Ensure your web server routes all incoming SPA requests to `/index.html`.

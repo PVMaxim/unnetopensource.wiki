@@ -12,7 +12,7 @@
 
 > **checkAndSetVersionFromUrl**(`query`): `void`
 
-Defined in: [src/api/check-guards.ts:100](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L100)
+Defined in: [src/api/check-guards.ts:100](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L100)
 
 #### Parameters
 
@@ -30,7 +30,7 @@ Defined in: [src/api/check-guards.ts:100](https://gitlab.com/united-network-bank
 
 > **getCardVersion**(`input`): `null` \| [`cardVersionType`](constants-types.md#cardversiontype)
 
-Defined in: [src/api/check-guards.ts:78](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L78)
+Defined in: [src/api/check-guards.ts:78](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L78)
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Defined in: [src/api/check-guards.ts:78](https://gitlab.com/united-network-bank-
 
 > **getVersionFromUrl**(`query`): `null` \| `string`
 
-Defined in: [src/api/check-guards.ts:93](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L93)
+Defined in: [src/api/check-guards.ts:93](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L93)
 
 Validates if the given string is a specific format of a tag hash.
 
@@ -72,7 +72,7 @@ Card version if the url has it or null.
 
 > **isCardBroken**(): `boolean`
 
-Defined in: [src/api/check-guards.ts:55](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L55)
+Defined in: [src/api/check-guards.ts:55](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L55)
 
 Checks if the card is in a broken or inconsistent state.
 This occurs if one public key is initialized (valid and non-zero) while the other is not (zero-filled).
@@ -89,7 +89,7 @@ This occurs if one public key is initialized (valid and non-zero) while the othe
 
 > **isCardIsNew**(): `boolean`
 
-Defined in: [src/api/check-guards.ts:28](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L28)
+Defined in: [src/api/check-guards.ts:28](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L28)
 
 Checks if the card is new by verifying if its public keys are all zeros.
 A new card has not been initialized with a seed phrase.
@@ -106,7 +106,7 @@ A new card has not been initialized with a seed phrase.
 
 > **isCardRegistered**(): `boolean`
 
-Defined in: [src/api/check-guards.ts:39](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L39)
+Defined in: [src/api/check-guards.ts:39](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L39)
 
 Checks if the card has been registered and initialized.
 A registered card has valid, non-zero public keys.
@@ -123,7 +123,7 @@ A registered card has valid, non-zero public keys.
 
 > **isTagHash**(`url`): `boolean`
 
-Defined in: [src/api/check-guards.ts:74](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/check-guards.ts#L74)
+Defined in: [src/api/check-guards.ts:74](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/check-guards.ts#L74)
 
 Validates if the given string is a specific format of a tag hash.
 

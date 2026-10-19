@@ -12,7 +12,7 @@
 
 > **SlideSizesType** = `object`
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:5](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L5)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:5](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L5)
 
 #### Properties
 
@@ -20,25 +20,25 @@ Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:5](https://gitl
 
 > **endGap**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:9](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L9)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:9](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L9)
 
 ##### slideSizes
 
 > **slideSizes**: `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:6](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L6)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:6](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L6)
 
 ##### slideSizesWithGaps
 
 > **slideSizesWithGaps**: `number`[]
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:7](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L7)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:7](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L7)
 
 ##### startGap
 
 > **startGap**: `number`
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:8](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L8)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:8](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L8)
 
 ## Functions
 
@@ -46,7 +46,7 @@ Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:8](https://gitl
 
 > **SlideSizes**(`axis`, `containerRect`, `slideRects`, `slides`, `readEdgeGap`, `ownerWindow`): [`SlideSizesType`](#slidesizestype)
 
-Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/plugins/carousel/embla/components/SlideSizes.ts#L12)
+Defined in: [src/plugins/carousel/embla/components/SlideSizes.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/plugins/carousel/embla/components/SlideSizes.ts#L12)
 
 #### Parameters
 

@@ -10,7 +10,7 @@
 
 ### EtherScanHistory
 
-Defined in: [src/api/evm/providers/etherscan.ts:37](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/etherscan.ts#L37)
+Defined in: [src/api/evm/providers/etherscan.ts:37](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/etherscan.ts#L37)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/evm/providers/etherscan.ts:37](https://gitlab.com/united-ne
 
 > **new EtherScanHistory**(`args`): [`EtherScanHistory`](#etherscanhistory)
 
-Defined in: [src/api/evm/providers/etherscan.ts:44](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/etherscan.ts#L44)
+Defined in: [src/api/evm/providers/etherscan.ts:44](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/etherscan.ts#L44)
 
 ###### Parameters
 
@@ -46,7 +46,7 @@ Defined in: [src/api/evm/providers/etherscan.ts:44](https://gitlab.com/united-ne
 
 > **getNativeTransactions**(`owner`): `Promise`\<[`TransactionInfo`](../../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/evm/providers/etherscan.ts:52](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/etherscan.ts#L52)
+Defined in: [src/api/evm/providers/etherscan.ts:52](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/etherscan.ts#L52)
 
 ###### Parameters
 
@@ -66,7 +66,7 @@ Defined in: [src/api/evm/providers/etherscan.ts:52](https://gitlab.com/united-ne
 
 > **getTokenTransactions**(`args`): `Promise`\<[`TransactionInfo`](../../common.md#transactioninfo)[]\>
 
-Defined in: [src/api/evm/providers/etherscan.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/providers/etherscan.ts#L84)
+Defined in: [src/api/evm/providers/etherscan.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/providers/etherscan.ts#L84)
 
 ###### Parameters
 

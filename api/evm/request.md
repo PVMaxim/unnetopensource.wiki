@@ -10,7 +10,7 @@
 
 ### EvmRequest
 
-Defined in: [src/api/evm/request.ts:25](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L25)
+Defined in: [src/api/evm/request.ts:25](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L25)
 
 #### Implements
 
@@ -22,7 +22,7 @@ Defined in: [src/api/evm/request.ts:25](https://gitlab.com/united-network-bank-c
 
 > **new EvmRequest**(`args`): [`EvmRequest`](#evmrequest)
 
-Defined in: [src/api/evm/request.ts:32](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L32)
+Defined in: [src/api/evm/request.ts:32](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L32)
 
 ###### Parameters
 
@@ -54,7 +54,7 @@ Defined in: [src/api/evm/request.ts:32](https://gitlab.com/united-network-bank-c
 
 > `readonly` **chunks**: [`EvmRequestChunk`](#evmrequestchunk)[]
 
-Defined in: [src/api/evm/request.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L26)
+Defined in: [src/api/evm/request.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L26)
 
 ###### Implementation of
 
@@ -66,7 +66,7 @@ Defined in: [src/api/evm/request.ts:26](https://gitlab.com/united-network-bank-c
 
 > **estimateFee**(): `Promise`\<`string`\>
 
-Defined in: [src/api/evm/request.ts:81](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L81)
+Defined in: [src/api/evm/request.ts:81](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L81)
 
 ###### Returns
 
@@ -80,7 +80,7 @@ Defined in: [src/api/evm/request.ts:81](https://gitlab.com/united-network-bank-c
 
 > **send**(): `Promise`\<`string`\>
 
-Defined in: [src/api/evm/request.ts:86](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L86)
+Defined in: [src/api/evm/request.ts:86](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L86)
 
 ###### Returns
 
@@ -94,7 +94,7 @@ Defined in: [src/api/evm/request.ts:86](https://gitlab.com/united-network-bank-c
 
 > `static` **create**(`args`): `Promise`\<[`EvmRequest`](#evmrequest)\>
 
-Defined in: [src/api/evm/request.ts:50](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L50)
+Defined in: [src/api/evm/request.ts:50](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L50)
 
 ###### Parameters
 
@@ -120,7 +120,7 @@ Defined in: [src/api/evm/request.ts:50](https://gitlab.com/united-network-bank-c
 
 ### EvmRequestChunk
 
-Defined in: [src/api/evm/request.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L10)
+Defined in: [src/api/evm/request.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L10)
 
 #### Extends
 
@@ -132,7 +132,7 @@ Defined in: [src/api/evm/request.ts:10](https://gitlab.com/united-network-bank-c
 
 > **new EvmRequestChunk**(`args`): [`EvmRequestChunk`](#evmrequestchunk)
 
-Defined in: [src/api/request-chunks.ts:84](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L84)
+Defined in: [src/api/request-chunks.ts:84](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L84)
 
 ###### Parameters
 
@@ -160,7 +160,7 @@ Defined in: [src/api/request-chunks.ts:84](https://gitlab.com/united-network-ban
 
 > `readonly` **command**: [`CmdSignSecp256k1`](../card-io.md#cmdsignsecp256k1) \| [`CmdSignEd25519`](../card-io.md#cmdsigned25519)
 
-Defined in: [src/api/request-chunks.ts:10](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L10)
+Defined in: [src/api/request-chunks.ts:10](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L10)
 
 ###### Inherited from
 
@@ -170,7 +170,7 @@ Defined in: [src/api/request-chunks.ts:10](https://gitlab.com/united-network-ban
 
 > `readonly` `optional` **expectedPublicKey**: `string`
 
-Defined in: [src/api/request-chunks.ts:12](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L12)
+Defined in: [src/api/request-chunks.ts:12](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L12)
 
 ###### Inherited from
 
@@ -180,7 +180,7 @@ Defined in: [src/api/request-chunks.ts:12](https://gitlab.com/united-network-ban
 
 > `readonly` **hash**: `string`
 
-Defined in: [src/api/request-chunks.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L11)
+Defined in: [src/api/request-chunks.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L11)
 
 ###### Inherited from
 
@@ -194,7 +194,7 @@ Defined in: [src/api/request-chunks.ts:11](https://gitlab.com/united-network-ban
 
 > **get** **publicKey**(): `undefined` \| `string`
 
-Defined in: [src/api/request-chunks.ts:26](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L26)
+Defined in: [src/api/request-chunks.ts:26](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L26)
 
 ###### Returns
 
@@ -210,7 +210,7 @@ Defined in: [src/api/request-chunks.ts:26](https://gitlab.com/united-network-ban
 
 > **get** **signature**(): `undefined` \| `string`
 
-Defined in: [src/api/request-chunks.ts:30](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L30)
+Defined in: [src/api/request-chunks.ts:30](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L30)
 
 ###### Returns
 
@@ -226,7 +226,7 @@ Defined in: [src/api/request-chunks.ts:30](https://gitlab.com/united-network-ban
 
 > **buildCardRequest**(`args`): `Promise`\<`Uint8Array`\<`ArrayBufferLike`\>\>
 
-Defined in: [src/api/request-chunks.ts:42](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L42)
+Defined in: [src/api/request-chunks.ts:42](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L42)
 
 ###### Parameters
 
@@ -248,7 +248,7 @@ Defined in: [src/api/request-chunks.ts:42](https://gitlab.com/united-network-ban
 
 > `protected` **convertSignature**(`publicKey`, `signature`): `string`
 
-Defined in: [src/api/evm/request.ts:11](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L11)
+Defined in: [src/api/evm/request.ts:11](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L11)
 
 ###### Parameters
 
@@ -272,7 +272,7 @@ Defined in: [src/api/evm/request.ts:11](https://gitlab.com/united-network-bank-c
 
 > **getExpectedResponseSize**(): `number`
 
-Defined in: [src/api/request-chunks.ts:38](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L38)
+Defined in: [src/api/request-chunks.ts:38](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L38)
 
 ###### Returns
 
@@ -286,7 +286,7 @@ Defined in: [src/api/request-chunks.ts:38](https://gitlab.com/united-network-ban
 
 > `protected` **getPublicKey**(`keys`): `string`
 
-Defined in: [src/api/request-chunks.ts:94](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L94)
+Defined in: [src/api/request-chunks.ts:94](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L94)
 
 ###### Parameters
 
@@ -306,7 +306,7 @@ Defined in: [src/api/request-chunks.ts:94](https://gitlab.com/united-network-ban
 
 > **isSigned**(): `boolean`
 
-Defined in: [src/api/request-chunks.ts:34](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L34)
+Defined in: [src/api/request-chunks.ts:34](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L34)
 
 ###### Returns
 
@@ -320,7 +320,7 @@ Defined in: [src/api/request-chunks.ts:34](https://gitlab.com/united-network-ban
 
 > **processCardResponse**(`rawData`): `object`
 
-Defined in: [src/api/request-chunks.ts:51](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/request-chunks.ts#L51)
+Defined in: [src/api/request-chunks.ts:51](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/request-chunks.ts#L51)
 
 ###### Parameters
 
@@ -354,7 +354,7 @@ Defined in: [src/api/request-chunks.ts:51](https://gitlab.com/united-network-ban
 
 > **convertSignatureForEvm**(`args`): `string`
 
-Defined in: [src/api/evm/request.ts:105](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L105)
+Defined in: [src/api/evm/request.ts:105](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L105)
 
 #### Parameters
 
@@ -382,7 +382,7 @@ Defined in: [src/api/evm/request.ts:105](https://gitlab.com/united-network-bank-
 
 > **evmNormalizeAddress**(`address`): `string`
 
-Defined in: [src/api/evm/request.ts:139](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/evm/request.ts#L139)
+Defined in: [src/api/evm/request.ts:139](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/evm/request.ts#L139)
 
 #### Parameters
 

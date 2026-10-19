@@ -12,7 +12,7 @@
 
 > **createManager**(`args`): [`BlockchainManager`](common.md#blockchainmanager)
 
-Defined in: [src/api/factory.ts:33](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/factory.ts#L33)
+Defined in: [src/api/factory.ts:33](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/factory.ts#L33)
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Defined in: [src/api/factory.ts:33](https://gitlab.com/united-network-bank-card/
 
 > **createPriceProvider**(`args`): [`PriceProvider`](pricing.md#priceprovider)
 
-Defined in: [src/api/factory.ts:16](https://gitlab.com/united-network-bank-card/united-noncustodial-frontend/-/blob/b8963890b2e11a1a7cc9dd8a669478f31fcd99ad/src/api/factory.ts#L16)
+Defined in: [src/api/factory.ts:16](https://github.com/unitednetwork-wallet/United-Network-Wallet/blob/main/src/api/factory.ts#L16)
 
 #### Parameters
 
