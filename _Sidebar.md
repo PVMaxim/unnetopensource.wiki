@@ -24,6 +24,7 @@
 * [URL-based authorization](authorization-page-url)
 * [Seed phrase generation](seed-phrase-generation)
 * [Card seed recovery](restore-phrase-generation)
+* [WalletConnect integration](wallet-connect)
 
 #### Tokens & Swaps
 * [Tokens list & Balances](tokens-list)
