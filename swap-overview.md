@@ -1,92 +1,194 @@
-# Swap API Functionality
+# Swap Overview
 
-The architecture, data structures, and usage of the Swap API within the United non-custodial ecosystem. The Swap API facilitates token exchanges by aggregating liquidity from various DEXs via serverless endpoints.
+The Swap module in United Network is a high-performance, multi-provider token exchange and cross-chain bridging subsystem. It aggregates liquidity across decentralized exchanges (DEXs) and bridging protocols in parallel, automatically selecting the most cost-effective and optimal route for the user.
 
-## 1. Dependencies
+In line with the wallet's non-custodial architecture, private keys never leave the secure element of the physical **United Network NFC Smart Card**. The swap service layer only constructs **unsigned** transaction payloads, while signing is performed strictly on-card via **FIDO** (WebAuthn) or **WebNFC**.
 
-The Swap API relies on a distributed serverless infrastructure to ensure low latency and high availability, optimized for mobile NFC interactions.
+---
 
--   **Blockchain Interaction**: Multi-chain RPC Infrastructure.
--   **Liquidity Sources**: Integrated DEX Aggregators (Web3 Services Layer).
--   **Frontend Integration**: React Native / Web (via NFC Tap flows).
+## Key Features
 
-## 2. Data Structures
+- **Multi-Provider Liquidity Aggregation**: Simultaneously queries multiple decentralized exchanges and cross-chain bridges in parallel using `Promise.allSettled`.
+- **Automated Route Optimization**: Employs a three-tier quote ranking algorithm (`chooseQuote`) prioritizing specialized routes (such as Omniston for TON), lowest minimum deposit requirements, and highest net output return (`toTokenAmount`).
+- **Hardware-Enforced Security**: The swap engine constructs raw unsigned transaction payloads; cryptographic signing is isolated inside the physical NFC Smart Card.
+- **Broad Multi-Chain Coverage**: Supports 12+ blockchains across EVM, UTXO, TVM, and custom architectures, with automatic handling of ERC-20 approval workflows.
+- **Unified Transaction History**: Aggregates and normalizes historical swap orders from all 9 providers into a single unified data model with background auto-polling.
 
-The API primarily deals with Quotes and Transaction payloads.
+---
 
-### `SwapQuoteRequest`
-Parameters required to fetch a potential trade.
--   `chainId`: ID of the blockchain (e.g., 1 for Ethereum).
--   `tokenIn`: Address of the token to sell.
--   `tokenOut`: Address of the token to buy.
--   `amount`: Amount of `tokenIn` in wei/atomic units.
--   `slippage`: Max acceptable slippage percentage.
+## Architecture & Core Components
 
-### `SwapQuoteResponse`
-The estimated result of a trade.
--   `quoteId`: Unique identifier for the quote (valid for a limited duration).
--   `amountOut`: Estimated amount of `tokenOut` to receive.
--   `priceImpact`: Estimated price impact of the trade.
--   `route`: Array of hops/pools used for the swap.
--   `gasEstimate`: Estimated network fee.
+At the center of the subsystem is `CoreSwapService` (`src/api/swap/services/core.ts`), a singleton orchestrator that manages provider instances, routes quotes, delegates transaction construction, and aggregates historical data.
 
-### `SwapTransaction`
-The constructed transaction data ready for signing.
--   `to`: The router/aggregator contract address.
--   `data`: Calldata for the swap execution.
--   `value`: Native token value (if applicable).
--   `gasLimit`: Recommended gas limit.
+```
+CoreSwapService (src/api/swap/services/core.ts)
+├── getTokens()                — Returns token definitions from swap-tokens.json manifest
+├── getQuote()                 — Queries all eligible providers in parallel and selects the best route
+├── createPrepareTransaction() — Constructs fee-estimation transaction payload (no real order)
+├── createTransaction()        — Delegates unsigned transaction payload construction to winning provider
+└── getSwapHistory()           — Aggregates and normalizes swap history across all 9 providers
+```
 
-## 3. Functions
+### Module File Layout
 
-These functions represent the core API endpoints exposed via Cloudflare Workers.
+```
+src/api/swap/
+├── configs.ts               — Route priorities, default tokens, approval exceptions, slippage
+├── constants-types.ts       — SWAP_SERVICES, SWAP_CHAINS enums
+├── types.ts                 — ISwapService, SwapToken, QuoteResponse, HistoryTransaction
+├── manifests/
+│   └── swap-tokens.json     — Static list of supported tokens and contract addresses
+├── services/
+│   ├── core.ts              — CoreSwapService orchestrator
+│   ├── bridgers.ts          — Bridgers cross-chain aggregator
+│   ├── omnibridge.ts        — OmniBridge specialized ETH USDT exit provider
+│   ├── changelly.ts         — Changelly exchange service
+│   ├── web3world.ts         — Web3World Venom native DEX
+│   ├── oneInch.ts           — 1inch Classic EVM aggregator
+│   ├── oneInchFusionV1.ts   — 1inch Fusion V1 (Solana)
+│   ├── oneInchFusionV2.ts   — 1inch Fusion V2 (EVM Limit Orders)
+│   ├── oneInchFusionPlus.ts — 1inch Fusion Plus (Cross-Chain Atomic Swaps)
+│   └── omniston.ts          — Omniston TON aggregator (STON.fi & DeDust)
+└── utils/
+    ├── quote.ts             — chooseQuote selection algorithm
+    ├── serviceStatuses.ts   — Unified status normalizer (getHistoryStatus)
+    └── address.ts           — EVM, Solana, Venom, TON address validators
+```
 
-### `getQuote(request: SwapQuoteRequest): Promise<SwapQuoteResponse>`
-Aggregates prices from multiple DEXs and returns the best execution path.
--   **Input**: `SwapQuoteRequest`
--   **Output**: `SwapQuoteResponse`
--   **Implementation**: Queries connected DEX aggregators in parallel and filters for the best output amount after fees.
+---
 
-### `buildTransaction(quoteId: string, userAddress: string): Promise<SwapTransaction>`
-Generates the executable transaction data for a selected quote.
--   **Input**: `quoteId` (from `getQuote`), `userAddress` (sender).
--   **Output**: `SwapTransaction`
--   **Implementation**: Fetches the calldata from the selected aggregator API, validating parameters against the original quote to prevent front-running/slippage anomalies.
+## Supported Networks & Approval Rules
 
-## 4. Implementation Details
+Supported swap networks are defined in `SWAP_CHAINS` (`src/api/constants-types.ts`):
 
-The Swap API is designed as a non-custodial layer. It does not hold user funds.
+| Key | Blockchain | Architecture / Model | Approval Required |
+|:---|:---|:---|:---|
+| `ETH` | Ethereum | EVM Layer-1 | Yes (ERC-20) |
+| `BSC` | BNB Smart Chain | EVM Layer-1 | Yes (BEP-20) |
+| `TRON` | Tron | TVM | Yes (TRC-20) |
+| `TON` | TON (The Open Network) | TON Actor Model | **No** |
+| `SOLANA` | Solana | High-throughput Layer-1 | **No** |
+| `BTC` | Bitcoin | UTXO | **No** |
+| `AVALANCHE` | Avalanche C-Chain | EVM | Yes (ERC-20) |
+| `BASE` | Base | EVM Layer-2 (OP Stack) | Yes (ERC-20) |
+| `ARBITRUM` | Arbitrum One | EVM Layer-2 (Optimistic) | Yes (ERC-20) |
+| `POLYGON` | Polygon PoS | EVM Sidechain | Yes (ERC-20) |
+| `VENOM` | Venom | TVM Mesh Network | **No** |
+| `XRP` | XRP Ledger | Rippled Ledger | **No** |
 
-1.  **Serverless Proxy**: Cloudflare Workers act as a secure proxy between the client and Web3 providers, hiding API keys and managing rate limits.
-2.  **Global CDN**: Content delivery is optimized via Cloudflare's global network to reduce latency during the "tap-to-swap" NFC flow.
-3.  **Security**:
-    -   **Transaction Validation**: The API validates transaction parameters before sending them to the client to ensure they match the user's intent.
-    -   **Non-Custodial**: The API only constructs unsigned transactions. Signing is performed strictly on the client side (via NFC hardware).
+### Networks Exempt from Approval
 
-## 5. Usage Example
+Certain non-EVM blockchains do not follow the standard ERC-20 approve pattern:
 
-The following example demonstrates how to fetch a quote and execute a swap using the Swap API and the NFC Interaction handler.
+```typescript
+// src/api/swap/configs.ts
+export const SWAP_CHAINS_NOT_NEEDING_APPROVAL = [
+  SWAP_CHAINS.TON,
+  SWAP_CHAINS.SOLANA,
+  SWAP_CHAINS.VENOM,
+  SWAP_CHAINS.XRP,
+];
+```
 
-```javascript
-import { getQuote, buildTransaction } from './api/swap';
-import { nfcHandlerWindow } from './ui/nfcHandler';
+For all other chains, if `fromToken.address !== SWAP_NATIVE_ADDRESS`, an ERC-20 `approve` transaction must be executed if the current allowance is less than the swap input amount.
 
-async function performSwap(tokenIn, tokenOut, amount, userAddress, userPin) {
-  // 1. Get a Quote
-  const quote = await getQuote({
-    chainId: 1,
-    tokenIn: tokenIn.address,
-    tokenOut: tokenOut.address,
-    amount: amount,
-    slippage: 0.5
+---
+
+## End-to-End Swap Lifecycle
+
+```
+[User Selects Pair & Amount]
+           │
+           ▼
+[Filter Providers via checkDirection()]
+           │
+           ▼
+[Fetch Quotes in Parallel via Promise.allSettled()]
+           │
+           ▼
+[Select Best Quote via chooseQuote()]
+           │
+           ▼
+[Check ERC-20 Approval Allowance (if EVM)] ──(If Needed)──> [Execute Approve via NFC Card]
+           │
+           ▼
+[Construct Unsigned Tx via createTransaction()]
+           │
+           ▼
+[Sign Raw Chunks via Physical NFC Card (FIDO/WebNFC)]
+           │
+           ▼
+[Broadcast Transaction to Target Blockchain]
+           │
+           ▼
+[Upload Tx Hash (Bridgers/OmniBridge) & Track History]
+```
+
+---
+
+## Documentation Subsections
+
+Detailed specifications are organized into the following guides:
+
+- [Swap Token List](swap-tokens) — Supported tokens manifest, `SwapToken` schema, default addresses, and network filtering.
+- [Swap Services & Providers](swap-services) — Specification for all 9 integrated providers, `ISwapService` interface, and routing priorities.
+- [Quotes & Transaction Execution](swap-quote-transaction) — Parallel quote aggregation, selection logic, approval checks, and hardware card signing.
+- [Swap Transaction History](swap-history) — Multi-provider history retrieval, smart address routing, on-chain TON trace parsing, and status normalization.
+
+---
+
+## Usage Example
+
+### Basic End-to-End Swap Execution
+
+```typescript
+import coreSwapService from '@/api/swap/services/core';
+import { INITIAL_SLIPPAGE, SWAP_CHAINS_NOT_NEEDING_APPROVAL } from '@/api/swap/configs';
+
+async function executeSwapFlow(fromToken, toToken, amount, userAddress, cardKeys) {
+  const abortController = new AbortController();
+
+  // 1. Fetch competing quotes across all supporting providers
+  const quote = await coreSwapService.getQuote(
+    {
+      fromToken,
+      toToken,
+      amount,
+      accountAddress: userAddress,
+      slippage: INITIAL_SLIPPAGE,
+    },
+    abortController.signal
+  );
+
+  console.log(`Winning DEX Provider: ${quote.txData.dex}`);
+  console.log(`Expected Output: ${quote.txData.toTokenAmount} ${toToken.symbol}`);
+
+  // 2. Handle ERC-20 approval for EVM chains if required
+  if (
+    !SWAP_CHAINS_NOT_NEEDING_APPROVAL.includes(fromToken.chain) &&
+    quote.txData.contractAddress
+  ) {
+    // Check and trigger token.approve() if current allowance is insufficient
+  }
+
+  // 3. Build the unsigned transaction payload
+  const { tx, orderId } = await coreSwapService.createTransaction({
+    fromToken,
+    toToken,
+    fromAmount: amount,
+    amountOutMin: quote.txData.amountOutMin,
+    fromProvider: fromToken.chain,
+    toProvider: toToken.chain,
+    slippage: String(INITIAL_SLIPPAGE),
+    publicKeyCard: cardKeys,
+    quote: quote.txData.quote, // Omniston-specific quote payload
   });
 
-  // 2. Build the Transaction
-  const swapTx = await buildTransaction(quote.quoteId, userAddress);
+  // 4. Sign via physical United Card and broadcast
+  // tx.send() invokes the NFC / FIDO signing workflow
+  const txHash = await tx.send();
+  console.log(`Swap submitted with transaction hash: ${txHash}`);
 
-  // 3. Execute via NFC (Signing)
-  // The nfcHandlerWindow manages the chunking and card communication
-  // See NFC_INTERACTION.md for details on the request object structure
-  await nfcHandlerWindow.nfcProgressChunksHandler(swapTx, userPin, true);
+  return { txHash, orderId };
 }
 ```
