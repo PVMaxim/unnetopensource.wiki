@@ -24,15 +24,19 @@
 * [URL-based authorization](authorization-page-url)
 * [Seed phrase generation](seed-phrase-generation)
 * [Card seed recovery](restore-phrase-generation)
-* [WalletConnect integration](wallet-connect)
 
-#### Tokens & Swaps
+#### Tokens & Balances
 * [Tokens list & Balances](tokens-list)
 * [Tokens search & Custom tokens](tokens-search)
 * [Sending tokens](send-tokens)
 * [Transaction history](send-tokens-history)
+
+#### Swap & DEX Aggregation
 * [Swap Overview](swap-overview)
 * [Swap Token List](swap-tokens)
 * [Swap Services & Providers](swap-services)
 * [Quotes & Transactions](swap-quote-transaction)
 * [Swap History](swap-history)
+
+#### WalletConnect & dApps
+* [WalletConnect v2 Integration](wallet-connect)
