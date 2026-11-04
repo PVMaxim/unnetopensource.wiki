@@ -1,12 +1,12 @@
 # Environment Setup & Configuration
 
-This guide explains the environment configuration required to run and deploy the United Wallet frontend.
+This guide explains the environment configuration, environment variables, and internal session storage keys used in the United Wallet open-source frontend.
 
 ---
 
-## Environment Variables (.env)
+## 1. Environment Variables (`.env`)
 
-The application uses Vite environment variables defined in a `.env` file in the project root. To create your environment file, copy the provided `.env.example`:
+The application loads environment variables via Vite from `.env` in the repository root. Create your environment file from the template:
 
 ```bash
 cp .env.example .env
@@ -14,26 +14,48 @@ cp .env.example .env
 
 ### Configuration Parameters
 
-| Variable | Required | Description |
-| :--- | :--- | :--- |
-| `UNITED_CARDS_KEY` | Yes | Master secret key used for client-side PBKDF2 key derivation to encrypt/decrypt sensitive card session data in browser local storage via WebCrypto (AES-CBC). |
-| `UNITED_CARDS_IV_KEY` | Yes | Fallback Initialization Vector string used for legacy decryption fallback. |
-| `UNITED_CONNECT_PROJECT_ID` | Yes | WalletConnect v2 Cloud Project ID (get one free at [cloud.reown.com](https://cloud.reown.com) or [cloud.walletconnect.com](https://cloud.walletconnect.com)). |
-| `VITE_WALLET_CONNECT_URL` | Optional | Custom WalletConnect pairing origin (defaults to `window.location.origin`). |
+| Variable | Required | Default / Example | Purpose |
+| :--- | :---: | :--- | :--- |
+| `UNITED_CONNECT_PROJECT_ID` | **Yes** | `<reown_project_id>` | WalletConnect v2 Cloud Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)). Required for dApp connectivity. |
+| `UNITED_CARDS_KEY` | Optional | `example-dev-card-encryption-key-change-in-production` | Master secret key used for client-side PBKDF2 key derivation for **legacy `localStorage` decryption & migration**. |
+| `UNITED_CARDS_IV_KEY` | Optional | `example-iv-fallback-32-chars-long!` | Initialization Vector string used for legacy decryption fallback. |
+| `VITE_WALLET_CONNECT_URL` | Optional | `window.location.origin` | Custom WalletConnect pairing origin / relay proxy URL. |
+
+> [!NOTE]
+> In the new cryptographic architecture, **`UNITED_CARDS_KEY` and `UNITED_CARDS_IV_KEY` are only used as fallback decryption keys during migration**. All active wallet credentials, balances, and settings are encrypted directly inside **IndexedDB** using browser-generated, non-extractable **AES-GCM (256-bit)** keys (`masterKey`). Active data no longer depends on static build-time secrets.
 
 ---
 
-## Local Storage Encryption Architecture
+## 2. Ephemeral Storage Keys (Internal Session Keys)
 
-The application is strictly non-custodial:
-1. Private keys and session tokens never leave the user's device unencrypted.
-2. Sensitive card metadata stored in `localStorage` is encrypted client-side using `WebCrypto` (AES-CBC with PBKDF2 salt derivation derived from `UNITED_CARDS_KEY`).
-3. In production, ensure `UNITED_CARDS_KEY` is set to a strong, random 32+ character passphrase.
+The wallet does not store unencrypted keys or seeds in `.env` or persistent disk. For sensitive operations (PIN caching and mnemonic creation), the application generates dynamic split-secret tokens in tab-isolated `sessionStorage`.
+
+These are internal constants defined in code and are **not** configured in `.env`:
+
+| Key Constant | Storage Key Identifier | Defined In | Purpose & Security Scope |
+| :--- | :--- | :--- | :--- |
+| `PIN_SESSION_KEY_NAME` | `'UNITED_PIN_SESSION_KEY'` | `src/api/pin-session-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` for PIN caching. Closing the browser tab destroys this token, rendering the cached PIN mathematically unrecoverable. |
+| `PIN_SESSION_INSTANCE_ID` | `'UNITED_PIN_INSTANCE_ID'` | `src/api/pin-session-vault.ts` | Unique tab instance UUID ensuring duplicate tabs cannot hijack the active PIN session. |
+| `SESSION_KEY_NAME` | `'UNITED_ONBOARDING_KEY'` | `src/api/onboarding-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` protecting the 12-word seed phrase during card onboarding (15-minute TTL). |
+| `SESSION_INSTANCE_ID` | `'UNITED_ONBOARDING_INSTANCE_ID'` | `src/api/onboarding-vault.ts` | Unique tab instance UUID isolating the onboarding session to the initial registration window. |
 
 ---
 
-## Vite Server Configuration (`vite.config.js`)
+## 3. Vite Server Configuration (`vite.config.js`)
 
-* **Default Port**: `8080` (or `8081` if busy).
-* **Host**: `0.0.0.0` (accessible across local network devices, essential for testing with mobile phones).
-* **Manifests Proxy**: Development server proxies manifest requests to avoid CORS issues when testing remote blockchain endpoints.
+* **Port**: `8080`.
+* **Host**: `true` (listens on `0.0.0.0`, enabling local network testing with physical mobile devices).
+* **Manifests Proxy**: Proxies `/manifests` to `https://united.network` to resolve relative token list URLs (e.g. `"/manifests/ethereum-tokens.json"`) during local development without hosting token JSON files locally:
+  ```javascript
+  server: {
+    port: 8080,
+    host: true,
+    proxy: {
+      '/manifests': {
+        target: "https://united.network",
+        changeOrigin: true,
+        secure: false,
+      },
+    },
+  }
+  ```

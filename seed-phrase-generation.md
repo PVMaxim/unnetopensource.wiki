@@ -1,61 +1,93 @@
 # Seed Phrase Generation
 
-Process and functions involved in generating and deriving cryptographic seeds from mnemonic phrases within the Non-Custodial Application. Seed phrases are a critical component of hierarchical deterministic (HD) wallets, providing a human-readable backup for cryptographic keys.
+Process and functions for generating 12-word mnemonic phrases and deriving the master seed to initialize the hardware security card in the United Non-Custodial Wallet.
 
 ---
 
-## 1. Introduction to Seed Phrases
+## Core Functions (`src/api/mnemonic.ts`)
 
-A seed phrase (or mnemonic phrase) is a sequence of 12 words that serves as a master key for a cryptocurrency wallet. It is generated using a standardized algorithm BIP-39 and can be used to deterministically derive all private keys and addresses within a wallet. This makes it the single most important piece of information for recovering or backing up a wallet.
+The wallet uses two functions to handle mnemonic phrases and seed derivation using `ethers.HDNodeWallet`:
 
-In this application, the seed phrase is generated and then used to derive a cryptographic seed, which is subsequently used to initialize the hardware security card.
+### `generateMnemonic(): string[]`
 
----
+Generates a new random 12-word mnemonic phrase.
 
-## 2. Core Functions
+- **Description**: Uses `ethers.HDNodeWallet.createRandom(undefined, "m/44'/396'/0'/0/0")` to generate a 12-word BIP-39 mnemonic.
+- **Parameters**: None.
+- **Returns**: `string[]` — An array of 12 English words.
+- **Throws**: `UniError("INTERNAL_ERROR", "Failed to generate mnemonic")` if wallet creation fails or word count is not 12.
 
-The seed phrase generation and derivation process relies on two primary functions:
+### `deriveSeedFromMnemonic(phrase: string): string`
 
-### `generateMnemonic()`
+Derives the 32-byte private key from a 12-word mnemonic phrase.
 
-This function is responsible for creating a new, random mnemonic phrase.
-
--   **Description**: Generates a new 12-word mnemonic phrase according to the BIP-39 standard. The words are selected from a predefined wordlist.
--   **Parameters**: None.
--   **Returns**: `string[]` - An array of 12 words, representing the mnemonic phrase.
--   **Usage**: This function should be called when a new wallet is being set up or a new card is being registered, requiring a fresh seed.
-
-### `deriveSeedFromMnemonic(mnemonicString)`
-
-This function takes a mnemonic phrase and converts it into a cryptographic seed.
-
--   **Description**: Derives a 512-bit (64-byte) cryptographic seed from a given mnemonic phrase string. This process typically involves a key derivation function like PBKDF2, using the mnemonic as the password and a fixed salt.
--   **Parameters**:
-    -   `mnemonicString`: `string` - The space-separated 12-word mnemonic phrase.
--   **Returns**: `Uint8Array` - A `Uint8Array` containing the 64-byte derived seed.
--   **Usage**: The derived seed is then used to initialize the hardware security card, ensuring that the card's keys are deterministically linked to the user's seed phrase.
+- **Description**: Derives an HD wallet node at path `m/44'/396'/0'/0/0` using `ethers.HDNodeWallet.fromPhrase(phrase, undefined, derivationPath)`. It extracts `wallet.privateKey.toLowerCase()`, validates the 32-byte hex format (`/^0x[a-f0-9]{64}$/`), and strips the `0x` prefix.
+- **Parameters**:
+  - `phrase`: `string` — The space-separated 12-word mnemonic string.
+- **Returns**: `string` — A 64-character hexadecimal string representing the 32-byte private key (seed) without the `0x` prefix.
+- **Throws**: `UniError("INVALID_ARGUMENT", "Invalid mnemonic")` if phrase validation fails; `UniError("INTERNAL_ERROR", ...)` if seed formatting fails.
 
 ---
 
-## 3. Usage Example
+## Wallet Implementation Flow
 
-Here’s how you would typically use these functions to generate a seed phrase and derive a master key for a new card registration process.
+In `src/pages/SeedPhrase.vue`, seed phrase generation and hardware card initialization are integrated into the onboarding flow:
 
-```javascript
-// Assuming '@/api/mnemonic' contains the generateMnemonic and deriveSeedFromMnemonic functions
-
+```typescript
+import { ref, computed } from 'vue';
+import { useStore } from 'vuex';
+import { useRouter } from 'vue-router';
 import { generateMnemonic, deriveSeedFromMnemonic } from '@/api/mnemonic';
+import { CmdInit } from '@/api/card-io';
 
-// 1. Generate a new 12-word mnemonic phrase
-const seedPhrasesArray = generateMnemonic();
-console.log('Generated Mnemonic Phrase:', seedPhrasesArray.join(' '));
-// Example output: "word1 word2 word3 word4 word5 word6 word7 word8 word9 word10 word11 word12"
+const store = useStore();
+const router = useRouter();
 
-// 2. Join the array of words into a single space-separated string
-const seedPhrasesString = seedPhrasesArray.join(' ');
+// 1. Generate mnemonic on setup and save in Vuex state
+const seedPhrasesArray = ref<string[]>(generateMnemonic());
+await store.dispatch('user/setSeedPhrase', seedPhrasesArray.value);
 
-// 3. Derive the cryptographic seed from the mnemonic string
-const derivedSeed = deriveSeedFromMnemonic(seedPhrasesString);
-console.log('Derived Seed (Uint8Array):', derivedSeed);
-// Example output: Uint8Array(64) [123, 45, 67, ..., 89] (a 64-byte array)
+// 2. Derive 32-byte hex seed (private key) for card initialization
+const seedPhrasesString = computed(() => seedPhrasesArray.value.join(' '));
+const seedPhrasesDerive = computed(() => {
+  if (seedPhrasesArray.value.length === 12) {
+    return deriveSeedFromMnemonic(seedPhrasesString.value);
+  }
+  return undefined;
+});
 
+// 3. Write seed and user PIN to card secure element via CmdInit
+async function writeSeedToCard(pin: string, nfcHandler: any) {
+  if (!seedPhrasesDerive.value) {
+    throw new Error('Seed derivation failed');
+  }
+
+  const signRequestPrepare = await CmdInit.buildRequest({
+    seed: seedPhrasesDerive.value, // 64-character hex string
+    keys: store.state.user.publicKeyCard,
+    pin,
+  });
+
+  const result = await nfcHandler.nfcProgressHandler(signRequestPrepare, CmdInit, false);
+
+  if (result?.errorCode === 0 && result?.keys?.ed25519) {
+    // 4. Verify that card public keys match session or safely clear stale state
+    await isTheSamePublicKey(result.keys);
+    await store.dispatch('user/setPublicKeyCard', result.keys);
+    if (result.keys.ioPublicKey) {
+      await store.dispatch('user/setPinPublicKey', result.keys.ioPublicKey);
+    }
+    await store.dispatch('user/setRegistered', true);
+    await store.dispatch('user/resetSeedPhrase');
+    router.push({ name: 'dashboard' });
+  }
+}
+```
+
+---
+
+## UI Safeguards and Clipboard Handling
+
+- **Browser Translation Prevention**: Mnemonic word tags enforce `translate="no"` attributes to stop automated browser translation engines from corrupting BIP-39 mnemonic terminology.
+- **Copy to Clipboard**: `copyToClip` copies the space-separated string (`seedPhrasesString.value`) using `navigator.clipboard.writeText`.
+- **Text Selection Protection**: The word grid applies `user-select: none; -webkit-user-select: none;` styles to prevent accidental selection and clipboard tampering.

@@ -1,103 +1,70 @@
+# Check Smart Card Public Keys & Guards
+
+Utility functions (`src/api/check-guards.ts`) for evaluating hardware card status and routing users based on public key state.
+
 ---
-title: checkGuards
+
+## 1. Overview
+
+These guards inspect the card's public keys in `store.state.user.publicKeyCard` to determine whether the card is:
+- **New** (uninitialized; zero-filled keys).
+- **Registered** (initialized with valid non-zero secp256k1 and ed25519 keys).
+- **Broken** (inconsistent state where one key is initialized and the other is zero-filled).
+
+The guards direct application routing during authorization in `src/pages/Authorization.vue`.
+
 ---
-# Check Smart card public keys
 
-The set of utility functions (guards) for determining the status of a user's hardware card. These functions read the card's public keys from the Browser local store and evaluate them to check if the card is new, already registered, or in an inconsistent "broken" state.
+## 2. Exported Functions
 
-The primary purpose of these guards is to direct the application flow, especially during the authorization process, ensuring the user is sent to the correct screen (e.g., registration, wallet, or an error page) based on the card's state.
+### `isCardIsNew(): boolean`
+- **Description**: Verifies if both `secp256k1` (66 hex zeros) and `ed25519` (64 hex zeros) public keys are uninitialized.
+- **Returns**: `true` if the card is new, requiring seed phrase creation.
 
-## 1. Dependencies
+### `isCardRegistered(): boolean`
+- **Description**: Validates that both `secp256k1` and `ed25519` public keys are non-zero hex strings of valid length (66 and 64 characters respectively).
+- **Returns**: `true` if the card has completed registration and is ready for wallet operations.
 
-- **`import { store } from @/store`**: The application's central Vuex store. The guards specifically access `store.state.publicKeyCard` to retrieve the card's public keys.
+### `isCardBroken(): boolean`
+- **Description**: Detects an inconsistent hardware state where one key is initialized while the other remains zero-filled (e.g., if card initialization was interrupted).
+- **Returns**: `true` if keys are mismatched.
 
+### `isTagHash(url: string): boolean`
+- **Description**: Validates whether a URL path parameter matches the 134-character hex string format used for NDEF NFC URL authorization.
 
-## 2. Data Structures
+### `getCardVersion(input: string): cardVersionType | null`
+- **Description**: Matches a version string or URL query key against `cardVersionHistory` to resolve the hardware firmware version.
 
-### `PublicKeyCard` Interface
+### `getVersionFromUrl(query: object): string | null`
+- **Description**: Extracts the card version key matching `/[v][0-9]{1,6}$/` from the route query parameters.
 
-To ensure type safety when accessing the store, the module defines the shape of the public key object.
+### `checkAndSetVersionFromUrl(query: object): void`
+- **Description**: Extracts and commits the card version to the store (`settings/setCardVersion`) when entering the application via an NFC URL tap.
+
+---
+
+## 3. Usage Example
+
+In `src/pages/Authorization.vue`, the guards evaluate the card state following an NFC read:
 
 ```typescript
-interface PublicKeyCard {
-  secp256k1?: string | null;
-  ed25519?: string | null;
+import { useRouter } from 'vue-router';
+import { isCardIsNew, isCardRegistered, isCardBroken } from '@/api/check-guards';
+
+const router = useRouter();
+
+function handleCardRouting() {
+  if (isCardIsNew()) {
+    // New uninitialized card -> route to seed phrase generation
+    router.push({ name: 'seed-phrase' });
+  } else if (isCardRegistered()) {
+    // Fully registered card -> route to main dashboard
+    router.push({ name: 'dashboard' });
+  } else if (isCardBroken()) {
+    // Inconsistent card state -> notify user of broken card state
+    throw new Error('Card Error', {
+      cause: { errorSubtitle: 'Card public keys are in an invalid or interrupted state.' }
+    });
+  }
 }
 ```
-
-- **`secp256k1`**: An optional 66-character hexadecimal string representing the secp256k1 public key.
-- **`ed25519`**: An optional 64-character hexadecimal string representing the ed25519 public key.
-
-
-## 3. Exported Functions
-
-### `isCardIsNew()`
-
-- **Description**: Checks if the card is in a "new" state, meaning it has not yet been initialized with a seed phrase.
-- **Logic**: It verifies if both the `secp256k1` and `ed25519` public keys consist entirely of zeros.
-- **Returns**: `boolean` - `true` if the card is new, `false` otherwise.
-
-
----
-
-### `isCardRegistered()`
-
-- **Description**: Checks if the card has been successfully registered and contains valid, non-zero public keys.
-- **Logic**: It verifies that both public keys are valid hexadecimal strings of the correct length and are **not** zero-filled.
-- **Returns**: `boolean` - `true` if the card is registered and valid, `false` otherwise.
-
-
----
-
-### `isCardBroken()`
-
-- **Description**: Detects an inconsistent or "broken" state. This typically occurs if the card initialization process was interrupted, leaving one key written but not the other.
-- **Logic**: It returns `true` if one of the public keys is initialized (valid and non-zero) while the other is still zero-filled.
-- **Returns**: `boolean` - `true` if the card is in a broken state, `false` otherwise.
-
-
----
-
-### `isTagHash(url: string)`
-
-- **Description**: A general utility function to validate if a given string matches the format of a specific 134-character tag hash. This function is not directly related to card state but is included as a format validator.
-- **Parameters**:
-  - `url: string`: The input string to validate.
-- **Logic**: Uses a regular expression to check if the string consists of exactly 134 hexadecimal characters (`[0-9a-fA-F]`).
-- **Returns**: `boolean` - `true` if the string is a valid tag hash, `false` otherwise.
-
-
-## 4. Implementation Details
-
-### Performance
-
-For efficiency, the module pre-compiles all regular expressions into `const` variables. This is more performant than creating new regex objects on each function call, as the compilation happens only once when the module is first loaded.
-
-### Null Safety
-
-The functions safely handle `null` or `undefined` public key values that might come from the store. The nullish coalescing operator (`?? ''`) is used to provide an empty string as a default, preventing runtime errors when testing against regular expressions.
-
-## 5. Usage Example
-
-The primary consumer of these guards is the `Authorization.vue` component, which uses them to route the user after a card has been read.
-
-```typescript
-import { isCardRegistered, isCardIsNew, isCardBroken } from '@/api/checkGuards.ts';
-
-// ... inside an async function after reading the card's public keys ...
-
-if (isCardIsNew()) {
-  // The card is new. Redirect to the registration page to create a seed phrase.
-  router.push({ name: 'register-card' });
-}
-
-if (isCardRegistered() && !isCardIsNew()) {
-  // The card is fully registered. Proceed to the main dashboard.
-  router.push({ name: 'wallet' });
-} else if (isCardBroken()) {
-  // The card is in an inconsistent state. Show an error to the user.
-  throw new Error('Card error', { cause: { errorSubtitle: "Not valid public keys." } });
-}
-```
-
-This logic ensures a robust authorization flow by handling all possible card states.

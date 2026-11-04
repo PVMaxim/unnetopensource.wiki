@@ -1,122 +1,168 @@
-# Interaction with a Smart card via NFC and FIDO.
-Component designed to handle interactions with Smart card via NFC by WebNFC or FIDO2. It provides a user interface for the interaction process and abstracts the complexity of communicating with these devices across different platforms (web browser, Android/iOS WebView).
+# Interaction with a Smart Card via NFC and FIDO
+
+Component (`src/components/NFCHandlerWindow.vue`) designed to handle interactions with the United Smart Card via WebNFC or FIDO2 (WebAuthn). It provides a guided user interface for physical card operations and abstracts hardware transport across browsers and mobile webviews.
 
 ## Features
--   **Multi-platform Support**: Works in standard web browsers (Chrome, Safari).
--   **Multiple Communication Protocols**: Supports WebNFC and FIDO2 (WebAuthn) in browsers.
--   **Chunked Data Transfer**: Handles large data payloads by splitting them into chunks for NFC communication.
--   **UI for User Guidance**: Displays a modal window to guide the user through the process of tapping their card.
--   **Error Handling and Retries**: Implements a retry mechanism for failed NFC read/write operations.
+- **Multi-Platform Support**: Works in standard web browsers (Chrome, Safari) and embedded mobile application webviews.
+- **Hybrid Communication Protocols**: Automatically leverages WebNFC (Android Chrome) or FIDO2/WebAuthn (iOS Safari, mobile app).
+- **Chunked Data Transfer**: Handles transaction signing payloads that exceed transport MTU by splitting them into sequential chunks.
+- **User Guidance UI**: Renders animated modals instructing the user when to tap and hold the card.
+- **Error Handling and Retries**: Automatically retries transient transport errors and handles card communication interruptions.
 
-## How it Works
-To use the component, import it and place it on your page. Then, create a reference (ref) to the component — this reference allows you to call the nfcProgressHandler method. The method manages reading and writing data to the card and displays the visual interface for the NFC operation.
+---
 
 ## Exposed Methods
+
 ### `nfcProgressHandler(request, expectedSize, longNfc = false)`
 
 #### **Description**
-Performs a **single-step NFC interaction**, where a single command/request is sent to the NFC card and a single response is received.  
-This is typically used for simple signing or data read/write operations.
+Performs an **atomic single-step NFC/FIDO interaction**, sending a command buffer to the card and parsing the returned response buffer.  
+Used for single-command operations, such as querying card info (`CmdGetInfo`) or updating PIN codes (`CmdSetPin`).
 
 #### **Parameters**
 
 | Name | Type | Required | Description |
-|------|------|-----------|--------------|
-| `request` | `Uint8Array` or `object` | ✅ Yes | The raw command/data to be sent to the NFC card. |
-| `expectedSize` | `object` | ✅ Yes | An object that must contain a `parseResponse(responseBuffer)` method, which transforms the NFC raw response (`ArrayBuffer`) into a readable format or parsed object. |
-| `longNfc` | `boolean` | ❌ Optional | Set to `true` if the NFC request is large and needs to be sent as a "long NFC request". |
+|------|------|:--------:|-------------|
+| `request` | `Uint8Array` | ✅ Yes | The raw command buffer to send to the card. |
+| `expectedSize` | `object` | ✅ Yes | The command definition class (e.g., `CmdGetInfo`, `CmdSetPin`) providing `parseResponse(responseBuffer)` and `getExpectedResponseSize()`. |
+| `longNfc` | `boolean` | ❌ Optional | Set to `true` if the request payload exceeds 255 bytes and requires fragmented framing (defaults to `false`). |
 
-### `nfcProgressChunksHandler(request, pinCode = null, longNfc = false)`
+---
+
+### `nfcProgressChunksHandler(request, pinCodeRequest = null, longNfc = false)`
 
 #### **Description**
-Handles **multi-step (chunked)** NFC interactions.  
-Used for larger transactions or signing processes that require sending multiple commands sequentially to the card.
-
----
+Handles **multi-step chunked interactions**.  
+Used for blockchain transactions where payloads must be signed sequentially by the card secure element.
 
 #### **Parameters**
 
 | Name | Type | Required | Description |
-|------|------|-----------|-------------|
-| `request` | `object` | ✅ Yes | Must contain an array named `chunks`, where each chunk object defines how to build and process its NFC request/response. |
-| `pinCode` | `string \| null` | ❌ Optional | The card PIN code, if required for authentication or signing. |
-| `longNfc` | `boolean` | ❌ Optional | Enables long NFC message mode for larger payloads. |
+|------|------|:--------:|-------------|
+| `request` | `object` | ✅ Yes | Object containing a `chunks` array where each chunk builds and processes its own card command. |
+| `pinCodeRequest` | `string | null` | ❌ Optional | The user's PIN code required for signing operations. |
+| `longNfc` | `boolean` | ❌ Optional | Enables long NFC message framing for payloads exceeding 255 bytes (defaults to `false`). |
 
 ---
 
-#### **Chunk Object Structure**
+## Props Overview
 
-Each chunk inside `request.chunks` must implement two methods:
-
-| Method | Description |
-|---------|-------------|
-| `buildCardRequest({ pin })` | Async function that returns a `Uint8Array` representing the NFC command to send. |
-| `processCardResponse(responseBuffer)` | Function that processes the card’s response and prepares any necessary state for the next chunk. |
+| Prop | Type | Default | Description |
+|:---|:---|:---|:---|
+| `isActive` | `Boolean` | `true` | Controls visibility of the NFC prompt modal. Use `v-model:isActive` for two-way state binding. |
+| `title` | `String | null` | `null` | Header title displayed in the modal window (falls back to i18n `nfcHandler.touchCard`). |
+| `subTitle` | `String | null` | `null` | Instructional text guiding user placement (falls back to i18n `nfcHandler.holdCardSubtitle`). |
+| `isLoading` | `Boolean` | `undefined` | Reflects loading state with `update:isLoading` emit. |
 
 ---
-
-## Props overview
-
-These props allow you to customize its appearance, control its state, and handle error display from a parent component.
-
-| Prop           | Type             | Default Value                                                                      | Description                                                                                                                                                           |
-| :------------- | :--------------- | :--------------------------------------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `modelValue`   | `String \| null` | `null`                                                                             | A standard prop for `v-model` usage. While declared, its direct implementation for data binding within the component's logic is not shown.                                |
-| `title`        | `String \| null` | `'Touch your card.'`                                                               | The main title text displayed at the bottom of the handler window. This text guides the user on the primary action to take. It can be dynamically updated during retries. |
-| `subTitle`     | `String \| null` | `'Hold your card flat against the back of your device until this window is open.'` | The subtitle text displayed below the main title. It provides more detailed instructions or context to the user. This also gets updated during retry attempts.         |
-| `errorMessage` | `String \| null` | `null`                                                                             | A prop intended to receive an error message string. Its direct usage is not present in the template, but it's available for future implementation.                     |
-| `error`        | `String \| null` | `null`                                                                             | Similar to `errorMessage`, this prop is designed to handle an error string passed from the parent.                                                                   |
-| `isActive`     | `Boolean`        | `true`                                                                             | **Crucial for controlling the component.** Use `v-model:isActive` to programmatically show or hide the NFC handler window. The component's internal logic watches this prop to start and stop the NFC process and manage its lifecycle. |
-| `isLoading`    | `Boolean`        | `undefined`                                                                        | A prop intended to reflect a loading state. The component emits an `update:isLoading` event, suggesting it's designed to be used with `v-model:isLoading` for two-way binding with a parent component's state. |
 
 ## Usage Example
 
-Here’s how you would integrate and use the `NFCHandlerWindow` in a parent component to sign a transaction.
+Using `NFCHandlerWindow` with `CmdGetInfo` from `src/api/card-io.ts` to read card credentials:
 
 ```vue
 <template>
   <div>
-    <button @click="signTransaction">Sign with NFC</button>
+    <button @click="readCard">Read Card</button>
 
-    <!-- NFC handler window -->
     <NFCHandlerWindow
-      v-model:isActive="isActive"
+      v-model:isActive="nfcIsActive"
       ref="nfcHandler"
-      :title="'Touch your card.'"
-      :subTitle="'Hold your card flat against your device until the window closes.'"
+      :title="$t('pages.authorization.nfc.title')"
+      :subTitle="$t('pages.authorization.nfc.subtitle')"
+      @onCancel="isLoading = false"
     />
   </div>
 </template>
 
 <script setup>
-import { ref } from 'vue'
-import NFCHandlerWindow from '@/components/NFCHandlerWindow.vue'
-import { TransactionSigner } from '@/api/card-communication.js'
+import { ref } from 'vue';
+import { useStore } from 'vuex';
+import NFCHandlerWindow from '@/components/NFCHandlerWindow.vue';
+import { CmdGetInfo } from '@/api/card-io';
+import { setUniSettings } from '@/api/global-settings';
 
-const nfcHandler = ref(null)
-const isActive = ref(false)
+const store = useStore();
+const nfcHandler = ref(null);
+const nfcIsActive = ref(false);
+const isLoading = ref(false);
 
-// Example transaction data
-const transactionData = new Uint8Array([0x01, 0x02, 0x03, 0x04])
+async function readCard() {
+  isLoading.value = true;
 
-// Create a signer helper
-const signer = new TransactionSigner(transactionData)
-
-async function signTransaction() {
   try {
-    // Build the raw NFC command
-    const request = signer.buildCardRequest()
+    // 1. Configure transport protocol based on device settings
+    setUniSettings({
+      ioMethod: store.state.settings.cardReaderPriority === 'fido' ? 'fido' : 'nfc'
+    });
 
-    // Start NFC operation
-    const result = await nfcHandler.value.nfcProgressHandler(
-      request,                          // raw data to send
-      { parseResponse: signer.parseResponse }, // parser for the response
-      false                             // optional longNfc flag
-    )
+    // 2. Build the CmdGetInfo command request buffer
+    const requestData = await CmdGetInfo.buildRequest();
 
-    console.log('✅ NFC operation completed successfully:', result)
+    // 3. Prompt user tap and communicate with card
+    const cardInfo = await nfcHandler.value?.nfcProgressHandler(
+      requestData,
+      CmdGetInfo,
+      false
+    );
+
+    if (cardInfo?.keys) {
+      await store.dispatch('user/setPublicKeyCard', cardInfo.keys);
+      if (cardInfo.version) {
+        await store.dispatch('settings/setCardVersion', cardInfo.version);
+      }
+    }
   } catch (error) {
-    console.error('❌ NFC operation failed:', error)
+    throw new Error('NFC card communication failed', { cause: error });
+  } finally {
+    isLoading.value = false;
   }
 }
 </script>
+```
+
+---
+
+## 7. Isolated Hardware Bridge Architecture (`transaction.worker.ts` & `hardware-bridge.ts`)
+
+To protect transaction signing workflows against DOM-level interference and transaction substitution attacks, the application implements the **Hardware Bridge Pattern** (`src/api/hardware-bridge.ts` and `src/workers/transaction.worker.ts`).
+
+### Architecture & Responsibility Separation
+
+```
+DOM / UI Layer
+     │
+     ▼ (PrepareSignParams)
+[Hardware Bridge Client: src/api/hardware-bridge.ts]
+     │
+     ├── 1. BUILD_CARD_PAYLOAD (postMessage)
+     │   └──> [Transaction Worker: src/workers/transaction.worker.ts]
+     │        ├── Validates 32-byte dataHash format
+     │        ├── Builds Secp256k1 or Ed25519 APDU via CmdSign
+     │        └── Registers pending session in activeSessions Map
+     │
+     ├── 2. CARD_TRANSCEIVE_REQUEST
+     │   └──> Transceive on Main Thread (NDEFReader / WebAuthn driver)
+     │
+     └── 3. PROCESS_CARD_RESPONSE
+         └──> [Transaction Worker: src/workers/transaction.worker.ts]
+              ├── Parses response buffer via signer.parseResponse
+              ├── Cryptographic Reconciliation: compares returned public key with expectedPublicKey
+              └── Verifies signature via @noble/curves (secp256k1.verify / ed25519.verify)
+```
+
+### Key Components
+
+1. **`src/workers/transaction.worker.ts`**:
+   - Executes in an isolated thread with zero DOM access.
+   - Enforces dataHash validation: strictly asserts 32-byte length (64 hex characters) and curve validity (`secp256k1` or `ed25519`).
+   - Reconciles card keys: asserts `cardKey.toLowerCase() === expectedPublicKey.toLowerCase()`.
+   - Performs cryptographic signature verification using `@noble/curves/secp256k1` and `@noble/curves/ed25519`.
+
+2. **`src/api/hardware-bridge.ts`**:
+   - Manages message exchanges with `transaction.worker.ts` using unique session IDs (`tx_sign_${counter}_${timestamp}`).
+   - **`prepareCardSignIsolated(params: PrepareSignParams): Promise<CardTransceivePlan>`**: Generates the APDU command buffer inside the worker.
+   - **`processCardResponseIsolated(sessionId: string, rawResponseBytes: Uint8Array, fallbackParams?: PrepareSignParams): Promise<CardSignedResult>`**: Dispatches card response bytes to the worker for validation and signature reconciliation.
+   - **`executeCardSigningIsolated(params: ExecuteSignParams): Promise<CardSignedResult>`**: High-level orchestrator executing the full prepare-transceive-reconcile cycle.
+   - **Main-Thread Fallback**: If the runtime environment does not support Web Workers, execution falls back directly to `CmdSignSecp256k1` / `CmdSignEd25519`.
+

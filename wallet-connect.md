@@ -259,9 +259,9 @@ async function pairWithDApp(wcUri: string) {
     // This triggers the pairing handshake
     // The resulting 'session_proposal' will automatically enqueue SessionProposalModal
     await helper.connect(wcUri);
-    console.log('Pairing initiated successfully');
+    return true;
   } catch (error) {
-    console.error('Failed to pair with dApp:', error);
+    throw new Error("Failed to pair with dApp", { cause: error });
   }
 }
 ```

@@ -22,12 +22,20 @@ At the center of the subsystem is `CoreSwapService` (`src/api/swap/services/core
 
 ```
 CoreSwapService (src/api/swap/services/core.ts)
-├── getTokens()                — Returns token definitions from swap-tokens.json manifest
+├── getManifestTokens()        — Returns bundled manifest tokens synchronously for 0ms initial render
+├── getTokens()                — Fetches dynamic token definitions with SET_SWAP_IS_TOKENS_LOADING state
 ├── getQuote()                 — Queries all eligible providers in parallel and selects the best route
 ├── createPrepareTransaction() — Constructs fee-estimation transaction payload (no real order)
 ├── createTransaction()        — Delegates unsigned transaction payload construction to winning provider
 └── getSwapHistory()           — Aggregates and normalizes swap history across all 9 providers
 ```
+
+### Two-Tier Token Loading Pipeline
+
+The swap subsystem decouples token rendering from remote network requests:
+1. **Synchronous Manifest Seeding (0ms Render):** `CoreSwapService.getManifestTokens()` reads bundled `swap-tokens.json` synchronously. Tokens are committed to `store.state.swap.tokens` immediately upon component mount, avoiding UI empty states or blocking spinners.
+2. **Background Reconciliation:** `store.dispatch('swap/getTokens')` sets `store.state.swap.isTokensLoading = true` and executes `CoreSwapService.getTokens()`. Upon resolution, updated token definitions are committed, and `isTokensLoading` is reset to `false` in a `finally` block.
+3. **Reactive UI State:** `useSwapFormState()` provides `isTokensLoading` as a computed property, allowing the swap interface to display a subtle background sync indicator while remaining completely interactive.
 
 ### Module File Layout
 
@@ -160,8 +168,9 @@ async function executeSwapFlow(fromToken, toToken, amount, userAddress, cardKeys
     abortController.signal
   );
 
-  console.log(`Winning DEX Provider: ${quote.txData.dex}`);
-  console.log(`Expected Output: ${quote.txData.toTokenAmount} ${toToken.symbol}`);
+  // Winning route and expected return extracted from quote
+  const winningDex = quote.txData.dex;
+  const expectedOutput = quote.txData.toTokenAmount;
 
   // 2. Handle ERC-20 approval for EVM chains if required
   if (
@@ -187,7 +196,19 @@ async function executeSwapFlow(fromToken, toToken, amount, userAddress, cardKeys
   // 4. Sign via physical United Card and broadcast
   // tx.send() invokes the NFC / FIDO signing workflow
   const txHash = await tx.send();
-  console.log(`Swap submitted with transaction hash: ${txHash}`);
+
+  // Commit order record to encrypted swap history store
+  await store.dispatch("swapHistory/addOrder", {
+    orderId,
+    txHash,
+    fromToken,
+    toToken,
+    fromAmount: amount,
+    toAmount: expectedOutput,
+    provider: winningDex,
+    status: "PENDING",
+    createTime: new Date().toISOString(),
+  });
 
   return { txHash, orderId };
 }

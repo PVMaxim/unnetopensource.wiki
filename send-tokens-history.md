@@ -1,17 +1,18 @@
 # Transaction History
-The transaction history functionality allows users to see their past incoming and outgoing transactions for a specific token. It is implemented using a specialized component that interacts with the blockchain abstraction layer to fetch transaction data.
+
+The transaction history functionality allows users to view past incoming and outgoing transactions for a specific token. It is implemented using a specialized component that interacts with the blockchain abstraction layer to fetch transaction data.
 
 ## Implementation Details
 
 ### 1. Token Interface
 
-The core logic for fetching transactions resides in the `Token` interface (defined in `src/api/common.ts`). All supported blockchain tokens (EVM, TON, Solana, etc.) must implement the `getTransactions` method.
+The core logic for fetching transactions resides in the `Token` interface (defined in `src/api/common.ts`). All supported blockchain tokens (EVM, TON, Solana, etc.) implement the `getTransactions` method.
 
 ```typescript
 export interface TransactionInfo {
     id: string;
     success: boolean;
-    confirmed: boolean,
+    confirmed: boolean;
     direction: "in" | "out";
     timestamp: number; // Unix timestamp
     amount: string;
@@ -19,119 +20,95 @@ export interface TransactionInfo {
 }
 
 export interface Token {
-    // ... other methods
     getTransactions(args: {
-        owner: string,
-        limit: number,
-        offset?: number,
+        owner: string;
+        limit: number;
+        offset?: number;
     }): Promise<{
-        total: number,
-        items: TransactionInfo[],
+        total: number;
+        items: TransactionInfo[];
     }>;
 }
 ```
 
-### 2. Frontend Component: `TokenTransactionList.vue`
+### 2. Frontend Components: `TokenTransactionList.vue` & `ProviderTransactionList.vue`
 
-The `TokenTransactionList` component (located in `src/components/TokenTransactionList.vue`) is responsible for:
-- Fetching transaction data from the current selected token.
-- Managing pagination state.
-- Rendering the list of transactions with metadata (direction icons, status, formatted dates).
-- Handling "Pull to Refresh" functionality.
+The `TokenTransactionList` component (`src/components/TokenTransactionList.vue`) renders transactions for the active selected token, while `ProviderTransactionList.vue` renders network-wide transaction history on the Dashboard.
 
-#### Key Functions:
-- `getTransactionsList()`: Fetches a page of transactions based on the current `pagination.limit` and `offset`.
-- `refreshHandler()`: Resets pagination to the first page and re-fetches data.
-- `goToPage(pageNumber)`: Navigates to a specific page in the history.
+#### Key Functions and Reactive Behaviors:
+- **`fetchTransactions(isRefresh)`**: Requests a page of transactions based on `pagination.limit` and offset.
+- **Dynamic Limit Watcher**: Watches `props.historyPageLimit` to adjust pagination limit dynamically when container viewport height changes:
+  ```typescript
+  watch(() => props.historyPageLimit, async (newLimit) => {
+    if (newLimit && newLimit > 0 && newLimit !== pagination.limit) {
+      pagination.limit = newLimit;
+      pagination.page = 1;
+      await fetchTransactions();
+    }
+  });
+  ```
+- **Flex Layout and Height**: Container defaults to `min-height: 200px` with flex layout, preventing scroll jumping.
+- **Pull-to-Refresh**: Uses `<PullToRefresh :isLoading="loadingRefresh" @refresh="refreshHandler">`.
 
-### 3. Data Fetching Logic
+---
 
-Specific blockchain implementations (e.g., `EvmErc20Token` in `src/api/evm/erc20-token.ts`) use a `HistoryProvider` to retrieve raw transaction data from an indexer or API.
+### 3. Blockchain Query Optimizations
+
+- **EVM Networks**: Native transactions and ERC-20 token events are fetched concurrently via `Promise.allSettled([this._history.getNativeTransactions(), this._history.getAllTokenTransactions()])` in `EvmManager.getTransactions()`.
+- **XRP Ledger (XRPL)**: Both `getTransactions` and `getAllTransactions` pass `ledger_index_min: -1` and `ledger_index_max: -1` to query the entire indexed ledger without missing historical transfers.
+- **Solana**: Catches HTTP 502/504 gateway timeout errors gracefully and returns an empty list rather than breaking component lifecycle.
+
+### 3. Data Fetching Logic in Components
+
+In `src/components/TokenTransactionList.vue`, transaction fetching is tied directly to the reactive store state:
 
 ```typescript
-async getTransactions(args: {
-    owner: string,
-    limit: number,
-    offset?: number,
-}): Promise<{
-    total: number,
-    items: TransactionInfo[],
-}> {
-    if( !ethers.isAddress(args.owner) ) {
-        return { total: 0, items: [] };
+import { ref, computed } from 'vue';
+import { useStore } from 'vuex';
+import { getToken } from '@/api/ApiHandler';
+import type { TransactionInfo } from '@/api/common';
+
+const store = useStore();
+const transactionsList = ref<TransactionInfo[]>([]);
+const pagination = ref({ page: 1, limit: 10, total: 0 });
+const isLoading = ref(false);
+
+const currentOffset = computed(() => (pagination.value.page - 1) * pagination.value.limit);
+
+async function loadTransactions(isRefresh = false) {
+  if (isRefresh) {
+    pagination.value.page = 1;
+  }
+  isLoading.value = true;
+
+  try {
+    const selectedToken = store.state.user.selectedToken?.[store.state.settings.rpcProvider?.name];
+    if (!selectedToken?.root || !store.state.user.accountAddress) {
+      transactionsList.value = [];
+      return;
     }
 
-    const offset = args.offset ?? 0;
-    const allItems = await this._history.getTokenTransactions({
-        token: this._address,
-        owner: args.owner,
+    const tokenInstance = await getToken(selectedToken.root);
+    const response = await tokenInstance.getTransactions({
+      owner: store.state.user.accountAddress,
+      limit: pagination.value.limit,
+      offset: currentOffset.value,
     });
 
-    return {
-        total: allItems.length,
-        items: allItems.slice(offset, offset + args.limit),
-    };
-}
-```
-
-## Usage Example
-
-### In a Vue Component
-
-To display the transaction history list in a page (like the `Send.vue` page), you can use the `TokenTransactionList` component:
-
-```vue
-<template>
-  <div class="history-container">
-    <div class="history-title">Transaction History</div>
-    <!-- TokenTransactionList handles its own loading and fetching -->
-    <TokenTransactionList 
-      :historyPageLimit="10"
-      minHeight="400px"
-    />
-  </div>
-</template>
-
-<script>
-import TokenTransactionList from '@/components/TokenTransactionList.vue';
-
-export default {
-  components: {
-    TokenTransactionList
-  }
-}
-</script>
-```
-
-### Programmatic Access
-
-If you need to fetch transaction history manually from a token instance:
-
-```javascript
-import { getToken } from '@/api/ApiHandler';
-
-async function fetchHistory(tokenRoot, walletAddress) {
-  try {
-    const token = await getToken(tokenRoot);
-    const result = await token.getTransactions({
-      owner: walletAddress,
-      limit: 5,
-      offset: 0
-    });
-    
-    console.log('Total transactions:', result.total);
-    result.items.forEach(tx => {
-      console.log(`TX: ${tx.id}, Amount: ${tx.amount}, Direction: ${tx.direction}`);
-    });
-  } catch (error) {
-    console.error('Failed to fetch transactions:', error);
+    transactionsList.value = response?.items || [];
+    pagination.value.total = response?.total || 0;
+  } catch (err) {
+    transactionsList.value = [];
+    pagination.value.total = 0;
+  } finally {
+    isLoading.value = false;
   }
 }
 ```
 
 ## User Interface Features
 
-- **Direction Indicators**: Green "NarrowDown" icon for incoming transactions ("in") and Red "NarrowUp" icon for outgoing transactions ("out").
-- **Status Badges**: Shows "Success", "Failed", or "Pending" based on transaction confirmation and success state.
-- **Pagination**: Allows users to navigate through large transaction histories using a page selector at the bottom.
-- **Explorer Link**: Each transaction item includes a link that opens the transaction in the respective blockchain's explorer (e.g., Etherscan).
+- **Direction Indicators**: Distinct indicators for incoming (`"in"`) and outgoing (`"out"`) transfers.
+- **Status Badges**: Shows "Success", "Failed", or "Pending" based on on-chain confirmation.
+- **Pagination**: Allows users to navigate through transaction pages with dynamic offset calculation.
+- **Explorer Link**: Direct links to view transactions in the native block explorer (e.g., Etherscan, Solscan, Tonscan).

@@ -115,11 +115,17 @@ export const SWAP_HISTORY_STATUSES = {
 | `hold` | `HOLD` | Flagged for KYC/AML; user must contact `compliance@changelly.com` |
 
 #### 1inch Classic, Fusion V1, Fusion V2
+- **API Endpoint**: `GET /history/v2.0/history/${address}/events?limit=100` via `oneInchApi.ts`.
+- **Fault Tolerance**: Returns `{ cacheCounter: 0, items: [] }` on network failure. In `oneInchClassic.ts`, history parsing safely checks token existence and actions without throwing runtime errors for tokens outside the local catalog.
+
 | Raw Status | Normalized Status |
 |:---|:---|
 | `pending`, `0` | `PENDING` |
 | `completed`, `filled`, `200` | `SUCCESS` |
 | `failed`, `expired`, `301` | `FAILED` |
+
+#### Web3World (Venom)
+- Fetches swap orders via GraphQL / indexer client. Catches connection errors and falls back to an empty array without interrupting other provider history checks.
 
 #### 1inch Fusion Plus (Cross-Chain)
 | Raw Status | Normalized Status |
@@ -164,7 +170,9 @@ async function loadUserSwapHistory(userAddresses: string[]) {
     (tx) => tx.status === 'PENDING' || tx.status === 'HOLD'
   );
 
-  console.log(`Total Swaps: ${sortedHistory.length} | Active Orders: ${activeOrders.length}`);
-  return sortedHistory;
+  return {
+    all: sortedHistory,
+    active: activeOrders,
+  };
 }
 ```

@@ -1,11 +1,11 @@
 # Authorization
 
-The **Authorization Page** (`src/pages/Authorization.vue`) serves as the primary entry point for users to interact with their non-custodial hardware (NFC Card). Its main purpose is to authenticate the user's card and establish a secure connection between the hardware and the web application.
+The **Authorization Page** (`src/pages/Authorization.vue`) serves as the primary entry point for users to interact with their non-custodial hardware (United Card). Its main purpose is to authenticate the user's card and establish a secure connection between the hardware and the web application.
 
 ### Key Features:
-- **NFC/FIDO Connectivity**: Supports multiple communication methods to "talk" to the card.
-- **Initialization & Registration**: Detects if a card is new and redirects to the registration flow if necessary.
-- **Session Management**: Securely stores public keys in the application state (Vuex) to enable wallet operations.
+- **NFC/FIDO Connectivity**: Supports multiple communication methods to interact with the card.
+- **Initialization & Registration**: Detects if a card is new and redirects to the registration flow.
+- **Session Management**: Securely stores public keys in application state (Vuex) and encrypted storage to enable wallet operations.
 
 ---
 
@@ -16,14 +16,14 @@ The project utilizes a multi-key architecture to support various blockchain netw
 | Key Type | Curve | Description |
 | :--- | :--- | :--- |
 | `ioPublicKey` | **P-256** | Used for secure communication between the app and the card (ECDH). It encrypts sensitive data like PINs and seeds. |
-| `secp256k1` | **Koblitz** | Used for Bitcoin and EVM-compatible chains (Ethereum, BSC, Polygon, etc.). |
-| `ed25519` | **Edwards** | Used for modern blockchains like Solana, TON, and Venom. |
+| `secp256k1` | **Koblitz** | Used for Bitcoin and EVM-compatible chains (Ethereum, BSC, Polygon, Arbitrum, Base, etc.). |
+| `ed25519` | **Edwards** | Used for blockchains like Solana, TON, and Venom. |
 
 ---
 
-## Functions
+## Core Functions
 
-### Core Card Interface (`src/api/card-io.ts`)
+### Card Interface (`src/api/card-io.ts`)
 
 - **`CmdGetInfo`**:
   - **Purpose**: Retrieves basic card information.
@@ -38,53 +38,64 @@ The project utilizes a multi-key architecture to support various blockchain netw
 
 ### Page Logic (`src/pages/Authorization.vue`)
 
-- **`authorizationHandler()`**: The main wrapper function that triggers the NFC read/sign process, parses the response, and updates the global application state.
-- **`detectNfcCapabilities()`**: Utility function to check browser compatibility for Web NFC, WebAuthn, and Web USB.
+- **`authorizationHandler()`**: The main workflow function that sets transport settings, executes NFC/FIDO communication, updates store state, resolves primary blockchain addresses, and routes the user.
+- **`detectNfcCapabilities()`**: Checks browser compatibility for Web NFC, WebAuthn, and Web USB.
 
 ---
 
-## Implementation
+## Implementation Flow
 
-The authorization flow is implemented using a reactive approach:
+In `src/pages/Authorization.vue`, the authorization flow interacts with the store and routing:
 
-1.  **Preparation**: The app calls `CmdGetInfo.buildRequest()` to generate the command buffer.
-2.  **User Interaction**: The `NFCHandlerWindow` component is displayed, prompting the user to "Touch your card".
-3.  **Communication**: The Command is sent to the card via the `nfcProgressHandler`.
-4.  **Response Parsing**: `CmdGetInfo.parseResponse()` validates the card's magic bytes and extracts the public keys.
-5.  **State Update**:
-    - Public keys are dispatched to `user/setPublicKeyCard`.
-    - If a card is registered, `getWallet` is called to derive the primary account address.
-    - Navigation occurs based on card state (New -> Registration, Registered -> Dashboard).
-
----
-
-## Usage Example
-
-### Triggering Authorization manually
-
-```javascript
+```typescript
+import { ref } from 'vue';
+import { useStore } from 'vuex';
+import { useRouter } from 'vue-router';
 import { CmdGetInfo } from '@/api/card-io';
+import { setUniSettings } from '@/api/global-settings';
 import { getWallet } from '@/api/ApiHandler';
+import { isCardIsNew, isCardRegistered } from '@/api/check-guards';
 
-async function performLogin() {
-  try {
-    // 1. Prepare Command
-    const request = await CmdGetInfo.buildRequest();
+const store = useStore();
+const router = useRouter();
+const publicKeyCard = ref<any>(undefined);
+const accountAddress = ref<string | undefined>(undefined);
 
-    // 2. Execute via NFC (UI component handles the actual tap)
-    const result = await nfcHandlerWindow.value.nfcProgressHandler(request, CmdGetInfo);
+async function authorizationHandler(nfcHandlerWindow: any) {
+  // 1. Select transport protocol according to user settings or platform
+  const preferredMethod = store.state.settings.cardReaderPriority === 'fido' ? 'fido' : 'nfc';
+  setUniSettings({ ioMethod: preferredMethod });
 
-    // 3. Handle public keys
-    const { keys, isNewCard } = result;
-    console.log("Derived Public Keys:", keys);
+  // 2. Prepare command payload
+  const requestBuffer = await CmdGetInfo.buildRequest();
 
-    // 4. Get wallet address for the current blockchain
-    const address = await getWallet(keys);
-    console.log("Wallet Address:", address);
-    
-  } catch (error) {
-    console.error("Authorization failed:", error.message);
+  // 3. Prompt user tap and communicate with card
+  const resultAuth = await nfcHandlerWindow.nfcProgressHandler(requestBuffer, CmdGetInfo, false);
+
+  if (!resultAuth?.keys) {
+    return;
+  }
+
+  publicKeyCard.value = resultAuth.keys;
+
+  // 4. Update store with card version and registration state
+  if (resultAuth.version) {
+    await store.dispatch('settings/setCardVersion', resultAuth.version);
+  }
+  if (resultAuth.isNewCard !== undefined) {
+    await store.dispatch('user/setRegistered', resultAuth.isNewCard);
+  }
+
+  // 5. Commit public keys and resolve wallet address for current active blockchain
+  await store.dispatch('user/setPublicKeyCard', publicKeyCard.value);
+  accountAddress.value = await getWallet(publicKeyCard.value);
+  await store.dispatch('user/setAccountAddress', accountAddress.value);
+
+  // 6. Direct user to appropriate screen
+  if (isCardIsNew()) {
+    router.push({ name: 'seed-phrase' });
+  } else if (isCardRegistered()) {
+    router.push({ name: 'dashboard' });
   }
 }
 ```
-

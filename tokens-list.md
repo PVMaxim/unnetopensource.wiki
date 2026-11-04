@@ -1,106 +1,103 @@
-# Dashboard Page
-The Dashboard page is the central hub of the Application, providing users with a comprehensive view of their multi-chain assets. It displays total balances, individual token holdings across different blockchains, and provides quick access to core functionalities like Send, Receive, and Swap.
+# Dashboard Page & Token Balances
+
+The Dashboard page (`src/pages/Dashboard.vue`) is the central hub of the application, providing a unified view of multi-chain assets. It displays aggregated network valuations in USD, individual token holdings, and access to Send, Receive, and Swap operations.
+
+---
 
 ## Key Features
-- **Total Balance Display**: Shows the aggregate value of all tokens in the selected blockchain network, converted to USD.
-- **Token List**: A detailed list of held tokens, including their symbols, names, balances, and current market prices.
-- **Pull-to-Refresh**: Allows users to manually trigger a balance update.
-- **Token Search and Discovery**: Users can search for existing tokens or add custom ones by address.
-- **Network-Specific Features**: specialized handling for chains like XRP (Infinite Approval) and COTI (Secure Token unlocking).
+
+- **Total Balance Display**: Aggregated USD value across all tokens for the active blockchain network.
+- **Stale-While-Revalidate Token List**: Instantly renders known token metadata and cached balances, updating them progressively in the background.
+- **Streaming Worker Pool**: Asynchronous concurrency pool (limit 6) preventing UI thread stalls.
+- **Decoupled Price & Balance Resolution**: On-chain balance renders immediately without waiting for CoinGecko tariff responses.
+- **Automatic Numeric Sorting**: Balances are automatically sorted in descending numerical order.
+- **Pull-to-Refresh**: Triggers an on-demand cache invalidation and forced on-chain query via `setTokensBalances(true)`.
 
 ---
 
-## Token and Balance Management
+## Token Lifecycle and Architecture
 
-### 1. Fetching the Token List
-The list of tokens is managed through a `BlockchainManager` created via a factory pattern. When the Dashboard or its sub-components (like `DashboardList`) are initialized, they retrieve the supported tokens for the active RPC provider.
+### 1. Synchronous Token Seeding (`seedProviderTokenList`)
 
-- **Source**: `BlockchainManager.getTokens()`
-- **Implementation**: `getTokensList()` in `ApiHandler.ts` fetches this list.
-- **Logic**: The application initializes a manager for the current network (e.g., Solana, ETH, BSC) and retrieves the default tokens defined in the network manifest, along with any custom tokens added by the user.
+To eliminate UI flickering and blank states when switching networks or mounting the dashboard, `seedProviderTokenList(rpcProvider, isForced)` (`src/api/ApiHandler.ts`) runs before network requests:
 
-### 2. Retrieving Balances
-Balances are fetched asynchronously for each token.
-- **Function**: `setTokenBalance(id, rpcProvider)` in `ApiHandler.ts`.
-- **Process**:
-    1. Retrieve the `BlockchainManager` for the specified provider.
-    2. Get the wallet address associated with the user's public key.
-    3. Call `token.getAvailableBalance(walletAddress)` on the specific token object.
-    4. Update the Vuex store with the new balance.
+1. Retrieves registered tokens synchronously from the active `BlockchainManager` (`mgr.getTokens()`).
+2. Compares against `store.state.user.tokenBalance[rpcProvider]`.
+3. Seeds missing token metadata (`root`, `symbol`, `name`, `iconUrl`, `isMandatory`, `additionalData`) while preserving any existing balance values.
+4. Commits the updated list to `user/setTokenBalance`.
 
----
+### 2. Streaming Balance Fetching (`setTokensBalances`)
 
-## Price Tracking (Tariffs) via CoinGecko
+Full network refreshes use an asynchronous worker pool:
 
-The application integrates with CoinGecko (via a client wrapper) to provide real-time pricing and 24-hour price changes for tokens.
+- **Function**: `setTokensBalances(isForced = false, targetProvider?: string)`
+- **Concurrency**: 6 concurrent workers process the tokens queue in parallel.
+- **Deduplication**: `pendingProviderBalances` map prevents duplicate simultaneous executions for the same provider.
+- **Cache Invalidation**: When `isForced = true`, address cache and cooldown timestamps are cleared, and `_balanceReader.clearCache()` is invoked on managers that support it.
 
-### PriceProvider Class
-The `PriceProvider` class (`src/api/pricing.ts`) handles all CoinGecko interactions:
-- **Registration**: Tokens are "registered" with the provider when their price is requested.
-- **Batching**: To optimize API usage, the provider batches multiple price requests into a single call to CoinGecko's `/simple/price` endpoint.
-- **Caching**: Prices are cached for a short duration (e.g., 60 seconds) to prevent redundant network requests.
-
-### Fetching Logic
-1. **Endpoint**: `api/v3/simple/price`
-2. **Parameters**: `ids` (comma-separated CoinGecko IDs), `vs_currencies=usd`, `include_24hr_change=true`.
-3. **Trigger**: When `setTokenBalance` is called, it execution `token.getPrice()`, which uses the `PriceProvider` to fetch the latest USD value.
-
----
-
-## Implementation Description
-
-### Data Flow
-1. **User enters Dashboard**: `Dashboard.vue` mounts and loads initialized settings.
-2. **DashboardList mounts**: Triggers `fetchTokenList`, which populates the Vuex store with the list of tokens for the current network.
-3. **DashboardListItem for each token mounts**: Triggers `setTokenBalance`.
-4. **ApiHandler updates Store**: `setTokenBalance` fetches the balance and price, then dispatches `user/setTokenBalanceItem`.
-5. **Reactive UI Update**: The Vue components reactively update as the store data changes, showing local loading states until the data arrives.
-
----
-
-## Usage Example
-
-### Manually Refreshing Balances
-If you need to programmatically trigger a full balance refresh for the current network:
-
-```javascript
-import { setTokensBalances } from '@/api/ApiHandler';
-
-// This will iterate through all tokens in the current manager
-// and update their balances/prices in the store.
-const refreshAllBalances = async () => {
-  try {
-    await setTokensBalances(true); // true to force reset existing data in store
-    console.log('Balances updated successfully');
-  } catch (error) {
-    console.error('Failed to refresh balances:', error);
+```typescript
+// src/api/ApiHandler.ts
+const concurrencyLimit = 6;
+let cursor = 0;
+const workers = Array.from({ length: Math.min(concurrencyLimit, tokens.length) }, async () => {
+  while (cursor < tokens.length) {
+    const currentIndex = cursor++;
+    const tokenItem = tokens[currentIndex];
+    if (tokenItem) {
+      await setTokenBalance(tokenItem.id, rpcProvider, isForced);
+    }
   }
-};
+});
+await Promise.allSettled(workers);
+setProviderUSDBalance(rpcProvider);
 ```
 
-### Fetching a Specific Token Price
-Example of how the system fetches a price internally:
+### 3. Progressive Token Updates (`setTokenBalance`)
+
+Individual token balances are updated with decoupled commitments:
+
+1. **Anti-Spam Filter**: Calls within `GLOBAL_TOKEN_FETCH_COOLDOWN_MS` (5000ms) return early unless `isForced = true`.
+2. **On-Chain Balance**: Resolves `token.getAvailableBalance(walletAddress)` directly from the blockchain node.
+3. **Immediate Commit**: The balance and token identity are committed to `user/setTokenBalanceItem` immediately.
+4. **Decoupled Price & Icon Resolution**: Concurrently runs `token.getPrice()` and `token.getIconUrl()` in the background (`priceAndIconPromise`). When settled, commits a second snapshot with updated pricing and recalculates total USD balance (`setProviderUSDBalance`).
+
+---
+
+## Store Sorting Mechanism
+
+Mutations in `src/store/modules/user.js` (`SET_TOKEN_BALANCE` and `SET_TOKEN_BALANCE_ITEM`) enforce descending numeric sort order on all list modifications:
 
 ```javascript
-import { PriceProvider } from '@/api/pricing';
-
-const priceProvider = new PriceProvider({
-    host: 'https://api.coingecko.com/',
-    platform: 'ethereum'
-});
-
-async function updateTokenPrice(coingeckoId) {
-    const priceInfo = await priceProvider.getPrice(coingeckoId);
-    console.log(`USD Price: ${priceInfo.usdPrice}`);
-    console.log(`24h Change: ${priceInfo.usd24hChange}%`);
-}
+state.tokenBalance[provider] = [...list].sort(
+  (a, b) => (Number(b?.balance) || 0) - (Number(a?.balance) || 0)
+);
 ```
 
-### Displaying Total Balance in Vue Component
+This prevents `NaN` evaluation issues when balances are zero, null, or string formatted.
 
-```javascript
-// Inside a Vue component setup()
-const tokensBalance = computed(() => { 
-  return store.state.user.tokensData?.[store.state.settings.rpcProvider?.name]?.providerUSDBalance;
-});
-```
+---
+
+## Price Tracking via CoinGecko
+
+Token USD values and 24-hour variations are fetched via the `PriceProvider` class (`src/api/pricing.ts`):
+
+- **Batching**: Multiple token contract addresses are coalesced into a single CoinGecko query.
+- **Contract Memoization**: `_tickerByAddressCache` maps contract addresses to CoinGecko platform IDs to avoid repeated manifest scans.
+- **Memory Caching**: Resolved prices are merged into `_cachedPrices` to minimize external network requests.
+
+---
+
+## Component Integration
+
+### `Dashboard.vue`
+- Binds `<PullToRefresh :isLoading="loadingRefresh" @refresh="refreshHandler">`.
+- In `refreshHandler`: executes `await setTokensBalances(true)` in a `try / finally` block resetting `loadingRefresh.value = false`.
+- In `onMounted`: dispatches `setTokensBalances(false)` in the background while displaying cached store balances.
+
+### `DashboardList.vue`
+- Calls `seedProviderTokenList(providerName, false)` and `setTokensBalances(false, providerName)` on initial load and on `rpcProviderChange`.
+- Uses flex layout with `min-height: 200px` for smooth layout transitions.
+
+### `DashboardListItem.vue`
+- Renders `<Loading :size="18" :borderWidth="3" />` while `balance` is `null` or `undefined`.
+- Only triggers `setTokenBalance` if balance is unpopulated in the store.

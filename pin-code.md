@@ -43,7 +43,35 @@ The UI controller method that orchestrates the flow:
 3.  Calls `buildRequest`.
 4.  Invokes the NFC handler.
 
-## 6. Usage Example
+## 6. PIN Session Caching & Lifecycle
+
+To streamline transaction signing without compromising security, the application provides an in-memory PIN session caching mechanism managed by the Vuex user module (`src/store/modules/user.js` and `src/pages/Send.vue`).
+
+### Session Cache Architecture
+
+* **Cache Commitment:** Upon entering a valid PIN during a transfer or signing flow with the "Save PIN" option enabled, the PIN is saved to the store:
+  ```typescript
+  store.dispatch('user/setPinHash', {
+    pin: pinValue,
+    date: Date.now() + 1000 * 60 * 15 // 15-minute expiration
+  });
+  ```
+* **Session Lifetime:** The PIN session has an active TTL of exactly 15 minutes (`1000 * 60 * 15` ms).
+* **Validation & Auto-Bypass:** Prior to opening the PIN entry modal for subsequent transactions, the session state is evaluated:
+  ```typescript
+  if (store.state.user.pinHash !== null && (store.state.user.pinHash.date - Date.now()) > 0) {
+    // Session is valid: use cached PIN directly and proceed to transaction signing
+    pinPre.value = store.state.user.pinHash.pin;
+    await submitFormOrderHandler();
+  } else {
+    // Session expired or absent: reset cache and require PIN entry
+    store.dispatch('user/resetPinHash').catch(() => {});
+    pinState.value = true;
+  }
+  ```
+* **Invalidation:** If the session timestamp expires (`date - Date.now() <= 0`) or the user locks the wallet / signs out, `user/resetPinHash` resets `state.pinHash` to `null`.
+
+## 7. Usage Example
 
 Below is a technical example demonstrating how to programmatically construct a request to change the PIN, mirroring the logic in `Settings.vue`.
 
@@ -82,8 +110,7 @@ async function changeCardPin(publicKeyCard, oldPin, newPin, nfcHandlerWindow) {
     
     return result;
   } catch (error) {
-    console.error("Failed to change PIN:", error);
-    throw error;
+    throw new Error("Failed to change card PIN", { cause: error });
   }
 }
 ```

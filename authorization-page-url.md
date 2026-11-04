@@ -34,7 +34,7 @@ The smart card uses three types of keys:
 -   **Type 2 (`ed25519`)**: Used for Solana, TON, and other high-performance chains (**64 symbols**).
 
 ### Why `ioPublicKey` is missing from the URL
-The URL written on the NFC tag typically only includes the wallet keys (`secp256k1` and `ed25519`) to allow the dApp to resolve the wallet address and show balances immediately. The `ioPublicKey` is omitted to save space on the NDEF record and because it is primarily used for active, secure sessions with the card hardware.
+The URL written on the NFC tag contains only the wallet keys (`secp256k1` and `ed25519`), enabling the application to resolve wallet addresses and display balances immediately. The `ioPublicKey` is omitted to conserve NDEF payload space and because it is reserved for interactive encrypted sessions with the card hardware.
 
 ## 4. Authorization vs. Recovery
 

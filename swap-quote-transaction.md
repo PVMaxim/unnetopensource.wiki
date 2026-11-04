@@ -151,7 +151,23 @@ This data is rendered in the UI to let users compare competing providers and man
 
 ## Transaction Construction & Hardware Card Signing
 
-### Step 1 — ERC-20 Allowance Check & Approval
+### Step 1 — Quote Validation & DEX Alignment (`useSwapActions`)
+Prior to initiating transaction construction or requesting physical card interaction, the swap action controller (`src/features/swap-form/model/useSwapActions.js`) performs strict pre-flight state validation:
+
+1. **Quote Availability:** Confirms that `quoteData.value?.txData` is defined and contains valid routing data. If missing, it throws `'No quote data available'`.
+2. **DEX Alignment Assertion:** Verifies that the user-selected DEX matches the active quote's provider:
+   ```javascript
+   if (
+     selectedQuoteServiceName.value &&
+     quoteData.value.txData.dex &&
+     selectedQuoteServiceName.value !== quoteData.value.txData.dex
+   ) {
+     throw new Error('Quote mismatch with selected DEX');
+   }
+   ```
+   This assertion prevents race conditions where a user switches providers while an asynchronous quote resolution completes.
+
+### Step 2 — ERC-20 Allowance Check & Approval
 For non-native EVM tokens, verify that the router contract (`quote.txData.contractAddress`) has sufficient allowance:
 
 ```typescript
@@ -169,7 +185,7 @@ if (needsApproval) {
 }
 ```
 
-### Step 2 — Constructing the Swap Transaction (`createTransaction`)
+### Step 3 — Constructing the Swap Transaction (`createTransaction`)
 Delegates construction to the winning provider:
 
 ```typescript
@@ -197,7 +213,7 @@ Each provider constructs a chain-specific transaction wrapped in a `Request` obj
 | **1inch Classic** | Calls `oneInchApi.getTxData()` and wraps `{ to, data, value }` in `token.swap()` |
 | **Omniston** | Calls `omnistonApi.buildTransaction(quote)` to craft a TON internal message |
 
-### Step 3 — Fee Estimation (`createPrepareTransaction`)
+### Step 4 — Fee Estimation (`createPrepareTransaction`)
 Before confirming the swap, the UI estimates gas and network fees using `createPrepareTransaction`:
 
 ```typescript
@@ -207,14 +223,14 @@ const feeEstimate = await prepareTx.estimateFee();
 
 *Note: For Changelly, `createPrepareTransaction` uses mock addresses so no order is registered on the exchange during fee calculation.*
 
-### Step 4 — Physical NFC Card Signing & Broadcast
+### Step 5 — Physical NFC Card Signing & Broadcast
 The returned `tx` is a `Request` instance. Calling `tx.send()` invokes `NFCHandlerWindow.vue`, chunking the transaction data and transmitting it to the card via FIDO or WebNFC:
 
 ```typescript
 const txHash = await tx.send();
 ```
 
-### Step 5 — Post-Broadcast Hash Upload (Bridgers & OmniBridge)
+### Step 6 — Post-Broadcast Hash Upload (Bridgers & OmniBridge)
 For Bridgers and OmniBridge, the signed transaction hash must be uploaded to their backend to initiate cross-chain fulfillment:
 
 ```typescript
@@ -258,8 +274,10 @@ async function performSwapFlow() {
     abortController.signal
   );
 
-  console.log(`Winning Route: ${quote.txData.dex}`);
-  console.log(`Expected Output: ${quote.txData.toTokenAmount} ${toToken.symbol}`);
+  // Winning route and minimum output assigned to reactive UI state
+  const bestDex = quote.txData.dex;
+  const expectedOutput = quote.txData.toTokenAmount;
+  const minReceived = quote.txData.amountOutMin;
 
   // 2. Conditional ERC-20 approval
   if (

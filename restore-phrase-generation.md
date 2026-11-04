@@ -87,8 +87,17 @@ const writeSeed = async () => {
 
     const result = await nfcHandlerWindow.value?.nfcProgressHandler(signRequestPrepare, CmdInit, false);
     
-    if (result) {
-      // Process success
+    if (result?.keys && !nfcCancel.value) {
+      // Verify key identity against existing card session
+      await isTheSamePublicKey(result.keys);
+      await store.dispatch('user/setPublicKeyCard', result.keys);
+      if (result.keys?.ioPublicKey) {
+        await store.dispatch('user/setPinPublicKey', result.keys.ioPublicKey);
+      }
+      getStorePrefix();
+      const walletAddress = await getWallet(result.keys);
+      await store.dispatch('user/setAccountAddress', walletAddress);
+      await store.dispatch('user/resetSeedPhrase');
     }
   } catch(err) {
     // Handle error

@@ -11,8 +11,11 @@ This manifest is loaded and exposed by `CoreSwapService` (`src/api/swap/services
 ```typescript
 import coreSwapService from '@/api/swap/services/core';
 
-// Returns all tokens loaded from swap-tokens.json
-const tokens: SwapToken[] = coreSwapService.getTokens();
+// Returns synchronously loaded static manifest tokens (0ms latency)
+const manifestTokens: SwapToken[] = coreSwapService.getManifestTokens();
+
+// Returns all tokens with dynamic/asynchronous provider augmentations
+const tokens: SwapToken[] = await coreSwapService.getTokens();
 ```
 
 ---
@@ -20,9 +23,11 @@ const tokens: SwapToken[] = coreSwapService.getTokens();
 ## Key Features
 
 - **Static JSON Manifest**: Verified token configurations stored directly in `src/api/manifests/swap-tokens.json`, eliminating runtime network latency for token discovery.
+- **Instantaneous Swap Form Rendering**: `CoreSwapService.getManifestTokens()` immediately populates the store (`SET_SWAP_TOKENS`) and clears `isTokensLoading = false`, delivering instant form interaction while asynchronous provider sync runs in the background.
 - **Universal Native Coin Sentinel**: Standardized sentinel address `0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee` (`SWAP_NATIVE_ADDRESS`) represents native gas coins across all blockchains (ETH, BNB, SOL, TON, BTC, etc.).
 - **Default Token Mapping**: Out-of-the-box native coin and default stablecoin configurations for each chain to streamline form initialization.
 - **Multi-DEX Whitelisting**: Granular parameters supporting cross-chain enablement (`isCrossEnable`), Venom native DEX whitelisting, and provider-specific tickers (e.g., Changelly).
+- **Graceful Balance Fallbacks**: `updateAndGetTokenBalance` caches balances in IndexedDB and gracefully returns cached values if an on-chain query fails.
 
 ---
 
@@ -156,8 +161,9 @@ const arbUsdt = allTokens.find(
   (t) => t.chain === SWAP_CHAINS.ARBITRUM && t.symbol === 'USDT'
 );
 
-// 4. Verify cross-chain eligibility
-if (arbUsdt?.isCrossEnable === 1) {
-  console.log(`${arbUsdt.symbol} on ${arbUsdt.chain} is eligible for cross-chain swaps`);
+// 4. Verify cross-chain eligibility and commit selection to store
+const isCrossEligible = arbUsdt?.isCrossEnable === 1;
+if (isCrossEligible) {
+  store.dispatch("swap/setToToken", arbUsdt);
 }
 ```

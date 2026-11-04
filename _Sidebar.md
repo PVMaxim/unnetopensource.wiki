@@ -17,7 +17,7 @@
 * [NFC and FIDO modal flow](work-nfc-fido)
 * [PIN code authentication](pin-code)
 * [Card public keys](check-guards)
-* [Local storage encryption](encrypt-decrypt)
+* [Storage encryption & Security](encrypt-decrypt)
 
 #### Wallet Operations
 * [Authorization page](authorization-page)
