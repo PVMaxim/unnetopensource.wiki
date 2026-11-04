@@ -21,9 +21,10 @@ cp .env.example .env
 ```
 
 ### Critical Production Settings:
-- `UNITED_CARDS_KEY`: Set to a strong, random 32+ character passphrase. This key is used for client-side PBKDF2 salt derivation to encrypt sensitive card metadata in browser `localStorage`.
-- `UNITED_CARDS_IV_KEY`: Set to a unique 32-character initialization vector string.
-- `UNITED_CONNECT_PROJECT_ID`: Your production WalletConnect v2 Project ID from [cloud.reown.com](https://cloud.reown.com).
+- `UNITED_CONNECT_PROJECT_ID`: Your production WalletConnect / Reown Cloud Project ID from [cloud.reown.com](https://cloud.reown.com).
+- `VITE_RPC_SOLANA`: Production Solana RPC endpoint (e.g. Helius, QuickNode, Triton, or private node). The default public endpoint `api.mainnet-beta.solana.com` is strictly rate-limited and blocks browser requests with HTTP 403.
+- `VITE_1INCH_API_URL`: Production proxy or backend endpoint with your 1inch API key if utilizing 1inch swaps.
+- `VITE_RPC_*` and `VITE_SCANNER_*`: Any private or enterprise node endpoints and scanner APIs for your deployment.
 
 ---
 

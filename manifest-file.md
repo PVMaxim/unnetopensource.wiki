@@ -75,7 +75,7 @@ Manifests are parsed and validated using Zod schemas defined in `src/api/manifes
 | Field | Type | Description |
 | :--- | :--- | :--- |
 | `name` | `string` | Network name matching an entry in `RPC_NAMES` (e.g., `Ethereum`, `Solana`, `Tron`, `Xrp`). |
-| `type` | `string` | Determines which `BlockchainManager` handles this network: `evm`, `bitcoin`, `solana`, `ton`, `tron`, `xrpl`, `venom`, `coti`, `katana`. |
+| `type` | `string` | Determines which `BlockchainManager` handles this network: `evm`, `bitcoin`, `solana`, `ton`, `tron`, `xrpl`, `venom`, `coti`. |
 | `chainId` | `number` (optional) | Numeric network chain ID for EVM chains (e.g., 1 for Ethereum, 56 for BSC, 137 for Polygon). |
 | `rpcUrl` | `string` | Primary JSON-RPC endpoint for sending transactions and reading on-chain state. |
 | `scannerApiUrl` | `string` (optional) | Block explorer API for transaction history and logs. |

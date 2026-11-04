@@ -12,22 +12,29 @@ The application loads environment variables via Vite from `.env` in the reposito
 cp .env.example .env
 ```
 
+### Minimum Settings Required to Run Locally Without Errors
+
+1. **`UNITED_CONNECT_PROJECT_ID`**: Required for WalletConnect v2 functionality (pairing, dApp connections). Register a free account at [cloud.reown.com](https://cloud.reown.com) and set this variable.
+2. **`VITE_RPC_SOLANA`**: The default Solana public RPC (`https://api.mainnet-beta.solana.com`) blocks browser origin requests with HTTP `403 Forbidden`. Set this variable to an open RPC endpoint (e.g. `https://solana-rpc.publicnode.com`) or your personal key from Helius / QuickNode / Alchemy to prevent 403 errors in console.
+3. **`VITE_1INCH_API_URL`**: 1inch developer API requires an API key from [portal.1inch.dev](https://portal.1inch.dev) and blocks unauthorized browser requests with `401 Unauthorized`. If not configured, non-1inch swap providers (Bridgers, Changelly, SWFT) and all core wallet features function normally.
+
 ### Configuration Parameters
 
 | Variable | Required | Default Value | Purpose |
 | :--- | :---: | :--- | :--- |
-| `UNITED_CONNECT_PROJECT_ID` | Optional | `""` | WalletConnect v2 Cloud Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)). Required for dApp connectivity. |
+| `UNITED_CONNECT_PROJECT_ID` | **Yes** | `""` | WalletConnect / Reown Cloud Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)). Required for dApp connectivity. |
+| `VITE_WALLET_CONNECT_URL` | Optional | `window.location.origin` | Custom metadata origin URL passed during WalletConnect pairing sessions. |
 | `VITE_COINGECKO_API_URL` | Optional | `https://api.coingecko.com` | Base URL for token prices and market data. |
 | `VITE_1INCH_API_URL` | Optional | `https://api.1inch.dev` | Base URL for 1inch Classic and Fusion quote and swap APIs. |
 | `VITE_CHANGELLY_API_URL` | Optional | `https://api.changelly.com/v2` | Base URL for Changelly cross-currency exchange JSON-RPC. |
 | `VITE_BRIDGERS_API_URL` | Optional | `https://api.bridgers.xyz/api` | Base URL for Bridgers cross-chain swap protocol. |
 | `VITE_TON_API_URL` | Optional | `https://tonapi.io/v2` | Base URL for TonApi indexing and account traces. |
 | `VITE_OMNIBRIDGE_API_URL` | Optional | `https://www.swftc.info/api` | Base URL for SWFT AllChain Swap API. |
-| `VITE_THIRD_PARTY_PROXY_URL` | Optional | `""` | Optional CORS proxy for third-party media / dApp metadata. If empty, loaded directly by browser. |
+| `VITE_THIRD_PARTY_PROXY_URL` | Optional | `""` | Optional CORS proxy for third-party media / dApp metadata. |
 | `VITE_TOKEN_ICONS_CDN_URL` | Optional | `""` | Optional CDN URL prefix for remote token logos. |
 | `VITE_WEBVIEW_UA` | Optional | `""` | Optional User-Agent keyword filter for embedded Flutter WebView container detection. |
-| `UNITED_CARDS_KEY` | Optional | Dev key placeholder | Master secret key used for client-side PBKDF2 key derivation for **legacy `localStorage` decryption & migration**. |
-| `UNITED_CARDS_IV_KEY` | Optional | Dev key placeholder | Initialization Vector string used for legacy decryption fallback. |
+| `VITE_RPC_*` | Optional | Defined in manifests | Optional custom JSON-RPC URLs for any network (e.g. `VITE_RPC_ETHEREUM`, `VITE_RPC_SOLANA`). |
+| `VITE_SCANNER_*` | Optional | Defined in manifests | Optional custom block explorer scanner API endpoints (e.g. `VITE_SCANNER_ETHEREUM`). |
 
 ### Blockchain RPC & Scanner Overrides
 
@@ -63,9 +70,6 @@ VITE_SCANNER_COTI=https://mainnet.cotiscan.io/api
 VITE_SCANNER_SOLANA=https://public-api.solscan.io/
 VITE_SCANNER_TRON=https://apilist.tronscanapi.com
 ```
-
-> [!NOTE]
-> In the cryptographic architecture, **`UNITED_CARDS_KEY` and `UNITED_CARDS_IV_KEY` are only used as fallback decryption keys during migration**. All active wallet credentials, balances, and settings are encrypted directly inside **IndexedDB** using browser-generated, non-extractable **AES-GCM (256-bit)** keys (`masterKey`). Active data does not depend on static build-time secrets.
 
 ---
 
