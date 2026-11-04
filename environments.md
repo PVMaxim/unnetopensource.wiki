@@ -1,6 +1,6 @@
 # Environment Setup & Configuration
 
-This guide explains the environment configuration, environment variables, and internal session storage keys used in the United Wallet open-source frontend.
+This guide explains the environment configuration, environment variables, centralized endpoints architecture, and internal session storage keys used in the United Wallet open-source frontend.
 
 ---
 
@@ -14,15 +14,58 @@ cp .env.example .env
 
 ### Configuration Parameters
 
-| Variable | Required | Default / Example | Purpose |
+| Variable | Required | Default Value | Purpose |
 | :--- | :---: | :--- | :--- |
-| `UNITED_CONNECT_PROJECT_ID` | **Yes** | `<reown_project_id>` | WalletConnect v2 Cloud Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)). Required for dApp connectivity. |
-| `UNITED_CARDS_KEY` | Optional | `example-dev-card-encryption-key-change-in-production` | Master secret key used for client-side PBKDF2 key derivation for **legacy `localStorage` decryption & migration**. |
-| `UNITED_CARDS_IV_KEY` | Optional | `example-iv-fallback-32-chars-long!` | Initialization Vector string used for legacy decryption fallback. |
-| `VITE_WALLET_CONNECT_URL` | Optional | `window.location.origin` | Custom WalletConnect pairing origin / relay proxy URL. |
+| `UNITED_CONNECT_PROJECT_ID` | Optional | `""` | WalletConnect v2 Cloud Project ID (obtain free from [cloud.reown.com](https://cloud.reown.com)). Required for dApp connectivity. |
+| `VITE_COINGECKO_API_URL` | Optional | `https://api.coingecko.com` | Base URL for token prices and market data. |
+| `VITE_1INCH_API_URL` | Optional | `https://api.1inch.dev` | Base URL for 1inch Classic and Fusion quote and swap APIs. |
+| `VITE_CHANGELLY_API_URL` | Optional | `https://api.changelly.com/v2` | Base URL for Changelly cross-currency exchange JSON-RPC. |
+| `VITE_BRIDGERS_API_URL` | Optional | `https://api.bridgers.xyz/api` | Base URL for Bridgers cross-chain swap protocol. |
+| `VITE_TON_API_URL` | Optional | `https://tonapi.io/v2` | Base URL for TonApi indexing and account traces. |
+| `VITE_OMNIBRIDGE_API_URL` | Optional | `https://www.swftc.info/api` | Base URL for SWFT AllChain Swap API. |
+| `VITE_THIRD_PARTY_PROXY_URL` | Optional | `""` | Optional CORS proxy for third-party media / dApp metadata. If empty, loaded directly by browser. |
+| `VITE_TOKEN_ICONS_CDN_URL` | Optional | `""` | Optional CDN URL prefix for remote token logos. |
+| `VITE_WEBVIEW_UA` | Optional | `""` | Optional User-Agent keyword filter for embedded Flutter WebView container detection. |
+| `UNITED_CARDS_KEY` | Optional | Dev key placeholder | Master secret key used for client-side PBKDF2 key derivation for **legacy `localStorage` decryption & migration**. |
+| `UNITED_CARDS_IV_KEY` | Optional | Dev key placeholder | Initialization Vector string used for legacy decryption fallback. |
+
+### Blockchain RPC & Scanner Overrides
+
+Any network endpoint can be overridden in `.env` without modifying manifest files:
+
+```bash
+# RPC Endpoints
+VITE_RPC_ETHEREUM=https://ethereum-rpc.publicnode.com
+VITE_RPC_BINANCE=https://bsc-dataseed.binance.org
+VITE_RPC_SOLANA=https://api.mainnet-beta.solana.com
+VITE_RPC_SOLANA_WS=wss://api.mainnet-beta.solana.com
+VITE_RPC_POLYGON=https://polygon-bor-rpc.publicnode.com
+VITE_RPC_ARBITRUM=https://arb1.arbitrum.io/rpc
+VITE_RPC_BASE=https://mainnet.base.org
+VITE_RPC_AVALANCHE=https://api.avax.network/ext/bc/C/rpc
+VITE_RPC_TRON=https://api.trongrid.io
+VITE_RPC_TON=https://toncenter.com/
+VITE_RPC_BITCOIN=https://mempool.space
+VITE_RPC_KATANA=https://rpc.katana.network
+VITE_RPC_COTI=https://mainnet.coti.io/rpc
+VITE_RPC_VENOM=https://jrpc.venom.foundation/rpc
+VITE_RPC_XRPL=wss://xrplcluster.com/
+
+# Block Explorer / Scanner APIs
+VITE_SCANNER_ETHEREUM=https://api.etherscan.io/v2/api?chainid=1
+VITE_SCANNER_BINANCE=https://api.etherscan.io/v2/api?chainid=56
+VITE_SCANNER_POLYGON=https://api.etherscan.io/v2/api?chainid=137
+VITE_SCANNER_ARBITRUM=https://api.etherscan.io/v2/api?chainid=42161
+VITE_SCANNER_BASE=https://api.etherscan.io/v2/api?chainid=8453
+VITE_SCANNER_AVALANCHE=https://api.etherscan.io/v2/api?chainid=43114
+VITE_SCANNER_KATANA=https://api.etherscan.io/v2/api?chainid=747474
+VITE_SCANNER_COTI=https://mainnet.cotiscan.io/api
+VITE_SCANNER_SOLANA=https://public-api.solscan.io/
+VITE_SCANNER_TRON=https://apilist.tronscanapi.com
+```
 
 > [!NOTE]
-> In the new cryptographic architecture, **`UNITED_CARDS_KEY` and `UNITED_CARDS_IV_KEY` are only used as fallback decryption keys during migration**. All active wallet credentials, balances, and settings are encrypted directly inside **IndexedDB** using browser-generated, non-extractable **AES-GCM (256-bit)** keys (`masterKey`). Active data no longer depends on static build-time secrets.
+> In the cryptographic architecture, **`UNITED_CARDS_KEY` and `UNITED_CARDS_IV_KEY` are only used as fallback decryption keys during migration**. All active wallet credentials, balances, and settings are encrypted directly inside **IndexedDB** using browser-generated, non-extractable **AES-GCM (256-bit)** keys (`masterKey`). Active data does not depend on static build-time secrets.
 
 ---
 
@@ -30,14 +73,18 @@ cp .env.example .env
 
 The wallet does not store unencrypted keys or seeds in `.env` or persistent disk. For sensitive operations (PIN caching and mnemonic creation), the application generates dynamic split-secret tokens in tab-isolated `sessionStorage`.
 
-These are internal constants defined in code and are **not** configured in `.env`:
+These storage identifiers are obfuscated 12-character base62 tokens:
 
-| Key Constant | Storage Key Identifier | Defined In | Purpose & Security Scope |
+| Key Constant | Obfuscated Identifier | Defined In | Purpose & Security Scope |
 | :--- | :--- | :--- | :--- |
-| `PIN_SESSION_KEY_NAME` | `'UNITED_PIN_SESSION_KEY'` | `src/api/pin-session-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` for PIN caching. Closing the browser tab destroys this token, rendering the cached PIN mathematically unrecoverable. |
-| `PIN_SESSION_INSTANCE_ID` | `'UNITED_PIN_INSTANCE_ID'` | `src/api/pin-session-vault.ts` | Unique tab instance UUID ensuring duplicate tabs cannot hijack the active PIN session. |
-| `SESSION_KEY_NAME` | `'UNITED_ONBOARDING_KEY'` | `src/api/onboarding-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` protecting the 12-word seed phrase during card onboarding (15-minute TTL). |
-| `SESSION_INSTANCE_ID` | `'UNITED_ONBOARDING_INSTANCE_ID'` | `src/api/onboarding-vault.ts` | Unique tab instance UUID isolating the onboarding session to the initial registration window. |
+| `PIN_SESSION_STORE_KEY` | `'k9XqT2mW8bVn'` | `src/api/pin-session-vault.ts` | Temporary encrypted envelope storage key in `sessionStorage`. |
+| `PIN_SESSION_KEY_NAME` | `'qL7mP4vZ9rKd'` | `src/api/pin-session-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` for PIN caching. Closing the browser tab destroys this token, rendering the cached PIN mathematically unrecoverable. |
+| `PIN_SESSION_INSTANCE_ID` | `'vB3wN8tX1jQm'` | `src/api/pin-session-vault.ts` | Unique tab instance UUID ensuring duplicate tabs cannot hijack the active PIN session. |
+| `PIN_SESSION_IDB_KEY_ID` | `'mK5rY9tP2nLw'` | `src/api/pin-session-vault.ts` | Ephemeral IndexedDB CryptoKey record identifier. |
+| `ONBOARDING_STORE_KEY` | `'zP4nL8wQ2tVb'` | `src/api/onboarding-vault.ts` | Temporary encrypted onboarding envelope storage key in `sessionStorage`. |
+| `SESSION_KEY_NAME` | `'wX9rM3kP7tNb'` | `src/api/onboarding-vault.ts` | 256-bit ephemeral random AAD token stored in `sessionStorage` protecting the 12-word seed phrase during card onboarding (15-minute TTL). |
+| `SESSION_INSTANCE_ID` | `'jR2tN5vW8kLm'` | `src/api/onboarding-vault.ts` | Unique tab instance UUID isolating the onboarding session to the initial registration window. |
+| `ONBOARDING_IDB_KEY_ID` | `'bL6mP9vX1tQz'` | `src/api/onboarding-vault.ts` | Ephemeral IndexedDB CryptoKey record identifier for mnemonic generation. |
 
 ---
 
@@ -45,17 +92,4 @@ These are internal constants defined in code and are **not** configured in `.env
 
 * **Port**: `8080`.
 * **Host**: `true` (listens on `0.0.0.0`, enabling local network testing with physical mobile devices).
-* **Manifests Proxy**: Proxies `/manifests` to `https://united.network` to resolve relative token list URLs (e.g. `"/manifests/ethereum-tokens.json"`) during local development without hosting token JSON files locally:
-  ```javascript
-  server: {
-    port: 8080,
-    host: true,
-    proxy: {
-      '/manifests': {
-        target: "https://united.network",
-        changeOrigin: true,
-        secure: false,
-      },
-    },
-  }
-  ```
+* **Static Assets**: Token manifests and assets are served directly from the local `public/` directory without requiring external proxying.

@@ -12,11 +12,13 @@ src/api/manifests/
 ├── avalanche.json
 ├── base.json
 ├── binance.json
+├── bitcoin-testnet.json
 ├── bitcoin.json
 ├── coti.json
 ├── ethereum.json
 ├── katana.json
 ├── polygon.json
+├── solana-devnet.json
 ├── solana.json
 ├── ton.json
 ├── tron.json
@@ -29,7 +31,7 @@ src/api/manifests/
 
 ## Schema and Key Fields
 
-Manifests are parsed and validated using Zod schemas defined in `src/api/manifests.ts` (`ManifestSchema`):
+Manifests are parsed and validated using Zod schemas defined in `src/api/manifests.ts` (`BlockchainManifestSchema`):
 
 ```json
 {
@@ -37,13 +39,13 @@ Manifests are parsed and validated using Zod schemas defined in `src/api/manifes
   "name": "Ethereum",
   "type": "evm",
   "chainId": 1,
-  "rpcUrl": "https://evm.worker.united.network",
-  "scannerApiUrl": "https://etherscan.worker.united.network",
+  "rpcUrl": "https://ethereum-rpc.publicnode.com",
+  "scannerApiUrl": "https://api.etherscan.io/v2/api?chainid=1",
   "multicallAddress": "0xcA11bde05977b3631167028862bE2a173976CA11",
   "priceProvider": {
     "type": "coingecko",
     "blockchain": "ethereum",
-    "url": "https://coingecko.worker.united.network"
+    "url": "https://api.coingecko.com"
   },
   "nativeToken": {
     "name": "ETH",
@@ -97,14 +99,20 @@ z.union([
 ])
 ```
 
-Using relative paths (e.g., `"/manifests/ethereum-tokens.json"`) allows token metadata to be served directly by the static web host without cross-origin dependencies.
+Using relative paths (e.g., `"/manifests/ethereum-tokens.json"`) allows token metadata to be served directly by the static web host from `public/manifests/` without cross-origin dependencies.
 
 ---
 
-## Changing RPC Endpoints
+## Centralized Endpoint Overrides & RPC Configuration
 
-To point any blockchain to a custom RPC node:
-1. Open the corresponding file in `src/api/manifests/` (e.g. `solana.json` or `ethereum.json`).
-2. Update the `rpcUrl` field to your node URL.
-3. If using a dedicated scanner endpoint, update `scannerApiUrl`.
-4. Rebuild the application (`npm run build`).
+All manifests support non-intrusive environment variable overrides via `src/config/endpoints.ts` without modifying JSON source files:
+
+1. **Environment Variables (`.env`)**:
+   Specify custom RPC nodes or scanner APIs in `.env`:
+   ```bash
+   VITE_RPC_ETHEREUM=https://eth-mainnet.g.alchemy.com/v2/YOUR_KEY
+   VITE_RPC_SOLANA=https://solana-mainnet.g.alchemy.com/v2/YOUR_KEY
+   VITE_SCANNER_ETHEREUM=https://api.etherscan.io/v2/api?chainid=1&apikey=YOUR_KEY
+   ```
+2. **Direct Manifest Edits**:
+   Alternatively, edit `src/api/manifests/<chain>.json` directly to permanently update the default public endpoints.
